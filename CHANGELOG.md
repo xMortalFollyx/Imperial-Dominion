@@ -1,9 +1,3 @@
-# Changelog
-
-## 3.18.1 — GitHub edition
-
-Removed supplied music files, music replacements and title-music forcing. Native game music is used.
-
 # Imperial Dominion 1.1
 
 Adds a procedural stormtrooper-inspired outfit for Imperial roster members and player Dropnauts. The documented squad selector applies to all Dropnauts regardless of gender. It changes in-world models. Custom portrait replacement is unverified.
@@ -88,3 +82,68 @@ The deck card images are replaced when Run Code is enabled. The cards include to
 ## Version 3.17
 
 Player aircraft use green tracer and flash effects in tactical flight. Original synthesized audio includes light, medium and heavy blaster variants, a quieter burst loop and separate rocket launch effects. Aircraft sounds are routed by the active craft and effect position. Native aircraft behaviour and damage remain unchanged. Some separate space-combat effects may still use native visuals and audio. Enable Run Code and restart after reloading mods. In-game playback remains unverified.
+
+## Version 3.19
+
+Added the four-fin Imperial Cargo Shuttle model, vehicle-deck previews and English name updates. Shared native model replacements may also affect other cargo shuttles. In-game appearance remains unverified.
+
+## Recruitment portrait fix
+
+Recruitment Desk and recruit role previews now use the Imperial male and female portraits. Candidate previews follow the game’s recognized first-name voice groups. Reload mods and restart to test.
+
+## Version 3.21
+
+The Recruit dialog’s large loadout preview now displays Imperial helmet and armour styling for all six classes, with class accents and male/female variations. Existing recruited-unit outfits and equipment remain unchanged. Reload mods with Run Code enabled and restart the game.
+
+## Version 3.22 — partial preview
+
+Renames the walker labels to AT-ST and AT-AT. Adds experimental walker crew helmet visuals and a read-only Request Assistance planning preview. Hero outfit concepts are included as unassigned data. Requests do not spawn units or spend credits. No combat behavior or firing changes are included.
+
+## Version 3.23 — noncombat test deployment
+
+Request Assistance now offers single-player noncombat stand-ins at the primary base. Requests cost credits and expire after 15 simulation minutes. Vader has triple the first available Dropnaut’s maximum health and requires a highest-tier ship research project. Stand-ins use civilian behavior and do not defend the base. Deployment is session-only and unverified in game.
+
+
+## Version 3.24 — diagnostics
+
+Adds a Collect diagnostics button to the Request Assistance panel. It lists the game's spawn-related functions, sample unit fields and weapon, archetype and gun names so real armed troopers can be built. No gameplay change.
+
+
+## Version 3.25.0 — spawn code collector
+
+Adds a Collect spawn code button to the Request Assistance panel. It reads the running game's spawn and combat functions and the soldier, weapon and walker rows, shows them in the panel and saves them as a text file, so armed troopers, the lightsaber and walker weapons can be written against the real code. No gameplay change.
+
+
+## Version 3.26.0 — building list in the collector
+
+The Collect spawn code file now also lists every building with its footprint and model, plus the colony prop table, so Imperial-styled structures can be built to fit. No gameplay change.
+
+
+## Version 3.27.0 — walker weapons and troop-code collector
+
+The AT-ST and AT-AT now fire green laser bolts with new original firing sounds: a sharp twin-pulse chatter for the AT-ST and a deep, ringing boom for the AT-AT, including its coaxial gun. They use their own weapon rows, so other vehicles keep their sounds and tracer colours. Adds a Collect troop code button for the friendly-defender and hit-handling code that armed troopers and the lightsaber deflect need. Request Assistance units are unchanged.
+
+
+## Version 3.28.0 — armed reinforcements
+
+Request Assistance now deploys armed units through the game's own Ground Forces spawner, so they defend the base like militia. Stormtroopers carry carbines. Death troopers carry the light machine gun, have extra health and armour and use the Drop Leader voice lines. Vader and the Sith advisor carry a new red lightsaber weapon with its own model, and Vader has a 25% chance to deflect a hit with a saber clash sound. Reinforcements still leave after 15 minutes or when all are lost. A failed deployment shows its reason and spends nothing. In-game behaviour has not been verified.
+
+## Version 3.29
+
+Stormtrooper armour restored to the v3.24 segmented design (new helmet, layered chest, ribbed abdomen, back plate, jointed legs). groundAssault armour unchanged.
+
+## Version 3.30
+
+Request Assistance units get new procedural looks: troopers use the v3.24 stormtrooper armour, death troopers a black recolour with green visor strip and chest lights, Darth Vader a rebuilt helmet, chest box and cape, and the Sith advisor a hooded red robe with a masked face. In-game look not yet verified.
+
+## Version 3.31
+
+AT-AT driver look for walker crews. 47 vanilla buildings restyled as Imperial structures (grey durasteel blocks with red or blue trim; prop and name only, costs and function unchanged). New AT-AT and AT-ST heads with chin cannons on the walker turrets. Not verified in game.
+
+## Version 3.31.2
+
+Adds a Collect ground forces diagnostic button to the Request Assistance dialog.
+
+## Version 3.31.4
+
+Request Assistance is now also added to the new CAS Planner Orbital tab, beside Reinforcements.

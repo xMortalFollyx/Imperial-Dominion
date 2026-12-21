@@ -1,0 +1,1032 @@
+{
+ "assets": [
+  {
+   "id": "imperial.dominion:commandConsole",
+   "name": "Command console",
+   "description": "Ship room console",
+   "bbox": [
+    3.2,
+    1.05,
+    1.1
+   ],
+   "worlds": [
+    "megaship-rooms"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:imperialHull",
+   "name": "Imperial wedge hull",
+   "description": "Imperial wedge hull",
+   "bbox": [
+    8,
+    0.6,
+    3.9
+   ],
+   "worlds": [
+    "galaxy"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:imperialBridge",
+   "name": "Imperial command superstructure",
+   "description": "Imperial command superstructure",
+   "bbox": [
+    2.8,
+    1.94,
+    1.4
+   ],
+   "worlds": [
+    "galaxy"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:imperialEngines",
+   "name": "Imperial stern lights",
+   "description": "Imperial stern lights",
+   "bbox": [
+    0.3,
+    0.35,
+    2.7
+   ],
+   "worlds": [
+    "galaxy"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:imperialMarker",
+   "name": "Imperial Star Destroyer",
+   "description": "Wedge-shaped Imperial galaxy marker",
+   "bbox": [
+    8,
+    2.6,
+    3.9
+   ],
+   "worlds": [
+    "galaxy"
+   ],
+   "source": "composite",
+   "placeholder": false,
+   "parts": [
+    [
+     "imperial.dominion:imperialHull",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "imperial.dominion:imperialBridge",
+     -2.05,
+     0.56,
+     0,
+     0
+    ],
+    [
+     "imperial.dominion:imperialEngines",
+     -3.87,
+     0.12,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "imperial.dominion:kestrelShuttle",
+   "name": "Imperial shuttle",
+   "description": "Imperial shuttle",
+   "bbox": [
+    14,
+    7.5,
+    9
+   ],
+   "worlds": [
+    "units-friendly",
+    "units-hostile"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:kestrelRamp",
+   "name": "Imperial shuttle ramp",
+   "description": "Imperial shuttle ramp",
+   "bbox": [
+    3,
+    0.3,
+    2.8
+   ],
+   "worlds": [
+    "units-friendly",
+    "units-hostile"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:kestrelShuttleWreck",
+   "name": "Imperial shuttle wreck",
+   "description": "Imperial shuttle wreck",
+   "bbox": [
+    14,
+    3.6,
+    9
+   ],
+   "worlds": [
+    "units-friendly",
+    "units-hostile"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tieScout",
+   "name": "Imperial TIE-style fighter",
+   "description": "Imperial TIE-style fighter",
+   "bbox": [
+    6.5,
+    6.5,
+    10.2
+   ],
+   "worlds": [
+    "units-friendly",
+    "units-hostile"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tieScoutWreck",
+   "name": "Imperial fighter wreck",
+   "description": "Imperial fighter wreck",
+   "bbox": [
+    6.5,
+    6.5,
+    10.2
+   ],
+   "worlds": [
+    "units-friendly",
+    "units-hostile"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:imperialGunship",
+   "name": "Imperial patrol gunship",
+   "description": "Imperial patrol gunship",
+   "bbox": [
+    11,
+    4,
+    10
+   ],
+   "worlds": [
+    "units-friendly",
+    "space"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "dropKestrelHull",
+   "name": "Imperial kestrelShuttle",
+   "bbox": [
+    14,
+    7.5,
+    9
+   ],
+   "worlds": [
+    "units-friendly",
+    "space"
+   ],
+   "source": "glb",
+   "glb": "models/kestrelShuttle.glb",
+   "placeholder": false
+  },
+  {
+   "id": "scFighter",
+   "name": "Imperial tieScout",
+   "bbox": [
+    6.5,
+    6.5,
+    10.2
+   ],
+   "worlds": [
+    "units-friendly",
+    "space"
+   ],
+   "source": "glb",
+   "glb": "models/tieScout.glb",
+   "placeholder": false
+  },
+  {
+   "id": "dropGunshipVtol",
+   "name": "Imperial imperialGunship",
+   "bbox": [
+    11,
+    4,
+    10
+   ],
+   "worlds": [
+    "units-friendly",
+    "space"
+   ],
+   "source": "glb",
+   "glb": "models/imperialGunship.glb",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:imperialCargoShuttle",
+   "name": "Imperial Cargo Shuttle",
+   "description": "Imperial Cargo Shuttle",
+   "bbox": [
+    11,
+    8.3,
+    8
+   ],
+   "worlds": [
+    "units-friendly",
+    "space"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "dropCargoShuttle",
+   "name": "Imperial Cargo Shuttle preview",
+   "bbox": [
+    11,
+    8.3,
+    8
+   ],
+   "worlds": [
+    "units-friendly",
+    "space"
+   ],
+   "source": "glb",
+   "glb": "models/imperialCargoShuttle.glb",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:wpnSaber",
+   "name": "Red lightsaber",
+   "description": "Hand weapon (grip pivot, blade +X)",
+   "bbox": [
+    1.27,
+    0.07,
+    0.07
+   ],
+   "worlds": [
+    "units-friendly",
+    "units-hostile"
+   ],
+   "source": "module",
+   "placeholder": false,
+   "tags": [
+    "hand-weapon"
+   ]
+  },
+  {
+   "id": "imperial.dominion:impBarrier",
+   "name": "Durasteel Barrier",
+   "description": "Imperial restyle of the barrier building",
+   "bbox": [
+    3.0,
+    1.25,
+    0.85
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impWall",
+   "name": "Imperial Wall Segment",
+   "description": "Imperial restyle of the wall building",
+   "bbox": [
+    4.0,
+    2.43,
+    0.9
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impWatchtower",
+   "name": "Imperial Watchtower",
+   "description": "Imperial restyle of the watchtower building",
+   "bbox": [
+    2.6,
+    7.92,
+    2.6
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impFloodlight",
+   "name": "Floodlight Pylon",
+   "description": "Imperial restyle of the floodlight building",
+   "bbox": [
+    1.8,
+    5.6,
+    1.6
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impLampPost",
+   "name": "Imperial Lamp Post",
+   "description": "Imperial restyle of the lampPost building",
+   "bbox": [
+    0.54,
+    3.2,
+    0.48
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impFence",
+   "name": "Durasteel Fence",
+   "description": "Imperial restyle of the fence building",
+   "bbox": [
+    4.0,
+    1.52,
+    0.4
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impGenerator",
+   "name": "Fusion Generator",
+   "description": "Imperial restyle of the generator building",
+   "bbox": [
+    2.8,
+    3.32,
+    1.6
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impBattery",
+   "name": "Power Cell Bank",
+   "description": "Imperial restyle of the battery building",
+   "bbox": [
+    2.8,
+    2.4,
+    1.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impSolarField",
+   "name": "Solar Collector Array",
+   "description": "Imperial restyle of the solarField building",
+   "bbox": [
+    6.0,
+    0.6,
+    4.0
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impContainer",
+   "name": "Imperial Cargo Container",
+   "description": "Imperial restyle of the container building",
+   "bbox": [
+    6.0,
+    2.55,
+    2.45
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impTent",
+   "name": "Prefab Shelter",
+   "description": "Imperial restyle of the tent building",
+   "bbox": [
+    5.0,
+    3.43,
+    4.0
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impMedTent",
+   "name": "Imperial Field Medical",
+   "description": "Imperial restyle of the medTent building",
+   "bbox": [
+    5.8,
+    3.3,
+    4.3
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impRepairBay",
+   "name": "Imperial Repair Bay",
+   "description": "Imperial restyle of the repairBay building",
+   "bbox": [
+    6.8,
+    7.02,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impWorkshop",
+   "name": "Imperial Workshop",
+   "description": "Imperial restyle of the workshop building",
+   "bbox": [
+    5.8,
+    4.42,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impCommsUplink",
+   "name": "Comms Uplink",
+   "description": "Imperial restyle of the commsUplink building",
+   "bbox": [
+    3.3,
+    5.62,
+    2.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impStorehouse",
+   "name": "Imperial Depot",
+   "description": "Imperial restyle of the storehouse building",
+   "bbox": [
+    7.8,
+    3.9,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impAmmoDepot",
+   "name": "Munitions Bunker",
+   "description": "Imperial restyle of the ammoDepot building",
+   "bbox": [
+    3.3,
+    2.7,
+    2.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impFuelDepot",
+   "name": "Fuel Depot",
+   "description": "Imperial restyle of the fuelDepot building",
+   "bbox": [
+    4.8,
+    4.02,
+    3.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impLandingPad",
+   "name": "Imperial Landing Pad",
+   "description": "Imperial restyle of the landingPad building",
+   "bbox": [
+    15.6,
+    0.53,
+    15.6
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impMilitiaPost",
+   "name": "Imperial Guard Post",
+   "description": "Imperial restyle of the militiaPost building",
+   "bbox": [
+    4.8,
+    6.42,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impHousing",
+   "name": "Imperial Barracks Block",
+   "description": "Imperial restyle of the housing building",
+   "bbox": [
+    5.8,
+    3.9,
+    3.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impResidence",
+   "name": "Imperial Residence Block",
+   "description": "Imperial restyle of the residence building",
+   "bbox": [
+    5.8,
+    4.1,
+    3.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impCottage",
+   "name": "Officer Quarters",
+   "description": "Imperial restyle of the cottage building",
+   "bbox": [
+    4.8,
+    3.5,
+    3.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impApartmentBlock",
+   "name": "Imperial Habitation Tower",
+   "description": "Imperial restyle of the apartmentBlock building",
+   "bbox": [
+    9.8,
+    7.1,
+    6.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impTenement",
+   "name": "Imperial Habitation Spire",
+   "description": "Imperial restyle of the tenement building",
+   "bbox": [
+    11.8,
+    10.42,
+    7.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impColonyHall",
+   "name": "Imperial Administration Hall",
+   "description": "Imperial restyle of the colonyHall building",
+   "bbox": [
+    9.8,
+    7.82,
+    7.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impClinic",
+   "name": "Imperial Medical Centre",
+   "description": "Imperial restyle of the clinic building",
+   "bbox": [
+    6.8,
+    3.7,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impHospital",
+   "name": "Imperial Hospital Complex",
+   "description": "Imperial restyle of the hospital building",
+   "bbox": [
+    11.8,
+    5.9,
+    9.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impCanteen",
+   "name": "Imperial Mess Hall",
+   "description": "Imperial restyle of the canteen building",
+   "bbox": [
+    7.8,
+    4.42,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impSchoolhouse",
+   "name": "Imperial Academy",
+   "description": "Imperial restyle of the schoolhouse building",
+   "bbox": [
+    7.8,
+    6.82,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impMeetingHall",
+   "name": "Imperial Assembly Hall",
+   "description": "Imperial restyle of the meetingHall building",
+   "bbox": [
+    8.8,
+    5.3,
+    6.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impResearchLab",
+   "name": "Imperial Research Lab",
+   "description": "Imperial restyle of the researchLab building",
+   "bbox": [
+    7.8,
+    4.45,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impCargoTerminal",
+   "name": "Imperial Cargo Terminal",
+   "description": "Imperial restyle of the cargoTerminal building",
+   "bbox": [
+    8.8,
+    7.02,
+    6.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impLibrary",
+   "name": "Imperial Archive",
+   "description": "Imperial restyle of the library building",
+   "bbox": [
+    7.8,
+    4.9,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impOfficeBlock",
+   "name": "Imperial Office Block",
+   "description": "Imperial restyle of the officeBlock building",
+   "bbox": [
+    9.8,
+    8.02,
+    7.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impTradePost",
+   "name": "Imperial Quartermaster",
+   "description": "Imperial restyle of the tradePost building",
+   "bbox": [
+    6.8,
+    3.5,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impWaterTower",
+   "name": "Water Reclamation Tower",
+   "description": "Imperial restyle of the waterTower building",
+   "bbox": [
+    3.5,
+    6.9,
+    3.5
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impWaterPump",
+   "name": "Imperial Pump Station",
+   "description": "Imperial restyle of the waterPump building",
+   "bbox": [
+    2.8,
+    2.5,
+    2.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impPowerStation",
+   "name": "Imperial Power Station",
+   "description": "Imperial restyle of the powerStation building",
+   "bbox": [
+    7.8,
+    7.62,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impGeoPlant",
+   "name": "Geothermal Plant",
+   "description": "Imperial restyle of the geoPlant building",
+   "bbox": [
+    11.8,
+    5.82,
+    9.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impRestaurant",
+   "name": "Officers' Club",
+   "description": "Imperial restyle of the restaurant building",
+   "bbox": [
+    7.8,
+    3.7,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impBar",
+   "name": "Garrison Cantina",
+   "description": "Imperial restyle of the bar building",
+   "bbox": [
+    6.8,
+    3.5,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impGeneralStore",
+   "name": "Imperial Commissary",
+   "description": "Imperial restyle of the generalStore building",
+   "bbox": [
+    5.8,
+    3.5,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impBakery",
+   "name": "Ration Processing",
+   "description": "Imperial restyle of the bakery building",
+   "bbox": [
+    5.8,
+    4.22,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impWashHouse",
+   "name": "Sanitation Block",
+   "description": "Imperial restyle of the washHouse building",
+   "bbox": [
+    4.8,
+    3.3,
+    3.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impRepairShop",
+   "name": "Imperial Maintenance Shop",
+   "description": "Imperial restyle of the repairShop building",
+   "bbox": [
+    6.8,
+    3.7,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impGranary",
+   "name": "Ration Silo House",
+   "description": "Imperial restyle of the granary building",
+   "bbox": [
+    6.8,
+    4.62,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:imperialAtatHead",
+   "name": "Imperial AT-AT head",
+   "description": "Walker head (turret ring at origin, guns +X)",
+   "bbox": [
+    6.4,
+    2.37,
+    2.28
+   ],
+   "worlds": [
+    "units-friendly"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:imperialAtstHead",
+   "name": "Imperial AT-ST head",
+   "description": "Walker head (turret ring at origin, guns +X)",
+   "bbox": [
+    3.95,
+    1.78,
+    1.73
+   ],
+   "worlds": [
+    "units-friendly"
+   ],
+   "source": "module",
+   "placeholder": false
+  }
+ ]
+}
