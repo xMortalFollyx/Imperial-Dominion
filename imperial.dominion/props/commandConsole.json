@@ -1,0 +1,54 @@
+{
+  "id": "imperial.dominion:commandConsole",
+  "name": "Imperial command console",
+  "origin": [
+    0,
+    0
+  ],
+  "tiles": {
+    "hull": {
+      "color": "#a9afb5",
+      "mat": "metal",
+      "fx": [
+        [
+          "panels",
+          6,
+          3
+        ],
+        [
+          "edges"
+        ]
+      ]
+    },
+    "dark": {
+      "color": "#555d65",
+      "mat": "metal"
+    },
+    "light": {
+      "color": "#c5cbd0",
+      "mat": "metal"
+    }
+  },
+  "parts": [
+    {
+      "op": "box",
+      "tile": "dark",
+      "w": 3,
+      "h": 0.9,
+      "d": 1,
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "op": "box",
+      "tile": "hull",
+      "w": 3.2,
+      "h": 0.15,
+      "d": 1.1,
+      "x": 0,
+      "y": 0.9,
+      "z": 0
+    }
+  ]
+}

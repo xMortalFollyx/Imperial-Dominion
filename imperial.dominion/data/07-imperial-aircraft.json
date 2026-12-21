@@ -1,0 +1,16 @@
+{
+  "table": "CRAFT",
+  "patch": {
+    "kestrel": {
+      "prop": "imperial.dominion:kestrelShuttle",
+      "ramp": "imperial.dominion:kestrelRamp",
+      "wreck": "imperial.dominion:kestrelShuttleWreck",
+      "name": "Imperial Shuttle"
+    },
+    "fighter": {
+      "prop": "imperial.dominion:tieScout",
+      "wreck": "imperial.dominion:tieScoutWreck",
+      "name": "TIE Fighter"
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+ "id": "imperial.dominion:impLandingPad",
+ "name": "Imperial Landing Pad",
+ "origin": [
+  0,
+  0
+ ],
+ "tiles": {
+  "hull": {
+   "color": "#9aa1a8",
+   "mat": "metal",
+   "fx": [
+    [
+     "panels",
+     4,
+     2
+    ],
+    [
+     "edges"
+    ]
+   ]
+  },
+  "dark": {
+   "color": "#434a51",
+   "mat": "metal",
+   "fx": [
+    [
+     "edges"
+    ]
+   ]
+  },
+  "trim": {
+   "color": "#69727a",
+   "mat": "metal",
+   "fx": [
+    [
+     "rivets",
+     20
+    ]
+   ]
+  },
+  "light": {
+   "color": "#c9ced2",
+   "mat": "metal",
+   "fx": [
+    [
+     "panels",
+     3,
+     2
+    ]
+   ]
+  },
+  "red": {
+   "color": "#a32525",
+   "mat": "painted"
+  },
+  "blue": {
+   "color": "#2c5f9e",
+   "mat": "painted"
+  },
+  "win": {
+   "color": "#0e1a22",
+   "mat": "glass"
+  },
+  "lamp": {
+   "color": "#bfe4ff",
+   "mat": "glass"
+  },
+  "glass": {
+   "color": "#2a3a46",
+   "mat": "glass"
+  }
+ },
+ "parts": [
+  {
+   "op": "box",
+   "tile": "dark",
+   "w": 15.6,
+   "h": 0.3,
+   "d": 15.6,
+   "x": 0,
+   "y": 0,
+   "z": 0
+  },
+  {
+   "op": "box",
+   "tile": "hull",
+   "w": 14.8,
+   "h": 0.1,
+   "d": 14.8,
+   "x": 0,
+   "y": 0.3,
+   "z": 0
+  },
+  {
+   "op": "cyl",
+   "tile": "dark",
+   "r": 6.6,
+   "h": 0.06,
+   "x": 0,
+   "y": 0.4,
+   "z": 0
+  },
+  {
+   "op": "cyl",
+   "tile": "hull",
+   "r": 6.1,
+   "h": 0.07,
+   "x": 0,
+   "y": 0.4,
+   "z": 0
+  },
+  {
+   "op": "cyl",
+   "tile": "red",
+   "r": 2.31,
+   "h": 0.08,
+   "x": 0,
+   "y": 0.45,
+   "z": 0
+  },
+  {
+   "op": "box",
+   "tile": "lamp",
+   "w": 0.3,
+   "h": 0.2,
+   "d": 0.3,
+   "x": -7.3,
+   "y": 0.3,
+   "z": -7.3
+  },
+  {
+   "op": "box",
+   "tile": "lamp",
+   "w": 0.3,
+   "h": 0.2,
+   "d": 0.3,
+   "x": -7.3,
+   "y": 0.3,
+   "z": 7.3
+  },
+  {
+   "op": "box",
+   "tile": "lamp",
+   "w": 0.3,
+   "h": 0.2,
+   "d": 0.3,
+   "x": 7.3,
+   "y": 0.3,
+   "z": -7.3
+  },
+  {
+   "op": "box",
+   "tile": "lamp",
+   "w": 0.3,
+   "h": 0.2,
+   "d": 0.3,
+   "x": 7.3,
+   "y": 0.3,
+   "z": 7.3
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "table": "MODULES",
+    "add": {
+      "imperial.dominion:commandBridge": {
+        "name": "Imperial Command Bridge",
+        "abbr": "ICB",
+        "kind": "deck",
+        "cost": 55,
+        "time": 60,
+        "crew": 8,
+        "draw": 10,
+        "morale": 2,
+        "info": "An orderly Imperial command deck.",
+        "props": [
+          [
+            "imperial.dominion:commandConsole",
+            0,
+            9
+          ],
+          [
+            "roomStorage",
+            -4,
+            4
+          ],
+          [
+            "roomStorage",
+            4,
+            4
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "table": "TECH",
+    "add": {
+      "imperial.dominion:imperialEngineering": {
+        "name": "Imperial Engineering",
+        "cost": 90,
+        "req": [
+          "fabrication"
+        ],
+        "branch": "ship",
+        "tier": 2,
+        "info": "Standardized Imperial shipbuilding practices."
+      }
+    }
+  }
+]

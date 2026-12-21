@@ -1,0 +1,296 @@
+{
+ "table": "BUILDABLES",
+ "onError": "skip",
+ "patch": {
+  "barrier": {
+   "prop": "imperial.dominion:impBarrier",
+   "name": "Durasteel Barrier"
+  },
+  "wall": {
+   "prop": "imperial.dominion:impWall",
+   "name": "Imperial Wall Segment"
+  },
+  "watchtower": {
+   "prop": "imperial.dominion:impWatchtower",
+   "name": "Imperial Watchtower"
+  },
+  "floodlight": {
+   "prop": "imperial.dominion:impFloodlight",
+   "name": "Floodlight Pylon"
+  },
+  "lampPost": {
+   "prop": "imperial.dominion:impLampPost",
+   "name": "Imperial Lamp Post"
+  },
+  "fence": {
+   "prop": "imperial.dominion:impFence",
+   "name": "Durasteel Fence"
+  },
+  "generator": {
+   "prop": "imperial.dominion:impGenerator",
+   "name": "Fusion Generator"
+  },
+  "battery": {
+   "prop": "imperial.dominion:impBattery",
+   "name": "Power Cell Bank"
+  },
+  "solarField": {
+   "prop": "imperial.dominion:impSolarField",
+   "name": "Solar Collector Array"
+  },
+  "container": {
+   "prop": "imperial.dominion:impContainer",
+   "name": "Imperial Cargo Container"
+  },
+  "tent": {
+   "prop": "imperial.dominion:impTent",
+   "name": "Prefab Shelter"
+  },
+  "medTent": {
+   "prop": "imperial.dominion:impMedTent",
+   "name": "Imperial Field Medical"
+  },
+  "repairBay": {
+   "prop": "imperial.dominion:impRepairBay",
+   "name": "Imperial Repair Bay"
+  },
+  "workshop": {
+   "prop": "imperial.dominion:impWorkshop",
+   "name": "Imperial Workshop"
+  },
+  "commsUplink": {
+   "prop": "imperial.dominion:impCommsUplink",
+   "name": "Comms Uplink"
+  },
+  "storehouse": {
+   "prop": "imperial.dominion:impStorehouse",
+   "name": "Imperial Depot"
+  },
+  "ammoDepot": {
+   "prop": "imperial.dominion:impAmmoDepot",
+   "name": "Munitions Bunker"
+  },
+  "motorPool": {
+   "prop": "imperial.dominion:impMotorPool",
+   "name": "Imperial Motor Pool"
+  },
+  "fuelDepot": {
+   "prop": "imperial.dominion:impFuelDepot",
+   "name": "Fuel Depot"
+  },
+  "landingPad": {
+   "prop": "imperial.dominion:impLandingPad",
+   "name": "Imperial Landing Pad"
+  },
+  "militiaPost": {
+   "prop": "imperial.dominion:impMilitiaPost",
+   "name": "Imperial Guard Post"
+  },
+  "housing": {
+   "prop": "imperial.dominion:impHousing",
+   "name": "Imperial Barracks Block"
+  },
+  "residence": {
+   "prop": "imperial.dominion:impResidence",
+   "name": "Imperial Residence Block"
+  },
+  "cottage": {
+   "prop": "imperial.dominion:impCottage",
+   "name": "Officer Quarters",
+   "info": "Quarters for officers: private housing for the base commanding officers."
+  },
+  "apartmentBlock": {
+   "prop": "imperial.dominion:impApartmentBlock",
+   "name": "Imperial Habitation Tower"
+  },
+  "tenement": {
+   "prop": "imperial.dominion:impTenement",
+   "name": "Imperial Habitation Spire"
+  },
+  "colonyHall": {
+   "prop": "imperial.dominion:impColonyHall",
+   "name": "Imperial Administration Hall"
+  },
+  "clinic": {
+   "prop": "imperial.dominion:impClinic",
+   "name": "Imperial Medical Centre"
+  },
+  "hospital": {
+   "prop": "imperial.dominion:impHospital",
+   "name": "Imperial Hospital Complex"
+  },
+  "canteen": {
+   "prop": "imperial.dominion:impCanteen",
+   "name": "Imperial Mess Hall"
+  },
+  "schoolhouse": {
+   "prop": "imperial.dominion:impSchoolhouse",
+   "name": "Imperial Academy"
+  },
+  "meetingHall": {
+   "prop": "imperial.dominion:impMeetingHall",
+   "name": "Imperial Assembly Hall"
+  },
+  "researchLab": {
+   "prop": "imperial.dominion:impResearchLab",
+   "name": "Imperial Research Lab"
+  },
+  "cargoTerminal": {
+   "prop": "imperial.dominion:impCargoTerminal",
+   "name": "Imperial Cargo Terminal"
+  },
+  "library": {
+   "prop": "imperial.dominion:impLibrary",
+   "name": "Imperial Archive"
+  },
+  "officeBlock": {
+   "prop": "imperial.dominion:impOfficeBlock",
+   "name": "Imperial Office Block"
+  },
+  "tradePost": {
+   "prop": "imperial.dominion:impTradePost",
+   "name": "Imperial Quartermaster"
+  },
+  "waterTower": {
+   "prop": "imperial.dominion:impWaterTower",
+   "name": "Water Reclamation Tower"
+  },
+  "waterPump": {
+   "prop": "imperial.dominion:impWaterPump",
+   "name": "Imperial Pump Station"
+  },
+  "powerStation": {
+   "prop": "imperial.dominion:impPowerStation",
+   "name": "Imperial Power Station"
+  },
+  "geoPlant": {
+   "prop": "imperial.dominion:impGeoPlant",
+   "name": "Geothermal Plant"
+  },
+  "restaurant": {
+   "prop": "imperial.dominion:impRestaurant",
+   "name": "Officers' Club"
+  },
+  "bar": {
+   "prop": "imperial.dominion:impBar",
+   "name": "Garrison Cantina"
+  },
+  "generalStore": {
+   "prop": "imperial.dominion:impGeneralStore",
+   "name": "Imperial Commissary"
+  },
+  "bakery": {
+   "prop": "imperial.dominion:impBakery",
+   "name": "Ration Processing"
+  },
+  "washHouse": {
+   "prop": "imperial.dominion:impWashHouse",
+   "name": "Sanitation Block"
+  },
+  "repairShop": {
+   "prop": "imperial.dominion:impRepairShop",
+   "name": "Imperial Maintenance Shop"
+  },
+  "granary": {
+   "prop": "imperial.dominion:impGranary",
+   "name": "Ration Silo House"
+  },
+  "habitat": {
+   "prop": "imperial.dominion:impHabitat",
+   "name": "Imperial Habitat Module"
+  },
+  "greenhouse": {
+   "prop": "imperial.dominion:impGreenhouse",
+   "name": "Imperial Hydroponics"
+  },
+  "shipPad": {
+   "prop": "imperial.dominion:impShipPad",
+   "name": "Imperial Ship Pad"
+  },
+  "mulePad": {
+   "prop": "imperial.dominion:impMulePad",
+   "name": "Imperial Supply Pad"
+  },
+  "musterYard": {
+   "prop": "imperial.dominion:impMusterYard",
+   "name": "Imperial Muster Yard"
+  },
+  "revitYard": {
+   "prop": "imperial.dominion:impRevitYard",
+   "name": "Imperial Revitalisation Yard"
+  },
+  "shopRow": {
+   "prop": "imperial.dominion:impShopRow",
+   "name": "Imperial Commissary Row"
+  },
+  "marketHall": {
+   "prop": "imperial.dominion:impMarketHall",
+   "name": "Imperial Trade Hall"
+  },
+  "marketExchange": {
+   "prop": "imperial.dominion:impMarketExchange",
+   "name": "Imperial Exchange Hall"
+  },
+  "marketStalls": {
+   "prop": "imperial.dominion:impMarketStalls",
+   "name": "Imperial Supply Stalls"
+  },
+  "foodStall": {
+   "prop": "imperial.dominion:impFoodStall",
+   "name": "Ration Kiosk"
+  },
+  "cafe": {
+   "prop": "imperial.dominion:impCafe",
+   "name": "Officers' Cafe"
+  },
+  "theatre": {
+   "prop": "imperial.dominion:impTheatre",
+   "name": "Imperial Auditorium"
+  },
+  "artisanWorkshop": {
+   "prop": "imperial.dominion:impArtisanWorkshop",
+   "name": "Imperial Fabrication Shop"
+  },
+  "civicWorks": {
+   "prop": "imperial.dominion:impCivicWorks",
+   "name": "Imperial Fabricator"
+  },
+  "reclaimWorks": {
+   "prop": "imperial.dominion:impReclaimWorks",
+   "name": "Imperial Reclamation Works"
+  },
+  "townFoundry": {
+   "prop": "imperial.dominion:impTownFoundry",
+   "name": "Imperial Foundry"
+  },
+  "utilityPlant": {
+   "prop": "imperial.dominion:impUtilityPlant",
+   "name": "Imperial Utility Plant"
+  },
+  "procureOffice": {
+   "prop": "imperial.dominion:impProcureOffice",
+   "name": "Imperial Procurement Office"
+  },
+  "techLibrary": {
+   "prop": "imperial.dominion:impTechLibrary",
+   "name": "Imperial Data Archive"
+  },
+  "bathhouse": {
+   "prop": "imperial.dominion:impBathhouse",
+   "name": "Imperial Sanitation Complex"
+  },
+  "waterReclaim": {
+   "prop": "imperial.dominion:impWaterReclaim",
+   "name": "Moisture Reclamation Plant"
+  },
+  "nuclearPlant": {
+   "prop": "imperial.dominion:impNuclearPlant",
+   "name": "Imperial Fusion Plant"
+  },
+  "clockTower": {
+   "prop": "imperial.dominion:impClockTower",
+   "name": "Imperial Signal Tower"
+  }
+ },
+ "//": "Imperial restyle of vanilla buildings: prop and name only; costs, power, jobs and sizes stay vanilla."
+}

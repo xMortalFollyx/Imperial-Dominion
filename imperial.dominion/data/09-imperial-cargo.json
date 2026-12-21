@@ -1,0 +1,25 @@
+{
+  "table": "CRAFT",
+  "patch": {
+    "cargoShuttle": {
+      "name": "Imperial Cargo Shuttle",
+      "prop": "imperial.dominion:imperialCargoShuttle",
+      "modelProp": "imperial.dominion:imperialCargoShuttle"
+    },
+    "cargoShuttle2": {
+      "name": "Imperial Cargo Shuttle",
+      "prop": "imperial.dominion:imperialCargoShuttle",
+      "modelProp": "imperial.dominion:imperialCargoShuttle"
+    },
+    "cargoShuttle3": {
+      "name": "Imperial Cargo Shuttle",
+      "prop": "imperial.dominion:imperialCargoShuttle",
+      "modelProp": "imperial.dominion:imperialCargoShuttle"
+    },
+    "cargoShuttle4": {
+      "name": "Imperial Cargo Shuttle",
+      "prop": "imperial.dominion:imperialCargoShuttle",
+      "modelProp": "imperial.dominion:imperialCargoShuttle"
+    }
+  }
+}

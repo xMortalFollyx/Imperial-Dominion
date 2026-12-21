@@ -1,0 +1,186 @@
+{
+  "imperial_dominion_alright": {
+    "file": "alright.mp3",
+    "vol": 0.8
+  },
+  "imperial_dominion_reports": {
+    "file": "reports.mp3",
+    "vol": 0.8
+  },
+  "imperial_dominion_going_on": {
+    "file": "going-on.mp3",
+    "vol": 0.8
+  },
+  "imperial_dominion_its_them": {
+    "file": "its-them.mp3",
+    "vol": 0.8
+  },
+  "vo_kestrel_thirty_1": {
+    "file": "vo_kestrel_thirty_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_dispatch_1": {
+    "file": "vo_kestrel_dispatch_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_dispatch_2": {
+    "file": "vo_kestrel_dispatch_2.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_medevac_1": {
+    "file": "vo_kestrel_medevac_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_extract_1": {
+    "file": "vo_kestrel_extract_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_thirty_2": {
+    "file": "vo_kestrel_thirty_2.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_final_1": {
+    "file": "vo_kestrel_final_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_landed_1": {
+    "file": "vo_kestrel_landed_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_landed_2": {
+    "file": "vo_kestrel_landed_2.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_landedx_1": {
+    "file": "vo_kestrel_landedx_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_lift_1": {
+    "file": "vo_kestrel_lift_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_mayday_1": {
+    "file": "vo_kestrel_mayday_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_request_1": {
+    "file": "vo_kestrel_request_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_anyway_1": {
+    "file": "vo_kestrel_final_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_abort_1": {
+    "file": "vo_kestrel_mayday_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_commit_1": {
+    "file": "vo_kestrel_dispatch_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_fire_1": {
+    "file": "vo_kestrel_request_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_hit_1": {
+    "file": "vo_kestrel_mayday_2.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_lift_2": {
+    "file": "vo_kestrel_lift_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_smoke_1": {
+    "file": "vo_kestrel_request_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_mayday_2": {
+    "file": "vo_kestrel_mayday_2.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  }
+}

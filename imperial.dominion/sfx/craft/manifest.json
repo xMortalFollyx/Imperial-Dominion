@@ -1,0 +1,67 @@
+{
+  "imperial_dominion_air_light_0": {
+    "file": "imperial-air-light-0.wav",
+    "vol": 1
+  },
+  "imperial_dominion_air_light_1": {
+    "file": "imperial-air-light-1.wav",
+    "vol": 1
+  },
+  "imperial_dominion_air_light_2": {
+    "file": "imperial-air-light-2.wav",
+    "vol": 1
+  },
+  "imperial_dominion_air_medium_0": {
+    "file": "imperial-air-medium-0.wav",
+    "vol": 1
+  },
+  "imperial_dominion_air_medium_1": {
+    "file": "imperial-air-medium-1.wav",
+    "vol": 1
+  },
+  "imperial_dominion_air_medium_2": {
+    "file": "imperial-air-medium-2.wav",
+    "vol": 1
+  },
+  "imperial_dominion_air_heavy_0": {
+    "file": "imperial-air-heavy-0.wav",
+    "vol": 1
+  },
+  "imperial_dominion_air_heavy_1": {
+    "file": "imperial-air-heavy-1.wav",
+    "vol": 1
+  },
+  "imperial_dominion_air_heavy_2": {
+    "file": "imperial-air-heavy-2.wav",
+    "vol": 1
+  },
+  "imperial_dominion_air_rocket_0": {
+    "file": "imperial-air-rocket-0.wav",
+    "vol": 1
+  },
+  "imperial_dominion_air_rocket_1": {
+    "file": "imperial-air-rocket-1.wav",
+    "vol": 1
+  },
+  "imperial_dominion_air_rocket_2": {
+    "file": "imperial-air-rocket-2.wav",
+    "vol": 1
+  },
+  "strafe_gun_loop": {
+    "file": "imperial-air-burst-loop.wav",
+    "loop": true,
+    "vol": 0.22
+  },
+  "imperial_dominion_air_screech_0": {
+    "file": "imperial-tie-screech-0.wav",
+    "vol": 1
+  },
+  "imperial_dominion_air_screech_1": {
+    "file": "imperial-tie-screech-1.wav",
+    "vol": 1
+  },
+  "imperial_dominion_air_screech_2": {
+    "file": "imperial-tie-screech-2.wav",
+    "vol": 1
+  }
+}

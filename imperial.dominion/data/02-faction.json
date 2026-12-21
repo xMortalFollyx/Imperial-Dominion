@@ -1,0 +1,116 @@
+[
+  {
+    "table": "CULTURES",
+    "add": {
+      "imperial.dominion:imperialNames": {
+        "label": "Imperial worlds",
+        "first": [
+          "Arven",
+          "Cassian",
+          "Dorian",
+          "Elara",
+          "Galen",
+          "Joren",
+          "Kellan",
+          "Lena",
+          "Marek",
+          "Nera"
+        ],
+        "last": [
+          "Aldren",
+          "Corven",
+          "Damar",
+          "Kast",
+          "Ordon",
+          "Renn",
+          "Voss",
+          "Wren"
+        ]
+      }
+    }
+  },
+  {
+    "table": "ROSTERS",
+    "add": {
+      "imperial.dominion:imperial": {
+        "name": "Galactic Empire",
+        "faction": "imperial.dominion:imperial",
+        "profile": "colonial",
+        "garb": "imperial.dominion:stormtrooper",
+        "names": [
+          "Imperial Trooper",
+          "Imperial Officer",
+          "Scout"
+        ],
+        "weights": {
+          "soldier": 5,
+          "officer": 1,
+          "corpsman": 0.5
+        },
+        "vehicles": [],
+        "drones": [],
+        "paint": {
+          "hFatigue": 3356218,
+          "hArmor": 15067112,
+          "hHood": 14080475,
+          "hBand": 5330524,
+          "hRust": 6317674,
+          "hMetal": 9673118,
+          "visor": 1382685
+        }
+      }
+    }
+  },
+  {
+    "table": "LIVERIES",
+    "add": {
+      "imperial.dominion:imperial": {
+        "k": "imperial.dominion:imperial",
+        "name": "Imperial",
+        "base": 12041408,
+        "base2": 5462368,
+        "acc": 2369580,
+        "cloth": 4540749,
+        "lamp": 14280173,
+        "mark": "ring",
+        "code": "IMP",
+        "pat": "band",
+        "rust": 0.01,
+        "haz": false,
+        "kit": "colonial"
+      }
+    }
+  },
+  {
+    "table": "GALAXY_KIT",
+    "add": {
+      "imperial.dominion:imperial": "colonial"
+    }
+  },
+  {
+    "table": "FACTIONS",
+    "add": {
+      "imperial.dominion:imperial": {
+        "name": "Galactic Empire",
+        "short": "Empire",
+        "glyph": "hex",
+        "col": "#89949f",
+        "roster": "imperial.dominion:imperial",
+        "culture": "imperial.dominion:imperialNames",
+        "aggression": 0.6,
+        "rep0": -30,
+        "trades": false,
+        "bribable": false,
+        "info": "An Imperial authority asserting control over distant star systems.",
+        "galaxy": {
+          "systems": 2,
+          "from": [
+            "lost",
+            "frontier"
+          ],
+          "like": "syndicate"
+        }
+      }
+    }
+  }
+]

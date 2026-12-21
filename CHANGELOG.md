@@ -1,3 +1,91 @@
+# Changelog
+
+## 3.35.5 — GitHub edition
+
+Request Assistance now works at outpost sites (it was limited to the primary base), uses the landing zone as the base centre when there is no base yard, and shows the reason in the dialog when a request is unavailable. Not verified in game.
+
+## 3.35.3 — GitHub edition
+
+Colony status panel (needs and morale text) now uses the Imperial building names: Sanitation Block, Assembly Hall, Academy, Medical Centre, Mess Hall, Quartermaster, Commissary, Officers' clubs and Cantinas. Not verified in game.
+
+## 3.35.1 — GitHub edition
+
+Added the Imperial Motor Pool (new model, name and description). Imperial Shuttle wings now fold out in flight and fold up as it lands (splits the wing panels from the hull at runtime; not verified in game). Building descriptions now capitalise the game's own text. Collect building text also dumps the founding landing-zone decal for the Outer Rim pad restyle.
+
+## 3.34.9 — GitHub edition
+
+Collect building text now also dumps the founding landing-zone / pad data and any pad-like scene objects (for the Outer Rim pad restyle).
+
+## 3.34.7 — GitHub edition
+
+Collect building text now also dumps the shuttle's 3D structure and the air-unit lists (for the folding-wings and TIE sound work).
+
+## 3.34.5 — GitHub edition
+
+Hid the Collect diagnostics, spawn code, troop code and ground forces buttons. Only Collect building text remains until the Motor Pool restyle is done.
+
+## 3.34.3 — GitHub edition
+
+Collect building text now also lists every building's key, name, size and model (and the Motor Pool row) so the Motor Pool can be restyled to fit.
+
+## 3.34.1 — GitHub edition
+
+Removed the parked shuttle from the Landing Pad and Ship Pad so they are plain pads again.
+
+Adds Star Wars descriptions for all 71 restyled buildings (an Imperial line in front of the game's own stats text; Officer Quarters keeps its officers' text), and removes the Imperial Shuttle thumbnail flicker by swapping the card picture the moment the game sets it. Not verified in game.
+
+## 3.33.1 — GitHub edition
+
+Adds an original synthesized TIE Fighter screech that plays now and then while a fighter is flying (three variants, positional, cosmetic only). Not verified in game.
+
+## 3.32.4 — GitHub edition
+
+Adds a Collect building text diagnostic button.
+
+## 3.32.3 — GitHub edition
+
+Landing Pad and Ship Pad show a parked Imperial shuttle.
+
+## 3.32.1 — GitHub edition
+
+More Imperial structures, medical crosses, Officer Quarters description, README and NOTICE updates.
+
+## 3.31.7 — GitHub edition
+
+Request Assistance only in the CAS Planner Orbital tab.
+
+## 3.31.6 — GitHub edition
+
+Craft renames applied once to reduce the Logistics card thumbnail flicker.
+
+## 3.31.5 — GitHub edition
+
+Request Assistance added to the CAS Planner Orbital tab.
+
+## 3.31.3 — GitHub edition
+
+Adds a Collect ground forces diagnostic button.
+
+## 3.31.1 — GitHub edition
+
+Walker crew look, Imperial buildings and new walker heads.
+
+## 3.30.1 — GitHub edition
+
+New looks for Request Assistance troopers, death troopers, Vader and the Sith advisor.
+
+## 3.29.1 — GitHub edition
+
+Stormtrooper armour set to the v3.24 segmented design. groundAssault unchanged.
+
+## 3.19.1 — GitHub edition
+
+Added the four-fin Imperial Cargo Shuttle, matching vehicle-deck previews and English name updates.
+
+## 3.18.1 — GitHub edition
+
+Removed supplied music files, music replacements and title-music forcing. Native game music is used.
+
 # Imperial Dominion 1.1
 
 Adds a procedural stormtrooper-inspired outfit for Imperial roster members and player Dropnauts. The documented squad selector applies to all Dropnauts regardless of gender. It changes in-world models. Custom portrait replacement is unverified.
@@ -106,44 +194,24 @@ Request Assistance now offers single-player noncombat stand-ins at the primary b
 
 ## Version 3.24 — diagnostics
 
-Adds a Collect diagnostics button to the Request Assistance panel. It lists the game's spawn-related functions, sample unit fields and weapon, archetype and gun names so real armed troopers can be built. No gameplay change.
+Adds a Collect diagnostics button to the Request Assistance panel. It lists the game's spawn-related functions, sample unit fields and weapon, archetype and gun names so real armed troopers can be built. No gameplay change. This edition ships without music files and uses the native game music.
 
 
-## Version 3.25.0 — spawn code collector
+## Version 3.25.1 — spawn code collector
 
 Adds a Collect spawn code button to the Request Assistance panel. It reads the running game's spawn and combat functions and the soldier, weapon and walker rows, shows them in the panel and saves them as a text file, so armed troopers, the lightsaber and walker weapons can be written against the real code. No gameplay change.
 
 
-## Version 3.26.0 — building list in the collector
+## Version 3.26.1 — building list in the collector
 
 The Collect spawn code file now also lists every building with its footprint and model, plus the colony prop table, so Imperial-styled structures can be built to fit. No gameplay change.
 
 
-## Version 3.27.0 — walker weapons and troop-code collector
+## Version 3.27.1 — walker weapons and troop-code collector
 
 The AT-ST and AT-AT now fire green laser bolts with new original firing sounds: a sharp twin-pulse chatter for the AT-ST and a deep, ringing boom for the AT-AT, including its coaxial gun. They use their own weapon rows, so other vehicles keep their sounds and tracer colours. Adds a Collect troop code button for the friendly-defender and hit-handling code that armed troopers and the lightsaber deflect need. Request Assistance units are unchanged.
 
 
-## Version 3.28.0 — armed reinforcements
+## Version 3.28.1 — armed reinforcements
 
 Request Assistance now deploys armed units through the game's own Ground Forces spawner, so they defend the base like militia. Stormtroopers carry carbines. Death troopers carry the light machine gun, have extra health and armour and use the Drop Leader voice lines. Vader and the Sith advisor carry a new red lightsaber weapon with its own model, and Vader has a 25% chance to deflect a hit with a saber clash sound. Reinforcements still leave after 15 minutes or when all are lost. A failed deployment shows its reason and spends nothing. In-game behaviour has not been verified.
-
-## Version 3.29
-
-Stormtrooper armour restored to the v3.24 segmented design (new helmet, layered chest, ribbed abdomen, back plate, jointed legs). groundAssault armour unchanged.
-
-## Version 3.30
-
-Request Assistance units get new procedural looks: troopers use the v3.24 stormtrooper armour, death troopers a black recolour with green visor strip and chest lights, Darth Vader a rebuilt helmet, chest box and cape, and the Sith advisor a hooded red robe with a masked face. In-game look not yet verified.
-
-## Version 3.31
-
-AT-AT driver look for walker crews. 47 vanilla buildings restyled as Imperial structures (grey durasteel blocks with red or blue trim; prop and name only, costs and function unchanged). New AT-AT and AT-ST heads with chin cannons on the walker turrets. Not verified in game.
-
-## Version 3.31.2
-
-Adds a Collect ground forces diagnostic button to the Request Assistance dialog.
-
-## Version 3.31.4
-
-Request Assistance is now also added to the new CAS Planner Orbital tab, beside Reinforcements.

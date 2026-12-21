@@ -1,0 +1,136 @@
+{
+ "id": "imperial.dominion:impWall",
+ "name": "Imperial Wall Segment",
+ "origin": [
+  0,
+  0
+ ],
+ "tiles": {
+  "hull": {
+   "color": "#9aa1a8",
+   "mat": "metal",
+   "fx": [
+    [
+     "panels",
+     4,
+     2
+    ],
+    [
+     "edges"
+    ]
+   ]
+  },
+  "dark": {
+   "color": "#434a51",
+   "mat": "metal",
+   "fx": [
+    [
+     "edges"
+    ]
+   ]
+  },
+  "trim": {
+   "color": "#69727a",
+   "mat": "metal",
+   "fx": [
+    [
+     "rivets",
+     20
+    ]
+   ]
+  },
+  "light": {
+   "color": "#c9ced2",
+   "mat": "metal",
+   "fx": [
+    [
+     "panels",
+     3,
+     2
+    ]
+   ]
+  },
+  "red": {
+   "color": "#a32525",
+   "mat": "painted"
+  },
+  "blue": {
+   "color": "#2c5f9e",
+   "mat": "painted"
+  },
+  "win": {
+   "color": "#0e1a22",
+   "mat": "glass"
+  },
+  "lamp": {
+   "color": "#bfe4ff",
+   "mat": "glass"
+  },
+  "glass": {
+   "color": "#2a3a46",
+   "mat": "glass"
+  }
+ },
+ "parts": [
+  {
+   "op": "box",
+   "tile": "dark",
+   "w": 4,
+   "h": 0.35,
+   "d": 0.8,
+   "x": 0,
+   "y": 0,
+   "z": 0
+  },
+  {
+   "op": "box",
+   "tile": "hull",
+   "w": 3.8,
+   "h": 1.9,
+   "d": 0.6,
+   "x": 0,
+   "y": 0.35,
+   "z": 0
+  },
+  {
+   "op": "box",
+   "tile": "trim",
+   "w": 3.9,
+   "h": 0.18,
+   "d": 0.7,
+   "x": 0,
+   "y": 2.25,
+   "z": 0
+  },
+  {
+   "op": "box",
+   "tile": "red",
+   "w": 3.85,
+   "h": 0.06,
+   "d": 0.65,
+   "x": 0,
+   "y": 1.32,
+   "z": 0
+  },
+  {
+   "op": "box",
+   "tile": "trim",
+   "w": 0.35,
+   "h": 2.4,
+   "d": 0.9,
+   "x": -1.8,
+   "y": 0,
+   "z": 0
+  },
+  {
+   "op": "box",
+   "tile": "trim",
+   "w": 0.35,
+   "h": 2.4,
+   "d": 0.9,
+   "x": 1.8,
+   "y": 0,
+   "z": 0
+  }
+ ]
+}

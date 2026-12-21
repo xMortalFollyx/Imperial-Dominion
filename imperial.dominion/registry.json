@@ -294,6 +294,36 @@
    ]
   },
   {
+   "id": "imperial.dominion:imperialAtatHead",
+   "name": "Imperial AT-AT head",
+   "description": "Walker head (turret ring at origin, guns +X)",
+   "bbox": [
+    6.4,
+    2.37,
+    2.28
+   ],
+   "worlds": [
+    "units-friendly"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:imperialAtstHead",
+   "name": "Imperial AT-ST head",
+   "description": "Walker head (turret ring at origin, guns +X)",
+   "bbox": [
+    3.95,
+    1.78,
+    1.73
+   ],
+   "worlds": [
+    "units-friendly"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
    "id": "imperial.dominion:impBarrier",
    "name": "Durasteel Barrier",
    "description": "Imperial restyle of the barrier building",
@@ -464,7 +494,7 @@
    "description": "Imperial restyle of the medTent building",
    "bbox": [
     5.8,
-    3.3,
+    3.2,
     4.3
    ],
    "worlds": [
@@ -541,6 +571,21 @@
     3.3,
     2.7,
     2.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impMotorPool",
+   "name": "Imperial Motor Pool",
+   "description": "Imperial restyle of the motorPool building",
+   "bbox": [
+    7.8,
+    7.02,
+    5.8
    ],
    "worlds": [
     "colony"
@@ -689,7 +734,7 @@
    "description": "Imperial restyle of the clinic building",
    "bbox": [
     6.8,
-    3.7,
+    3.6,
     4.8
    ],
    "worlds": [
@@ -704,7 +749,7 @@
    "description": "Imperial restyle of the hospital building",
    "bbox": [
     11.8,
-    5.9,
+    7.82,
     9.8
    ],
    "worlds": [
@@ -999,31 +1044,361 @@
    "placeholder": false
   },
   {
-   "id": "imperial.dominion:imperialAtatHead",
-   "name": "Imperial AT-AT head",
-   "description": "Walker head (turret ring at origin, guns +X)",
+   "id": "imperial.dominion:impHabitat",
+   "name": "Imperial Habitat Module",
+   "description": "Imperial restyle of the habitat building",
    "bbox": [
-    6.4,
-    2.37,
-    2.28
+    5.8,
+    3.5,
+    3.8
    ],
    "worlds": [
-    "units-friendly"
+    "colony"
    ],
    "source": "module",
    "placeholder": false
   },
   {
-   "id": "imperial.dominion:imperialAtstHead",
-   "name": "Imperial AT-ST head",
-   "description": "Walker head (turret ring at origin, guns +X)",
+   "id": "imperial.dominion:impGreenhouse",
+   "name": "Imperial Hydroponics",
+   "description": "Imperial restyle of the greenhouse building",
    "bbox": [
-    3.95,
-    1.78,
-    1.73
+    5.8,
+    3.85,
+    3.8
    ],
    "worlds": [
-    "units-friendly"
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impShipPad",
+   "name": "Imperial Ship Pad",
+   "description": "Imperial restyle of the shipPad building",
+   "bbox": [
+    11.6,
+    0.53,
+    11.6
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impMulePad",
+   "name": "Imperial Supply Pad",
+   "description": "Imperial restyle of the mulePad building",
+   "bbox": [
+    31.6,
+    0.53,
+    31.6
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impMusterYard",
+   "name": "Imperial Muster Yard",
+   "description": "Imperial restyle of the musterYard building",
+   "bbox": [
+    11.6,
+    0.53,
+    9.6
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impRevitYard",
+   "name": "Imperial Revitalisation Yard",
+   "description": "Imperial restyle of the revitYard building",
+   "bbox": [
+    9.6,
+    0.53,
+    7.6
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impShopRow",
+   "name": "Imperial Commissary Row",
+   "description": "Imperial restyle of the shopRow building",
+   "bbox": [
+    11.8,
+    3.5,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impMarketHall",
+   "name": "Imperial Trade Hall",
+   "description": "Imperial restyle of the marketHall building",
+   "bbox": [
+    11.8,
+    5.5,
+    9.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impMarketExchange",
+   "name": "Imperial Exchange Hall",
+   "description": "Imperial restyle of the marketExchange building",
+   "bbox": [
+    11.8,
+    7.42,
+    9.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impMarketStalls",
+   "name": "Imperial Supply Stalls",
+   "description": "Imperial restyle of the marketStalls building",
+   "bbox": [
+    5.8,
+    2.9,
+    3.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impFoodStall",
+   "name": "Ration Kiosk",
+   "description": "Imperial restyle of the foodStall building",
+   "bbox": [
+    2.8,
+    2.7,
+    2.3
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impCafe",
+   "name": "Officers' Cafe",
+   "description": "Imperial restyle of the cafe building",
+   "bbox": [
+    4.8,
+    3.3,
+    3.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impTheatre",
+   "name": "Imperial Auditorium",
+   "description": "Imperial restyle of the theatre building",
+   "bbox": [
+    11.8,
+    6.1,
+    9.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impArtisanWorkshop",
+   "name": "Imperial Fabrication Shop",
+   "description": "Imperial restyle of the artisanWorkshop building",
+   "bbox": [
+    6.8,
+    4.42,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impCivicWorks",
+   "name": "Imperial Fabricator",
+   "description": "Imperial restyle of the civicWorks building",
+   "bbox": [
+    7.8,
+    6.82,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impReclaimWorks",
+   "name": "Imperial Reclamation Works",
+   "description": "Imperial restyle of the reclaimWorks building",
+   "bbox": [
+    6.8,
+    4.62,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impTownFoundry",
+   "name": "Imperial Foundry",
+   "description": "Imperial restyle of the townFoundry building",
+   "bbox": [
+    7.8,
+    5.02,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impUtilityPlant",
+   "name": "Imperial Utility Plant",
+   "description": "Imperial restyle of the utilityPlant building",
+   "bbox": [
+    5.8,
+    5.02,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impProcureOffice",
+   "name": "Imperial Procurement Office",
+   "description": "Imperial restyle of the procureOffice building",
+   "bbox": [
+    7.8,
+    6.42,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impTechLibrary",
+   "name": "Imperial Data Archive",
+   "description": "Imperial restyle of the techLibrary building",
+   "bbox": [
+    7.8,
+    4.9,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impBathhouse",
+   "name": "Imperial Sanitation Complex",
+   "description": "Imperial restyle of the bathhouse building",
+   "bbox": [
+    8.8,
+    3.7,
+    6.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impWaterReclaim",
+   "name": "Moisture Reclamation Plant",
+   "description": "Imperial restyle of the waterReclaim building",
+   "bbox": [
+    6.8,
+    4.42,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impNuclearPlant",
+   "name": "Imperial Fusion Plant",
+   "description": "Imperial restyle of the nuclearPlant building",
+   "bbox": [
+    11.8,
+    8.62,
+    9.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impClockTower",
+   "name": "Imperial Signal Tower",
+   "description": "Imperial restyle of the clockTower building",
+   "bbox": [
+    4.0,
+    9.32,
+    4.0
+   ],
+   "worlds": [
+    "colony"
    ],
    "source": "module",
    "placeholder": false

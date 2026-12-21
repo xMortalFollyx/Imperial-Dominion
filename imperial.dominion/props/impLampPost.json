@@ -1,0 +1,114 @@
+{
+ "id": "imperial.dominion:impLampPost",
+ "name": "Imperial Lamp Post",
+ "origin": [
+  0,
+  0
+ ],
+ "tiles": {
+  "hull": {
+   "color": "#9aa1a8",
+   "mat": "metal",
+   "fx": [
+    [
+     "panels",
+     4,
+     2
+    ],
+    [
+     "edges"
+    ]
+   ]
+  },
+  "dark": {
+   "color": "#434a51",
+   "mat": "metal",
+   "fx": [
+    [
+     "edges"
+    ]
+   ]
+  },
+  "trim": {
+   "color": "#69727a",
+   "mat": "metal",
+   "fx": [
+    [
+     "rivets",
+     20
+    ]
+   ]
+  },
+  "light": {
+   "color": "#c9ced2",
+   "mat": "metal",
+   "fx": [
+    [
+     "panels",
+     3,
+     2
+    ]
+   ]
+  },
+  "red": {
+   "color": "#a32525",
+   "mat": "painted"
+  },
+  "blue": {
+   "color": "#2c5f9e",
+   "mat": "painted"
+  },
+  "win": {
+   "color": "#0e1a22",
+   "mat": "glass"
+  },
+  "lamp": {
+   "color": "#bfe4ff",
+   "mat": "glass"
+  },
+  "glass": {
+   "color": "#2a3a46",
+   "mat": "glass"
+  }
+ },
+ "parts": [
+  {
+   "op": "cyl",
+   "tile": "dark",
+   "r": 0.24,
+   "h": 0.2,
+   "x": 0,
+   "y": 0,
+   "z": 0
+  },
+  {
+   "op": "cyl",
+   "tile": "trim",
+   "r": 0.072,
+   "h": 2.8,
+   "x": 0,
+   "y": 0.2,
+   "z": 0
+  },
+  {
+   "op": "box",
+   "tile": "dark",
+   "w": 0.54,
+   "h": 0.2,
+   "d": 0.3,
+   "x": 0,
+   "y": 3.0,
+   "z": 0
+  },
+  {
+   "op": "box",
+   "tile": "lamp",
+   "w": 0.45,
+   "h": 0.1,
+   "d": 0.24,
+   "x": 0,
+   "y": 2.9,
+   "z": 0
+  }
+ ]
+}

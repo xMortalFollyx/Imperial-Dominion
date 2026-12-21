@@ -1,0 +1,11 @@
+{
+  "table": "VEHICLES",
+  "patch": {
+    "picketWalker": {
+      "name": "AT-ST"
+    },
+    "bastionWalker": {
+      "name": "AT-AT"
+    }
+  }
+}

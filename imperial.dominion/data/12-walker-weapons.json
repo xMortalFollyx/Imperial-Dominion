@@ -1,0 +1,63 @@
+[
+ {
+  "//": "AT-AT and AT-ST weapons: copies of the game's vehicle guns with green tracers and new firing sounds. Other vehicles keep the originals.",
+  "table": "WEAPONS",
+  "add": {
+   "imperial.dominion:atstCannon": {
+    "range": 34,
+    "cd": 0.16,
+    "burst": 6,
+    "burstGap": 1.7,
+    "dmg": 14,
+    "acc": 0.5,
+    "tracer": 6094704,
+    "ap": 6,
+    "sound": "imperial_atst",
+    "splash": [
+     0.3,
+     1.6
+    ],
+    "aa": true
+   },
+   "imperial.dominion:atatCannon": {
+    "range": 75,
+    "cd": 0.1,
+    "burst": 1,
+    "burstGap": 5.5,
+    "dmg": 130,
+    "acc": 0.7,
+    "tracer": 6094704,
+    "ap": 30,
+    "sound": "imperial_atat",
+    "shell": [
+     1.6,
+     5.5
+    ],
+    "speed": 85
+   },
+   "imperial.dominion:atatCoax": {
+    "range": 30,
+    "cd": 0.09,
+    "burst": 12,
+    "burstGap": 1.2,
+    "dmg": 7,
+    "acc": 0.42,
+    "tracer": 6094704,
+    "ap": 2,
+    "sound": "imperial_atst"
+   }
+  }
+ },
+ {
+  "table": "VEHICLES",
+  "patch": {
+   "picketWalker": {
+    "weapon": "imperial.dominion:atstCannon"
+   },
+   "bastionWalker": {
+    "weapon": "imperial.dominion:atatCannon",
+    "weapon2": "imperial.dominion:atatCoax"
+   }
+  }
+ }
+]

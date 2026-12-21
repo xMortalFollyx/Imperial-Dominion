@@ -1,0 +1,150 @@
+{
+ "id": "imperial.dominion:impWaterTower",
+ "name": "Water Reclamation Tower",
+ "origin": [
+  0,
+  0
+ ],
+ "tiles": {
+  "hull": {
+   "color": "#9aa1a8",
+   "mat": "metal",
+   "fx": [
+    [
+     "panels",
+     4,
+     2
+    ],
+    [
+     "edges"
+    ]
+   ]
+  },
+  "dark": {
+   "color": "#434a51",
+   "mat": "metal",
+   "fx": [
+    [
+     "edges"
+    ]
+   ]
+  },
+  "trim": {
+   "color": "#69727a",
+   "mat": "metal",
+   "fx": [
+    [
+     "rivets",
+     20
+    ]
+   ]
+  },
+  "light": {
+   "color": "#c9ced2",
+   "mat": "metal",
+   "fx": [
+    [
+     "panels",
+     3,
+     2
+    ]
+   ]
+  },
+  "red": {
+   "color": "#a32525",
+   "mat": "painted"
+  },
+  "blue": {
+   "color": "#2c5f9e",
+   "mat": "painted"
+  },
+  "win": {
+   "color": "#0e1a22",
+   "mat": "glass"
+  },
+  "lamp": {
+   "color": "#bfe4ff",
+   "mat": "glass"
+  },
+  "glass": {
+   "color": "#2a3a46",
+   "mat": "glass"
+  }
+ },
+ "parts": [
+  {
+   "op": "box",
+   "tile": "dark",
+   "w": 3.5,
+   "h": 0.4,
+   "d": 3.5,
+   "x": 0,
+   "y": 0,
+   "z": 0
+  },
+  {
+   "op": "cyl",
+   "tile": "trim",
+   "r": 0.12,
+   "h": 3.0,
+   "x": -1.12,
+   "y": 0.4,
+   "z": -1.12
+  },
+  {
+   "op": "cyl",
+   "tile": "trim",
+   "r": 0.12,
+   "h": 3.0,
+   "x": -1.12,
+   "y": 0.4,
+   "z": 1.12
+  },
+  {
+   "op": "cyl",
+   "tile": "trim",
+   "r": 0.12,
+   "h": 3.0,
+   "x": 1.12,
+   "y": 0.4,
+   "z": -1.12
+  },
+  {
+   "op": "cyl",
+   "tile": "trim",
+   "r": 0.12,
+   "h": 3.0,
+   "x": 1.12,
+   "y": 0.4,
+   "z": 1.12
+  },
+  {
+   "op": "cyl",
+   "tile": "hull",
+   "r": 1.47,
+   "h": 3.0,
+   "x": 0,
+   "y": 3.4,
+   "z": 0
+  },
+  {
+   "op": "cone",
+   "tile": "dark",
+   "r": 1.54,
+   "h": 0.5,
+   "x": 0,
+   "y": 6.4,
+   "z": 0,
+   "seg": 8
+  },
+  {
+   "op": "cyl",
+   "tile": "red",
+   "r": 1.505,
+   "h": 0.1,
+   "x": 0,
+   "y": 4.72,
+   "z": 0
+  }
+ ]
+}

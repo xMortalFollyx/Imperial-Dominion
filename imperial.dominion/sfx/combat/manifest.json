@@ -1,0 +1,532 @@
+{
+ "clips": {
+  "rifle": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.8
+  },
+  "hrifle": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.82
+  },
+  "smg": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.7
+  },
+  "pistol": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.66
+  },
+  "mg": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.82
+  },
+  "hmg": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.95
+  },
+  "marksman": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.92
+  },
+  "shotgun": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.95
+  },
+  "vmg": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.85
+  },
+  "autocannon": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.95
+  },
+  "cannon": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 1
+  },
+  "spg": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 1
+  },
+  "aa": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.95
+  },
+  "wpn_carbine": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.8
+  },
+  "wpn_bullpup": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.78
+  },
+  "wpn_battleRifle": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.86
+  },
+  "wpn_dmr": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.92
+  },
+  "wpn_machinePistol": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.7
+  },
+  "wpn_pdw": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.7
+  },
+  "wpn_autoShotgun": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.95
+  },
+  "wpn_doubleBarrel": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 1
+  },
+  "wpn_lmg": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.84
+  },
+  "wpn_hmg": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.95
+  },
+  "wpn_antiMateriel": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 1
+  },
+  "wpn_revolver": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.8
+  },
+  "wpn_pulseRifle": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.78
+  },
+  "wpn_rpg": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 1
+  },
+  "wpn_atMissile": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.95
+  },
+  "wpn_recoilless": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 1
+  },
+  "wpn_thermobaric": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 1
+  },
+  "wpn_revolverGl": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.85
+  },
+  "wpn_mortar": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.9
+  },
+  "wpn_railgun": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 1
+  },
+  "wpn_plasma": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.9
+  },
+  "wpn_ddBeam": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.8
+  },
+  "wpn_rifle": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.8
+  },
+  "wpn_smg": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.7
+  },
+  "wpn_mg": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.82
+  },
+  "wpn_marksman": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.92
+  },
+  "wpn_shotgun": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.95
+  },
+  "wpn_launcher": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.8
+  },
+  "wpn_sidearm": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.66
+  },
+  "wpn_hRifle": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.82
+  },
+  "wpn_hSmg": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.7
+  },
+  "wpn_hMarksman": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.92
+  },
+  "wpn_hGrenadier": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.82
+  },
+  "wpn_rifle@crude": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.8
+  },
+  "wpn_smg@crude": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.7
+  },
+  "wpn_marksman@crude": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.92
+  },
+  "wpn_mg@crude": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.84
+  },
+  "wpn_shotgun@crude": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.95
+  },
+  "wpn_pistol@crude": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.66
+  },
+  "wpn_rifle@military": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.8
+  },
+  "wpn_smg@military": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.7
+  },
+  "wpn_marksman@military": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.92
+  },
+  "wpn_mg@military": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.84
+  },
+  "wpn_shotgun@military": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.95
+  },
+  "wpn_pistol@military": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.66
+  },
+  "wpn_rifle@exotic": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.8
+  },
+  "wpn_smg@exotic": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.7
+  },
+  "wpn_marksman@exotic": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.92
+  },
+  "wpn_mg@exotic": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.84
+  },
+  "wpn_shotgun@exotic": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.95
+  },
+  "wpn_pistol@exotic": {
+   "files": [
+    "heavy-blaster-a.wav",
+    "heavy-blaster-b.wav",
+    "heavy-blaster-c.wav"
+   ],
+   "gain": 0.66
+  },
+  "imperial_atat": {
+   "files": [
+    "walker-atat-0.wav",
+    "walker-atat-1.wav",
+    "walker-atat-2.wav"
+   ],
+   "gain": 1.0
+  },
+  "imperial_atst": {
+   "files": [
+    "walker-atst-0.wav",
+    "walker-atst-1.wav",
+    "walker-atst-2.wav"
+   ],
+   "gain": 0.9
+  }
+ }
+}

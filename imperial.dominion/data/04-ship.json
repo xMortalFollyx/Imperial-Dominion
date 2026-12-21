@@ -1,0 +1,20 @@
+{
+  "table": "SHIPS",
+  "add": {
+    "imperial.dominion:imperialClass": {
+      "name": "IMPERIAL STAR DESTROYER",
+      "label": "Imperial Star Destroyer",
+      "blurb": "A grey, wedge-shaped Imperial command vessel.",
+      "hull": 100,
+      "toughness": 1.1,
+      "speed": 5,
+      "foodCap": 280,
+      "stores": {
+        "credits": -10,
+        "supply": 30,
+        "food": -15
+      },
+      "marker": "imperial.dominion:imperialMarker"
+    }
+  }
+}

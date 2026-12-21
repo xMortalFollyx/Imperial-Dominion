@@ -1,0 +1,9 @@
+{
+  "table": "CRAFT",
+  "patch": {
+    "gunship": {
+      "prop": "imperial.dominion:imperialGunship",
+      "modelProp": "imperial.dominion:imperialGunship"
+    }
+  }
+}

@@ -1,8 +1,0 @@
-{
-  "id": "imperial.dominion",
-  "name": "Imperial Dominion",
-  "version": "3.31.4",
-  "author": "Imperial Dominion",
-  "description": "Imperial faction visuals, aircraft, dialogue and music for Dropnauts.",
-  "script": "main.js"
-}

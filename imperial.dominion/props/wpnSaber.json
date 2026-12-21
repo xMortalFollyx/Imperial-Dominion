@@ -1,0 +1,74 @@
+{
+ "id": "imperial.dominion:wpnSaber",
+ "name": "Red lightsaber",
+ "origin": [
+  0,
+  0
+ ],
+ "tiles": {
+  "hilt": {
+   "color": "#2b2f35",
+   "mat": "metal"
+  },
+  "emit": {
+   "color": "#8a9097",
+   "mat": "metal"
+  },
+  "blade": {
+   "color": "#ff2a2a",
+   "mat": "painted"
+  }
+ },
+ "parts": [
+  {
+   "op": "box",
+   "tile": "hilt",
+   "w": 0.26,
+   "h": 0.05,
+   "d": 0.05,
+   "x": 0.03,
+   "y": 0,
+   "z": 0,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "emit",
+   "w": 0.05,
+   "h": 0.07,
+   "d": 0.07,
+   "x": 0.17,
+   "y": 0,
+   "z": 0,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "blade",
+   "w": 1.0,
+   "h": 0.06,
+   "d": 0.06,
+   "x": 0.67,
+   "y": 0,
+   "z": 0,
+   "center": true
+  }
+ ],
+ "hand": {
+  "grip": [
+   0,
+   0,
+   0
+  ],
+  "fore": [
+   0.2,
+   0,
+   0
+  ],
+  "muzzle": [
+   1.17,
+   0,
+   0
+  ]
+ }
+}
