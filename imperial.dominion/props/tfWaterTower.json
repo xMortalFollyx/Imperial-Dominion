@@ -1,0 +1,195 @@
+{
+ "id": "imperial.dominion:tfWaterTower",
+ "name": "Water Reclamation Tower",
+ "origin": [
+  0,
+  0
+ ],
+ "tiles": {
+  "hull": {
+   "color": "#c4aa72",
+   "mat": "metal",
+   "fx": [
+    [
+     "panels",
+     4,
+     2
+    ],
+    [
+     "edges"
+    ]
+   ]
+  },
+  "dark": {
+   "color": "#4a3b26",
+   "mat": "metal",
+   "fx": [
+    [
+     "edges"
+    ]
+   ]
+  },
+  "trim": {
+   "color": "#8a6b3a",
+   "mat": "metal",
+   "fx": [
+    [
+     "rivets",
+     20
+    ]
+   ]
+  },
+  "light": {
+   "color": "#e3d4a2",
+   "mat": "metal",
+   "fx": [
+    [
+     "panels",
+     3,
+     2
+    ]
+   ]
+  },
+  "red": {
+   "color": "#b8561a",
+   "mat": "painted"
+  },
+  "blue": {
+   "color": "#2f7f86",
+   "mat": "painted"
+  },
+  "win": {
+   "color": "#10272b",
+   "mat": "glass"
+  },
+  "lamp": {
+   "color": "#ffcf6a",
+   "mat": "glass"
+  },
+  "glass": {
+   "color": "#27484d",
+   "mat": "glass"
+  }
+ },
+ "parts": [
+  {
+   "op": "box",
+   "tile": "dark",
+   "w": 3.5,
+   "h": 0.4,
+   "d": 3.5,
+   "x": 0,
+   "y": 0,
+   "z": 0
+  },
+  {
+   "op": "cyl",
+   "tile": "trim",
+   "r": 0.12,
+   "h": 3.0,
+   "x": -1.12,
+   "y": 0.4,
+   "z": -1.12
+  },
+  {
+   "op": "cyl",
+   "tile": "trim",
+   "r": 0.12,
+   "h": 3.0,
+   "x": -1.12,
+   "y": 0.4,
+   "z": 1.12
+  },
+  {
+   "op": "cyl",
+   "tile": "trim",
+   "r": 0.12,
+   "h": 3.0,
+   "x": 1.12,
+   "y": 0.4,
+   "z": -1.12
+  },
+  {
+   "op": "cyl",
+   "tile": "trim",
+   "r": 0.12,
+   "h": 3.0,
+   "x": 1.12,
+   "y": 0.4,
+   "z": 1.12
+  },
+  {
+   "op": "cyl",
+   "tile": "hull",
+   "r": 1.47,
+   "h": 3.0,
+   "x": 0,
+   "y": 3.4,
+   "z": 0
+  },
+  {
+   "op": "cone",
+   "tile": "dark",
+   "r": 1.54,
+   "h": 0.5,
+   "x": 0,
+   "y": 6.4,
+   "z": 0,
+   "seg": 8
+  },
+  {
+   "op": "cyl",
+   "tile": "red",
+   "r": 1.505,
+   "h": 0.1,
+   "x": 0,
+   "y": 4.72,
+   "z": 0
+  },
+  {
+   "op": "cyl",
+   "tile": "trim",
+   "r": 0.38,
+   "h": 0.28,
+   "x": 0.98,
+   "y": 6.9,
+   "z": -0.98
+  },
+  {
+   "op": "cyl",
+   "tile": "dark",
+   "r": 0.3,
+   "h": 0.12,
+   "x": 0.98,
+   "y": 7.18,
+   "z": -0.98
+  },
+  {
+   "op": "cyl",
+   "tile": "lamp",
+   "r": 0.15,
+   "h": 0.06,
+   "x": 0.98,
+   "y": 7.3,
+   "z": -0.98
+  },
+  {
+   "op": "cyl",
+   "tile": "trim",
+   "r": 0.04,
+   "h": 1.1,
+   "x": -1.05,
+   "y": 6.9,
+   "z": 0.875
+  },
+  {
+   "op": "cyl",
+   "tile": "lamp",
+   "r": 0.08,
+   "h": 0.1,
+   "x": -1.05,
+   "y": 8.0,
+   "z": 0.875
+  }
+ ]
+}

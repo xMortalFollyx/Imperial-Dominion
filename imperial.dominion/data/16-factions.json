@@ -1,0 +1,29 @@
+[
+  {
+    "table": "SHIPS",
+    "add": {
+      "imperial.dominion:tradeClass": {
+        "name": "TRADE FEDERATION CORE SHIP",
+        "label": "Trade Federation Core Ship",
+        "blurb": "A vast ring-and-sphere freighter-carrier crewed by battle droids.",
+        "hull": 110,
+        "toughness": 1.0,
+        "speed": 4,
+        "foodCap": 200,
+        "stores": { "credits": 20, "supply": 30, "food": -25 },
+        "marker": "imperial.dominion:imperialMarker"
+      },
+      "imperial.dominion:rebelClass": {
+        "name": "REBEL INTERREGNUM CRUISER",
+        "label": "Rebel Interregnum Cruiser",
+        "blurb": "A long, dark Alliance cruiser with a red dorsal stripe.",
+        "hull": 90,
+        "toughness": 0.9,
+        "speed": 6,
+        "foodCap": 300,
+        "stores": { "credits": -20, "supply": 40, "food": 10 },
+        "marker": "imperial.dominion:imperialMarker"
+      }
+    }
+  }
+]

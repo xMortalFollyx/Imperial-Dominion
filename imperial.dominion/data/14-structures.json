@@ -74,6 +74,66 @@
    "prop": "imperial.dominion:impMotorPool",
    "name": "Imperial Motor Pool"
   },
+  "habBlock": {
+   "prop": "imperial.dominion:impHabBlock",
+   "name": "Imperial Worker Hab Block"
+  },
+  "habPodRow": {
+   "prop": "imperial.dominion:impHabPodRow",
+   "name": "Imperial Hab Pod Row"
+  },
+  "diner": {
+   "prop": "imperial.dominion:impDiner",
+   "name": "Garrison Diner"
+  },
+  "foodHall": {
+   "prop": "imperial.dominion:impFoodHall",
+   "name": "Imperial Mess Complex"
+  },
+  "noodleBar": {
+   "prop": "imperial.dominion:impNoodleBar",
+   "name": "Imperial Noodle Bar"
+  },
+  "grillPit": {
+   "prop": "imperial.dominion:impGrillPit",
+   "name": "Garrison Grill"
+  },
+  "containerFlats": {
+   "prop": "imperial.dominion:impContainerFlats",
+   "name": "Imperial Trooper Flats"
+  },
+  "terraceRow": {
+   "prop": "imperial.dominion:impTerraceRow",
+   "name": "Imperial Quarters Row"
+  },
+  "apartmentTower": {
+   "prop": "imperial.dominion:impApartmentTower",
+   "name": "Imperial Hab Tower"
+  },
+  "highRise": {
+   "prop": "imperial.dominion:impHighRise",
+   "name": "Imperial High-Rise Habs"
+  },
+  "laborExchange": {
+   "prop": "imperial.dominion:impLaborExchange",
+   "name": "Imperial Labour Bureau"
+  },
+  "barterExchange": {
+   "prop": "imperial.dominion:impBarterExchange",
+   "name": "Imperial Barter Exchange"
+  },
+  "academy": {
+   "prop": "imperial.dominion:impAcademy",
+   "name": "Imperial Military Academy"
+  },
+  "policeStation": {
+   "prop": "imperial.dominion:impPoliceStation",
+   "name": "Imperial Security Post"
+  },
+  "govOffice": {
+   "prop": "imperial.dominion:impGovOffice",
+   "name": "Imperial Governor's Office"
+  },
   "fuelDepot": {
    "prop": "imperial.dominion:impFuelDepot",
    "name": "Fuel Depot"
@@ -286,6 +346,22 @@
   "nuclearPlant": {
    "prop": "imperial.dominion:impNuclearPlant",
    "name": "Imperial Fusion Plant"
+  },
+  "corpOffice": {
+   "prop": "imperial.dominion:impCorpOffice",
+   "name": "Imperial Commerce Tower"
+  },
+  "barracks": {
+   "prop": "imperial.dominion:impBarracks",
+   "name": "Imperial Barracks"
+  },
+  "quonset": {
+   "prop": "imperial.dominion:impQuonset",
+   "name": "Imperial Barracks Hall"
+  },
+  "armyBarracks": {
+   "prop": "imperial.dominion:impArmyBarracks",
+   "name": "Imperial Barracks Complex"
   },
   "clockTower": {
    "prop": "imperial.dominion:impClockTower",

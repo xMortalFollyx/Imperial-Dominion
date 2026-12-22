@@ -38,3 +38,7 @@ The Drop Leader uses the four original Voicy recordings. Other male squad member
 Trooper recordings are limited to their assigned peaceful or combat contexts. Events without a matching recording are silent. The game may still display its native subtitle. The original “It's them” clip remains reserved for the leader's engagement call.
 
 The mod assigns the leader voice by squad role, independently of the galaxy seed. Voice selection can briefly lag a role change. Reload mods and restart the game to test the updated version.
+
+## Version 3.40
+
+The lines that were silent now reuse the supplied trooper recordings: grenade, lased, nade out and throw back use the urgent incoming call; wounded uses the pain call; lost uses Trooper Down; last magazine uses Reloading; blindfire uses Suppressing; lights out uses Seeking Cover; charging, melee, boarders and shot out use Contact; splash uses Kill; capture, medic coming, secure and garrison use Affirm; stand-down uses Moving.

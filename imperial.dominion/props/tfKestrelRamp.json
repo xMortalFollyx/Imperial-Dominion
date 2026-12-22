@@ -1,0 +1,210 @@
+{
+ "id": "imperial.dominion:tfKestrelRamp",
+ "name": "Federation transport ramp",
+ "origin": [
+  0,
+  0
+ ],
+ "flat": true,
+ "parts": [
+  {
+   "op": "box",
+   "tile": "trim",
+   "x": -1.45,
+   "y": 0.12,
+   "z": 0,
+   "w": 2.9,
+   "h": 0.2,
+   "d": 2.65,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "hull",
+   "x": -1.45,
+   "y": 0.23,
+   "z": 0,
+   "w": 2.75,
+   "h": 0.05,
+   "d": 2.45,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "dark",
+   "x": -0.25,
+   "y": 0.27,
+   "z": 0,
+   "w": 0.06,
+   "h": 0.03,
+   "d": 2.25,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "dark",
+   "x": -0.6,
+   "y": 0.27,
+   "z": 0,
+   "w": 0.06,
+   "h": 0.03,
+   "d": 2.25,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "dark",
+   "x": -0.95,
+   "y": 0.27,
+   "z": 0,
+   "w": 0.06,
+   "h": 0.03,
+   "d": 2.25,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "dark",
+   "x": -1.2999999999999998,
+   "y": 0.27,
+   "z": 0,
+   "w": 0.06,
+   "h": 0.03,
+   "d": 2.25,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "dark",
+   "x": -1.65,
+   "y": 0.27,
+   "z": 0,
+   "w": 0.06,
+   "h": 0.03,
+   "d": 2.25,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "dark",
+   "x": -2,
+   "y": 0.27,
+   "z": 0,
+   "w": 0.06,
+   "h": 0.03,
+   "d": 2.25,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "dark",
+   "x": -2.3499999999999996,
+   "y": 0.27,
+   "z": 0,
+   "w": 0.06,
+   "h": 0.03,
+   "d": 2.25,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "dark",
+   "x": -2.6999999999999997,
+   "y": 0.27,
+   "z": 0,
+   "w": 0.06,
+   "h": 0.03,
+   "d": 2.25,
+   "center": true
+  }
+ ],
+ "tiles": {
+  "hull": {
+   "color": "#c4aa72",
+   "mat": "metal",
+   "fx": [
+    [
+     "panels",
+     5,
+     3
+    ],
+    [
+     "edges"
+    ],
+    [
+     "mottle",
+     0.05
+    ]
+   ]
+  },
+  "pale": {
+   "color": "#e3d4a2",
+   "mat": "metal",
+   "fx": [
+    [
+     "panels",
+     3,
+     2
+    ],
+    [
+     "edges"
+    ]
+   ]
+  },
+  "trim": {
+   "color": "#8a6b3a",
+   "mat": "metal",
+   "fx": [
+    [
+     "edges"
+    ]
+   ]
+  },
+  "dark": {
+   "color": "#3b2f20",
+   "mat": "metal",
+   "fx": [
+    [
+     "panels",
+     4,
+     3
+    ],
+    [
+     "edges"
+    ]
+   ]
+  },
+  "solar": {
+   "color": "#252b35",
+   "mat": "metal",
+   "fx": [
+    [
+     "panels",
+     8,
+     6
+    ],
+    [
+     "edges"
+    ]
+   ]
+  },
+  "glass": {
+   "color": "#172c3a",
+   "mat": "glass"
+  },
+  "light": {
+   "color": "#91c4d4",
+   "mat": "painted"
+  },
+  "wear": {
+   "color": "#56616b",
+   "mat": "metal",
+   "fx": [
+    [
+     "grime",
+     0.06
+    ]
+   ]
+  }
+ }
+}

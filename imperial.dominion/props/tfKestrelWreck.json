@@ -1,0 +1,125 @@
+{
+ "id": "imperial.dominion:tfKestrelWreck",
+ "name": "Federation transport wreck",
+ "origin": [
+  0,
+  0
+ ],
+ "flat": true,
+ "parts": [
+  {
+   "op": "box",
+   "tile": "wear",
+   "w": 8.4,
+   "h": 1.0,
+   "d": 1.5,
+   "x": -0.3,
+   "y": 0.5,
+   "z": 2.3,
+   "rz": -0.05
+  },
+  {
+   "op": "box",
+   "tile": "wear",
+   "w": 8.0,
+   "h": 0.9,
+   "d": 1.5,
+   "x": -0.6,
+   "y": 0.45,
+   "z": -2.3,
+   "rz": 0.04
+  },
+  {
+   "op": "box",
+   "tile": "wear",
+   "w": 3.0,
+   "h": 1.0,
+   "d": 3.4,
+   "x": 1.2,
+   "y": 0.5,
+   "z": 0,
+   "rz": -0.08
+  },
+  {
+   "op": "box",
+   "tile": "trim",
+   "w": 1.8,
+   "h": 0.7,
+   "d": 1.4,
+   "x": 3.6,
+   "y": 0.4,
+   "z": 0,
+   "rz": -0.14
+  },
+  {
+   "op": "box",
+   "tile": "dark",
+   "w": 0.8,
+   "h": 0.5,
+   "d": 0.8,
+   "x": -1.0,
+   "y": 1.0,
+   "z": 1.4
+  },
+  {
+   "op": "box",
+   "tile": "dark",
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.6,
+   "x": 2.8,
+   "y": 1.2,
+   "z": -1.5
+  }
+ ],
+ "tiles": {
+  "hull": {
+   "color": "#c4aa72",
+   "mat": "metal",
+   "fx": [
+    [
+     "panels",
+     4,
+     2
+    ],
+    [
+     "edges"
+    ]
+   ]
+  },
+  "pale": {
+   "color": "#e3d4a2",
+   "mat": "metal"
+  },
+  "trim": {
+   "color": "#8a6b3a",
+   "mat": "metal",
+   "fx": [
+    [
+     "rivets",
+     20
+    ]
+   ]
+  },
+  "dark": {
+   "color": "#3b2f20",
+   "mat": "metal"
+  },
+  "solar": {
+   "color": "#3a5560",
+   "mat": "metal"
+  },
+  "glass": {
+   "color": "#27484d",
+   "mat": "glass"
+  },
+  "light": {
+   "color": "#ffcf6a",
+   "mat": "glass"
+  },
+  "wear": {
+   "color": "#4a4036",
+   "mat": "metal"
+  }
+ }
+}

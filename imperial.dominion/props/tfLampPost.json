@@ -1,0 +1,159 @@
+{
+ "id": "imperial.dominion:tfLampPost",
+ "name": "Federation Lamp Post",
+ "origin": [
+  0,
+  0
+ ],
+ "tiles": {
+  "hull": {
+   "color": "#c4aa72",
+   "mat": "metal",
+   "fx": [
+    [
+     "panels",
+     4,
+     2
+    ],
+    [
+     "edges"
+    ]
+   ]
+  },
+  "dark": {
+   "color": "#4a3b26",
+   "mat": "metal",
+   "fx": [
+    [
+     "edges"
+    ]
+   ]
+  },
+  "trim": {
+   "color": "#8a6b3a",
+   "mat": "metal",
+   "fx": [
+    [
+     "rivets",
+     20
+    ]
+   ]
+  },
+  "light": {
+   "color": "#e3d4a2",
+   "mat": "metal",
+   "fx": [
+    [
+     "panels",
+     3,
+     2
+    ]
+   ]
+  },
+  "red": {
+   "color": "#b8561a",
+   "mat": "painted"
+  },
+  "blue": {
+   "color": "#2f7f86",
+   "mat": "painted"
+  },
+  "win": {
+   "color": "#10272b",
+   "mat": "glass"
+  },
+  "lamp": {
+   "color": "#ffcf6a",
+   "mat": "glass"
+  },
+  "glass": {
+   "color": "#27484d",
+   "mat": "glass"
+  }
+ },
+ "parts": [
+  {
+   "op": "cyl",
+   "tile": "dark",
+   "r": 0.24,
+   "h": 0.2,
+   "x": 0,
+   "y": 0,
+   "z": 0
+  },
+  {
+   "op": "cyl",
+   "tile": "trim",
+   "r": 0.072,
+   "h": 2.8,
+   "x": 0,
+   "y": 0.2,
+   "z": 0
+  },
+  {
+   "op": "box",
+   "tile": "dark",
+   "w": 0.54,
+   "h": 0.2,
+   "d": 0.3,
+   "x": 0,
+   "y": 3.0,
+   "z": 0
+  },
+  {
+   "op": "box",
+   "tile": "lamp",
+   "w": 0.45,
+   "h": 0.1,
+   "d": 0.24,
+   "x": 0,
+   "y": 2.9,
+   "z": 0
+  },
+  {
+   "op": "cyl",
+   "tile": "trim",
+   "r": 0.38,
+   "h": 0.28,
+   "x": 0.151,
+   "y": 3.2,
+   "z": -0.134
+  },
+  {
+   "op": "cyl",
+   "tile": "dark",
+   "r": 0.3,
+   "h": 0.12,
+   "x": 0.151,
+   "y": 3.48,
+   "z": -0.134
+  },
+  {
+   "op": "cyl",
+   "tile": "lamp",
+   "r": 0.15,
+   "h": 0.06,
+   "x": 0.151,
+   "y": 3.6,
+   "z": -0.134
+  },
+  {
+   "op": "cyl",
+   "tile": "trim",
+   "r": 0.04,
+   "h": 1.1,
+   "x": -0.162,
+   "y": 3.2,
+   "z": 0.12
+  },
+  {
+   "op": "cyl",
+   "tile": "lamp",
+   "r": 0.08,
+   "h": 0.1,
+   "x": -0.162,
+   "y": 4.3,
+   "z": 0.12
+  }
+ ]
+}

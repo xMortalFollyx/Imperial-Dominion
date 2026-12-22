@@ -1,2618 +1,8418 @@
 {
-  "vo_m1_contact_1": {
-    "file": "trooper-contact.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_contact_2": {
-    "file": "trooper-contact.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_contact_3": {
-    "file": "trooper-contact.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_reload_1": {
-    "file": "trooper-reloading.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_reload_2": {
-    "file": "trooper-reloading.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_dry_1": {
-    "file": "trooper-dry.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_hit_1": {
-    "file": "trooper-hit.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_medic_1": {
-    "file": "trooper-medic.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_medic_2": {
-    "file": "trooper-medic.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_mandown_1": {
-    "file": "trooper-trooper-down.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_mandown_2": {
-    "file": "trooper-trooper-down.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_treat_1": {
-    "file": "trooper-medic.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_grenade_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_grenade_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_moving_1": {
-    "file": "trooper-moving.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_moving_2": {
-    "file": "trooper-moving.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_engage_1": {
-    "file": "trooper-contact.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_kill_1": {
-    "file": "trooper-kill.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_kill_2": {
-    "file": "trooper-kill.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_kill_3": {
-    "file": "trooper-kill.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_pinned_1": {
-    "file": "trooper-seeking-cover.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_pinned_2": {
-    "file": "trooper-seeking-cover.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_capture_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_lased_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_lased_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_secure_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_secure_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_extract_1": {
-    "file": "trooper-extract.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_lost_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_incoming_1": {
-    "file": "trooper-incoming.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_incoming_2": {
-    "file": "trooper-incoming.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_affirm_1": {
-    "file": "trooper-affirm.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_contact_1": {
-    "file": "trooper-contact.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_contact_2": {
-    "file": "trooper-contact.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_contact_3": {
-    "file": "trooper-contact.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_reload_1": {
-    "file": "trooper-reloading.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_reload_2": {
-    "file": "trooper-reloading.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_dry_1": {
-    "file": "trooper-dry.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_hit_1": {
-    "file": "trooper-hit.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_medic_1": {
-    "file": "trooper-medic.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_medic_2": {
-    "file": "trooper-medic.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_mandown_1": {
-    "file": "trooper-trooper-down.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_mandown_2": {
-    "file": "trooper-trooper-down.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_treat_1": {
-    "file": "trooper-medic.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_grenade_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_grenade_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_moving_1": {
-    "file": "trooper-moving.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_moving_2": {
-    "file": "trooper-moving.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_engage_1": {
-    "file": "trooper-contact.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_kill_1": {
-    "file": "trooper-kill.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_kill_2": {
-    "file": "trooper-kill.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_kill_3": {
-    "file": "trooper-kill.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_pinned_1": {
-    "file": "trooper-seeking-cover.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_pinned_2": {
-    "file": "trooper-seeking-cover.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_capture_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_lased_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_lased_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_secure_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_secure_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_extract_1": {
-    "file": "trooper-extract.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_lost_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_incoming_1": {
-    "file": "trooper-incoming.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_incoming_2": {
-    "file": "trooper-incoming.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_affirm_1": {
-    "file": "trooper-affirm.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_charging_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_charging_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_suppressing_1": {
-    "file": "trooper-suppressing.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_suppressing_2": {
-    "file": "trooper-suppressing.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_charging_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_charging_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_suppressing_1": {
-    "file": "trooper-suppressing.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_suppressing_2": {
-    "file": "trooper-suppressing.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_flare_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_lightsout_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_garrison_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_ungarrison_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_boarders_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_flare_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_lightsout_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_garrison_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_ungarrison_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_boarders_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_shotout_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_splash_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_shotout_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_splash_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_hit_2": {
-    "file": "trooper-hit.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_hit_3": {
-    "file": "trooper-hit.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_reload_3": {
-    "file": "trooper-reloading.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_incoming_3": {
-    "file": "trooper-incoming.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_contact_4": {
-    "file": "trooper-contact.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_moving_3": {
-    "file": "trooper-moving.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_kill_4": {
-    "file": "trooper-kill.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_suppressing_3": {
-    "file": "trooper-suppressing.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_medic_3": {
-    "file": "trooper-medic.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_takingfire_1": {
-    "file": "trooper-incoming.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_takingfire_2": {
-    "file": "trooper-incoming.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_cover_1": {
-    "file": "trooper-seeking-cover.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_cover_2": {
-    "file": "trooper-seeking-cover.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_hit_2": {
-    "file": "trooper-hit.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_hit_3": {
-    "file": "trooper-hit.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_reload_3": {
-    "file": "trooper-reloading.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_incoming_3": {
-    "file": "trooper-incoming.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_contact_4": {
-    "file": "trooper-contact.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_moving_3": {
-    "file": "trooper-moving.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_kill_4": {
-    "file": "trooper-kill.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_suppressing_3": {
-    "file": "trooper-suppressing.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_medic_3": {
-    "file": "trooper-medic.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_takingfire_1": {
-    "file": "trooper-incoming.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_takingfire_2": {
-    "file": "trooper-incoming.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_cover_1": {
-    "file": "trooper-seeking-cover.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_cover_2": {
-    "file": "trooper-seeking-cover.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_throwback_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_throwback_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_nadeout_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_nadeout_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_pain_1": {
-    "file": "trooper-pain.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_pain_2": {
-    "file": "trooper-pain.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_wounded_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_wounded_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_medcoming_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_medcoming_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_blindfire_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_blindfire_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_melee_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_melee_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_lastmag_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_lastmag_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_contact_5": {
-    "file": "trooper-contact.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_contact_6": {
-    "file": "trooper-contact.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_reload_4": {
-    "file": "trooper-reloading.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_reload_5": {
-    "file": "trooper-reloading.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_hit_4": {
-    "file": "trooper-hit.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_hit_5": {
-    "file": "trooper-hit.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_kill_5": {
-    "file": "trooper-kill.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_kill_6": {
-    "file": "trooper-kill.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_suppressing_4": {
-    "file": "trooper-suppressing.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m1_suppressing_5": {
-    "file": "trooper-suppressing.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_throwback_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_throwback_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_nadeout_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_nadeout_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_pain_1": {
-    "file": "trooper-pain.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_pain_2": {
-    "file": "trooper-pain.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_wounded_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_wounded_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_medcoming_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_medcoming_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_blindfire_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_blindfire_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_melee_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_melee_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_lastmag_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_lastmag_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_contact_5": {
-    "file": "trooper-contact.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_contact_6": {
-    "file": "trooper-contact.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_reload_4": {
-    "file": "trooper-reloading.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_reload_5": {
-    "file": "trooper-reloading.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_hit_4": {
-    "file": "trooper-hit.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_hit_5": {
-    "file": "trooper-hit.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_kill_5": {
-    "file": "trooper-kill.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_kill_6": {
-    "file": "trooper-kill.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_suppressing_4": {
-    "file": "trooper-suppressing.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m2_suppressing_5": {
-    "file": "trooper-suppressing.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_incoming_1": {
-    "file": "trooper-incoming.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_incoming_2": {
-    "file": "trooper-incoming.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_incoming_3": {
-    "file": "trooper-incoming.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_mandown_1": {
-    "file": "trooper-trooper-down.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_mandown_2": {
-    "file": "trooper-trooper-down.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_lost_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_medic_1": {
-    "file": "trooper-medic.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_medic_2": {
-    "file": "trooper-medic.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_medic_3": {
-    "file": "trooper-medic.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_contact_1": {
-    "file": "trooper-contact.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_contact_2": {
-    "file": "trooper-contact.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_contact_3": {
-    "file": "trooper-contact.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_contact_4": {
-    "file": "trooper-contact.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_contact_5": {
-    "file": "trooper-contact.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_contact_6": {
-    "file": "trooper-contact.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_grenade_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_grenade_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_nadeout_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_nadeout_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_throwback_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_throwback_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_wounded_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_wounded_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_medcoming_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_medcoming_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_pain_1": {
-    "file": "trooper-pain.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_pain_2": {
-    "file": "trooper-pain.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_melee_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_melee_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_blindfire_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_blindfire_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_lastmag_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_lastmag_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_kill_1": {
-    "file": "trooper-kill.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_kill_2": {
-    "file": "trooper-kill.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_kill_3": {
-    "file": "trooper-kill.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_kill_4": {
-    "file": "trooper-kill.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_kill_5": {
-    "file": "trooper-kill.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_kill_6": {
-    "file": "trooper-kill.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_extract_1": {
-    "file": "trooper-extract.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_pinned_1": {
-    "file": "trooper-seeking-cover.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_pinned_2": {
-    "file": "trooper-seeking-cover.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_charging_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_charging_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_suppressing_1": {
-    "file": "trooper-suppressing.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_suppressing_2": {
-    "file": "trooper-suppressing.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_suppressing_3": {
-    "file": "trooper-suppressing.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_suppressing_4": {
-    "file": "trooper-suppressing.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_suppressing_5": {
-    "file": "trooper-suppressing.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_flare_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_lightsout_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_garrison_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_ungarrison_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_shotout_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_splash_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_boarders_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_takingfire_1": {
-    "file": "trooper-incoming.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_takingfire_2": {
-    "file": "trooper-incoming.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_cover_1": {
-    "file": "trooper-seeking-cover.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_cover_2": {
-    "file": "trooper-seeking-cover.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_dry_1": {
-    "file": "trooper-dry.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_hit_1": {
-    "file": "trooper-hit.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_hit_2": {
-    "file": "trooper-hit.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_hit_3": {
-    "file": "trooper-hit.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_hit_4": {
-    "file": "trooper-hit.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_hit_5": {
-    "file": "trooper-hit.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_treat_1": {
-    "file": "trooper-medic.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_lased_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_lased_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_reload_1": {
-    "file": "trooper-reloading.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_reload_2": {
-    "file": "trooper-reloading.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_reload_3": {
-    "file": "trooper-reloading.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_reload_4": {
-    "file": "trooper-reloading.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_reload_5": {
-    "file": "trooper-reloading.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_secure_1": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_secure_2": {
-    "file": "trooper-silent.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_engage_1": {
-    "file": "trooper-contact.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_moving_1": {
-    "file": "trooper-moving.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_moving_2": {
-    "file": "trooper-moving.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_moving_3": {
-    "file": "trooper-moving.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m3_affirm_1": {
-    "file": "trooper-affirm.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_incoming_1": {
-    "file": "reports.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_incoming_2": {
-    "file": "reports.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_incoming_3": {
-    "file": "reports.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_mandown_1": {
-    "file": "reports.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_mandown_2": {
-    "file": "reports.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_lost_1": {
-    "file": "going-on.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_medic_1": {
-    "file": "reports.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_medic_2": {
-    "file": "reports.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_medic_3": {
-    "file": "reports.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_contact_1": {
-    "file": "reports.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_contact_2": {
-    "file": "reports.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_contact_3": {
-    "file": "reports.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_contact_4": {
-    "file": "reports.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_contact_5": {
-    "file": "reports.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_contact_6": {
-    "file": "reports.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_grenade_1": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_grenade_2": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_nadeout_1": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_nadeout_2": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_throwback_1": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_throwback_2": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_wounded_1": {
-    "file": "reports.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_wounded_2": {
-    "file": "reports.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_medcoming_1": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_medcoming_2": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_pain_1": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_pain_2": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_melee_1": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_melee_2": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_blindfire_1": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_blindfire_2": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_lastmag_1": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_lastmag_2": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_kill_1": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_kill_2": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_kill_3": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_kill_4": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_kill_5": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_kill_6": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_extract_1": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_pinned_1": {
-    "file": "going-on.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_pinned_2": {
-    "file": "going-on.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_charging_1": {
-    "file": "going-on.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_charging_2": {
-    "file": "going-on.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_suppressing_1": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_suppressing_2": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_suppressing_3": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_suppressing_4": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_suppressing_5": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_flare_1": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_lightsout_1": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_garrison_1": {
-    "file": "reports.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_ungarrison_1": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_shotout_1": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_splash_1": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_boarders_1": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_takingfire_1": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_takingfire_2": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_cover_1": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_cover_2": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_dry_1": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_hit_1": {
-    "file": "reports.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_hit_2": {
-    "file": "reports.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_hit_3": {
-    "file": "reports.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_hit_4": {
-    "file": "reports.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_hit_5": {
-    "file": "reports.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_treat_1": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_lased_1": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_lased_2": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_reload_1": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_reload_2": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_reload_3": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_reload_4": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_reload_5": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_secure_1": {
-    "file": "reports.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_secure_2": {
-    "file": "reports.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_engage_1": {
-    "file": "its-them.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_moving_1": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_moving_2": {
-    "file": "reports.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_moving_3": {
-    "file": "going-on.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "vo_m4_affirm_1": {
-    "file": "alright.mp3",
-    "vol": 0.8,
-    "rate": [
-      1,
-      1
-    ]
-  },
-  "imperial_dominion_command_check": {
-    "file": "trooper-command-check.wav",
-    "vol": 0.95,
-    "rate": [
-      1,
-      1
-    ]
-  }
+ "vo_m1_contact_1": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_contact_2": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_contact_3": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_reload_1": {
+  "file": "trooper-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_reload_2": {
+  "file": "trooper-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_dry_1": {
+  "file": "trooper-dry.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_hit_1": {
+  "file": "trooper-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_medic_1": {
+  "file": "trooper-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_medic_2": {
+  "file": "trooper-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_mandown_1": {
+  "file": "trooper-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_mandown_2": {
+  "file": "trooper-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_treat_1": {
+  "file": "trooper-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_grenade_1": {
+  "file": "trooper-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_grenade_2": {
+  "file": "trooper-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_moving_1": {
+  "file": "trooper-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_moving_2": {
+  "file": "trooper-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_engage_1": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_kill_1": {
+  "file": "trooper-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_kill_2": {
+  "file": "trooper-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_kill_3": {
+  "file": "trooper-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_pinned_1": {
+  "file": "trooper-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_pinned_2": {
+  "file": "trooper-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_capture_1": {
+  "file": "trooper-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_lased_1": {
+  "file": "trooper-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_lased_2": {
+  "file": "trooper-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_secure_1": {
+  "file": "trooper-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_secure_2": {
+  "file": "trooper-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_extract_1": {
+  "file": "trooper-extract.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_lost_1": {
+  "file": "trooper-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_incoming_1": {
+  "file": "trooper-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_incoming_2": {
+  "file": "trooper-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_affirm_1": {
+  "file": "trooper-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_contact_1": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_contact_2": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_contact_3": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_reload_1": {
+  "file": "trooper-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_reload_2": {
+  "file": "trooper-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_dry_1": {
+  "file": "trooper-dry.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_hit_1": {
+  "file": "trooper-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_medic_1": {
+  "file": "trooper-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_medic_2": {
+  "file": "trooper-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_mandown_1": {
+  "file": "trooper-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_mandown_2": {
+  "file": "trooper-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_treat_1": {
+  "file": "trooper-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_grenade_1": {
+  "file": "trooper-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_grenade_2": {
+  "file": "trooper-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_moving_1": {
+  "file": "trooper-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_moving_2": {
+  "file": "trooper-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_engage_1": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_kill_1": {
+  "file": "trooper-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_kill_2": {
+  "file": "trooper-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_kill_3": {
+  "file": "trooper-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_pinned_1": {
+  "file": "trooper-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_pinned_2": {
+  "file": "trooper-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_capture_1": {
+  "file": "trooper-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_lased_1": {
+  "file": "trooper-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_lased_2": {
+  "file": "trooper-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_secure_1": {
+  "file": "trooper-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_secure_2": {
+  "file": "trooper-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_extract_1": {
+  "file": "trooper-extract.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_lost_1": {
+  "file": "trooper-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_incoming_1": {
+  "file": "trooper-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_incoming_2": {
+  "file": "trooper-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_affirm_1": {
+  "file": "trooper-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_charging_1": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_charging_2": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_suppressing_1": {
+  "file": "trooper-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_suppressing_2": {
+  "file": "trooper-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_charging_1": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_charging_2": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_suppressing_1": {
+  "file": "trooper-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_suppressing_2": {
+  "file": "trooper-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_flare_1": {
+  "file": "trooper-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_lightsout_1": {
+  "file": "trooper-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_garrison_1": {
+  "file": "trooper-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_ungarrison_1": {
+  "file": "trooper-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_boarders_1": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_flare_1": {
+  "file": "trooper-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_lightsout_1": {
+  "file": "trooper-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_garrison_1": {
+  "file": "trooper-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_ungarrison_1": {
+  "file": "trooper-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_boarders_1": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_shotout_1": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_splash_1": {
+  "file": "trooper-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_shotout_1": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_splash_1": {
+  "file": "trooper-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_hit_2": {
+  "file": "trooper-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_hit_3": {
+  "file": "trooper-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_reload_3": {
+  "file": "trooper-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_incoming_3": {
+  "file": "trooper-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_contact_4": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_moving_3": {
+  "file": "trooper-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_kill_4": {
+  "file": "trooper-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_suppressing_3": {
+  "file": "trooper-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_medic_3": {
+  "file": "trooper-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_takingfire_1": {
+  "file": "trooper-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_takingfire_2": {
+  "file": "trooper-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_cover_1": {
+  "file": "trooper-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_cover_2": {
+  "file": "trooper-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_hit_2": {
+  "file": "trooper-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_hit_3": {
+  "file": "trooper-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_reload_3": {
+  "file": "trooper-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_incoming_3": {
+  "file": "trooper-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_contact_4": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_moving_3": {
+  "file": "trooper-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_kill_4": {
+  "file": "trooper-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_suppressing_3": {
+  "file": "trooper-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_medic_3": {
+  "file": "trooper-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_takingfire_1": {
+  "file": "trooper-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_takingfire_2": {
+  "file": "trooper-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_cover_1": {
+  "file": "trooper-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_cover_2": {
+  "file": "trooper-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_throwback_1": {
+  "file": "trooper-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_throwback_2": {
+  "file": "trooper-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_nadeout_1": {
+  "file": "trooper-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_nadeout_2": {
+  "file": "trooper-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_pain_1": {
+  "file": "trooper-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_pain_2": {
+  "file": "trooper-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_wounded_1": {
+  "file": "trooper-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_wounded_2": {
+  "file": "trooper-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_medcoming_1": {
+  "file": "trooper-medic-coming.wav",
+  "vol": 0.7,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_medcoming_2": {
+  "file": "trooper-medic-coming.wav",
+  "vol": 0.7,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_blindfire_1": {
+  "file": "trooper-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_blindfire_2": {
+  "file": "trooper-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_melee_1": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_melee_2": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_lastmag_1": {
+  "file": "trooper-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_lastmag_2": {
+  "file": "trooper-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_contact_5": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_contact_6": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_reload_4": {
+  "file": "trooper-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_reload_5": {
+  "file": "trooper-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_hit_4": {
+  "file": "trooper-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_hit_5": {
+  "file": "trooper-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_kill_5": {
+  "file": "trooper-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_kill_6": {
+  "file": "trooper-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_suppressing_4": {
+  "file": "trooper-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m1_suppressing_5": {
+  "file": "trooper-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_throwback_1": {
+  "file": "trooper-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_throwback_2": {
+  "file": "trooper-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_nadeout_1": {
+  "file": "trooper-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_nadeout_2": {
+  "file": "trooper-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_pain_1": {
+  "file": "trooper-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_pain_2": {
+  "file": "trooper-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_wounded_1": {
+  "file": "trooper-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_wounded_2": {
+  "file": "trooper-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_medcoming_1": {
+  "file": "trooper-medic-coming.wav",
+  "vol": 0.7,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_medcoming_2": {
+  "file": "trooper-medic-coming.wav",
+  "vol": 0.7,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_blindfire_1": {
+  "file": "trooper-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_blindfire_2": {
+  "file": "trooper-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_melee_1": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_melee_2": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_lastmag_1": {
+  "file": "trooper-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_lastmag_2": {
+  "file": "trooper-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_contact_5": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_contact_6": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_reload_4": {
+  "file": "trooper-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_reload_5": {
+  "file": "trooper-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_hit_4": {
+  "file": "trooper-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_hit_5": {
+  "file": "trooper-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_kill_5": {
+  "file": "trooper-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_kill_6": {
+  "file": "trooper-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_suppressing_4": {
+  "file": "trooper-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m2_suppressing_5": {
+  "file": "trooper-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_incoming_1": {
+  "file": "trooper-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_incoming_2": {
+  "file": "trooper-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_incoming_3": {
+  "file": "trooper-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_mandown_1": {
+  "file": "trooper-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_mandown_2": {
+  "file": "trooper-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_lost_1": {
+  "file": "trooper-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_medic_1": {
+  "file": "trooper-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_medic_2": {
+  "file": "trooper-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_medic_3": {
+  "file": "trooper-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_contact_1": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_contact_2": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_contact_3": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_contact_4": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_contact_5": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_contact_6": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_grenade_1": {
+  "file": "trooper-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_grenade_2": {
+  "file": "trooper-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_nadeout_1": {
+  "file": "trooper-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_nadeout_2": {
+  "file": "trooper-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_throwback_1": {
+  "file": "trooper-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_throwback_2": {
+  "file": "trooper-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_wounded_1": {
+  "file": "trooper-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_wounded_2": {
+  "file": "trooper-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_medcoming_1": {
+  "file": "trooper-medic-coming.wav",
+  "vol": 0.7,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_medcoming_2": {
+  "file": "trooper-medic-coming.wav",
+  "vol": 0.7,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_pain_1": {
+  "file": "trooper-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_pain_2": {
+  "file": "trooper-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_melee_1": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_melee_2": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_blindfire_1": {
+  "file": "trooper-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_blindfire_2": {
+  "file": "trooper-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_lastmag_1": {
+  "file": "trooper-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_lastmag_2": {
+  "file": "trooper-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_kill_1": {
+  "file": "trooper-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_kill_2": {
+  "file": "trooper-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_kill_3": {
+  "file": "trooper-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_kill_4": {
+  "file": "trooper-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_kill_5": {
+  "file": "trooper-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_kill_6": {
+  "file": "trooper-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_extract_1": {
+  "file": "trooper-extract.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_pinned_1": {
+  "file": "trooper-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_pinned_2": {
+  "file": "trooper-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_charging_1": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_charging_2": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_suppressing_1": {
+  "file": "trooper-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_suppressing_2": {
+  "file": "trooper-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_suppressing_3": {
+  "file": "trooper-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_suppressing_4": {
+  "file": "trooper-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_suppressing_5": {
+  "file": "trooper-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_flare_1": {
+  "file": "trooper-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_lightsout_1": {
+  "file": "trooper-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_garrison_1": {
+  "file": "trooper-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_ungarrison_1": {
+  "file": "trooper-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_shotout_1": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_splash_1": {
+  "file": "trooper-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_boarders_1": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_takingfire_1": {
+  "file": "trooper-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_takingfire_2": {
+  "file": "trooper-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_cover_1": {
+  "file": "trooper-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_cover_2": {
+  "file": "trooper-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_dry_1": {
+  "file": "trooper-dry.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_hit_1": {
+  "file": "trooper-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_hit_2": {
+  "file": "trooper-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_hit_3": {
+  "file": "trooper-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_hit_4": {
+  "file": "trooper-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_hit_5": {
+  "file": "trooper-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_treat_1": {
+  "file": "trooper-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_lased_1": {
+  "file": "trooper-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_lased_2": {
+  "file": "trooper-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_reload_1": {
+  "file": "trooper-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_reload_2": {
+  "file": "trooper-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_reload_3": {
+  "file": "trooper-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_reload_4": {
+  "file": "trooper-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_reload_5": {
+  "file": "trooper-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_secure_1": {
+  "file": "trooper-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_secure_2": {
+  "file": "trooper-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_engage_1": {
+  "file": "trooper-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_moving_1": {
+  "file": "trooper-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_moving_2": {
+  "file": "trooper-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_moving_3": {
+  "file": "trooper-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m3_affirm_1": {
+  "file": "trooper-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_incoming_1": {
+  "file": "leader-vox-incoming.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_incoming_2": {
+  "file": "leader-vox-incoming.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_incoming_3": {
+  "file": "leader-vox-incoming.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_mandown_1": {
+  "file": "leader-vox-down.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_mandown_2": {
+  "file": "leader-vox-down.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_lost_1": {
+  "file": "leader-vox-down.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_medic_1": {
+  "file": "leader-vox-medic.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_medic_2": {
+  "file": "leader-vox-medic.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_medic_3": {
+  "file": "leader-vox-medic.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_contact_1": {
+  "file": "leader-vox-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_contact_2": {
+  "file": "leader-vox-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_contact_3": {
+  "file": "leader-vox-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_contact_4": {
+  "file": "leader-vox-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_contact_5": {
+  "file": "leader-vox-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_contact_6": {
+  "file": "leader-vox-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_grenade_1": {
+  "file": "leader-vox-incoming-urgent.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_grenade_2": {
+  "file": "leader-vox-incoming-urgent.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_nadeout_1": {
+  "file": "leader-vox-incoming-urgent.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_nadeout_2": {
+  "file": "leader-vox-incoming-urgent.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_throwback_1": {
+  "file": "leader-vox-incoming-urgent.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_throwback_2": {
+  "file": "leader-vox-incoming-urgent.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_wounded_1": {
+  "file": "leader-vox-pain.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_wounded_2": {
+  "file": "leader-vox-pain.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_medcoming_1": {
+  "file": "leader-vox-medic-coming.wav",
+  "vol": 0.7,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_medcoming_2": {
+  "file": "leader-vox-medic-coming.wav",
+  "vol": 0.7,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_pain_1": {
+  "file": "leader-vox-pain.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_pain_2": {
+  "file": "leader-vox-pain.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_melee_1": {
+  "file": "leader-vox-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_melee_2": {
+  "file": "leader-vox-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_blindfire_1": {
+  "file": "leader-vox-suppressing.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_blindfire_2": {
+  "file": "leader-vox-suppressing.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_lastmag_1": {
+  "file": "leader-vox-reloading.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_lastmag_2": {
+  "file": "leader-vox-reloading.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_kill_1": {
+  "file": "leader-vox-kill.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_kill_2": {
+  "file": "leader-vox-kill.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_kill_3": {
+  "file": "leader-vox-kill.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_kill_4": {
+  "file": "leader-vox-kill.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_kill_5": {
+  "file": "leader-vox-kill.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_kill_6": {
+  "file": "leader-vox-kill.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_extract_1": {
+  "file": "leader-vox-extract.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_pinned_1": {
+  "file": "leader-vox-seeking-cover.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_pinned_2": {
+  "file": "leader-vox-seeking-cover.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_charging_1": {
+  "file": "leader-vox-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_charging_2": {
+  "file": "leader-vox-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_suppressing_1": {
+  "file": "leader-vox-its-them.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_suppressing_2": {
+  "file": "leader-vox-its-them.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_suppressing_3": {
+  "file": "leader-vox-its-them.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_suppressing_4": {
+  "file": "leader-vox-its-them.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_suppressing_5": {
+  "file": "leader-vox-its-them.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_flare_1": {
+  "file": "leader-vox-incoming.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_lightsout_1": {
+  "file": "leader-vox-seeking-cover.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_garrison_1": {
+  "file": "leader-vox-affirm.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_ungarrison_1": {
+  "file": "leader-vox-moving.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_shotout_1": {
+  "file": "leader-vox-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_splash_1": {
+  "file": "leader-vox-kill.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_boarders_1": {
+  "file": "leader-vox-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_takingfire_1": {
+  "file": "leader-vox-incoming.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_takingfire_2": {
+  "file": "leader-vox-incoming.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_cover_1": {
+  "file": "leader-vox-seeking-cover.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_cover_2": {
+  "file": "leader-vox-seeking-cover.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_dry_1": {
+  "file": "leader-vox-dry.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_hit_1": {
+  "file": "leader-vox-hit.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_hit_2": {
+  "file": "leader-vox-hit.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_hit_3": {
+  "file": "leader-vox-hit.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_hit_4": {
+  "file": "leader-vox-hit.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_hit_5": {
+  "file": "leader-vox-hit.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_treat_1": {
+  "file": "leader-vox-medic.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_lased_1": {
+  "file": "leader-vox-incoming-urgent.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_lased_2": {
+  "file": "leader-vox-incoming-urgent.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_reload_1": {
+  "file": "leader-vox-reloading.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_reload_2": {
+  "file": "leader-vox-reloading.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_reload_3": {
+  "file": "leader-vox-reloading.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_reload_4": {
+  "file": "leader-vox-reloading.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_reload_5": {
+  "file": "leader-vox-reloading.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_secure_1": {
+  "file": "leader-vox-affirm.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_secure_2": {
+  "file": "leader-vox-affirm.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_engage_1": {
+  "file": "leader-vox-its-them.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_moving_1": {
+  "file": "leader-vox-moving.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_moving_2": {
+  "file": "leader-vox-moving.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_moving_3": {
+  "file": "leader-vox-moving.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_affirm_1": {
+  "file": "leader-vox-affirm.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_command_check": {
+  "file": "trooper-command-check.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_m4_capture_1": {
+  "file": "leader-vox-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_droid_affirm": {
+  "file": "droid-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_droid_command_check": {
+  "file": "droid-command-check.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_droid_contact": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_droid_dry": {
+  "file": "droid-dry.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_droid_extract": {
+  "file": "droid-extract.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_droid_hit": {
+  "file": "droid-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_droid_incoming_urgent": {
+  "file": "droid-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_droid_incoming": {
+  "file": "droid-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_droid_kill": {
+  "file": "droid-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_droid_medic_coming": {
+  "file": "droid-medic-coming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_droid_medic": {
+  "file": "droid-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_droid_moving": {
+  "file": "droid-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_droid_pain": {
+  "file": "droid-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_droid_reloading": {
+  "file": "droid-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_droid_seeking_cover": {
+  "file": "droid-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_droid_suppressing": {
+  "file": "droid-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_droid_trooper_down": {
+  "file": "droid-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_affirm": {
+  "file": "sbd-affirm.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_contact": {
+  "file": "sbd-contact.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_down": {
+  "file": "sbd-down.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_dry": {
+  "file": "sbd-dry.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_extract": {
+  "file": "sbd-extract.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_hit": {
+  "file": "sbd-hit.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_incoming_urgent": {
+  "file": "sbd-incoming-urgent.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_incoming": {
+  "file": "sbd-incoming.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_its_them": {
+  "file": "sbd-its-them.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_kill": {
+  "file": "sbd-kill.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_medic_coming": {
+  "file": "sbd-medic-coming.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_medic": {
+  "file": "sbd-medic.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_moving": {
+  "file": "sbd-moving.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_pain": {
+  "file": "sbd-pain.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_reloading": {
+  "file": "sbd-reloading.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_seeking_cover": {
+  "file": "sbd-seeking-cover.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_suppressing": {
+  "file": "sbd-suppressing.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_rebel_m_affirm": {
+  "file": "rebel-m-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_rebel_m_command_check": {
+  "file": "rebel-m-command-check.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_rebel_m_contact": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_rebel_m_down": {
+  "file": "rebel-m-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_rebel_m_dry": {
+  "file": "rebel-m-dry.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_rebel_m_extract": {
+  "file": "rebel-m-extract.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_rebel_m_hit": {
+  "file": "rebel-m-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_rebel_m_incoming_urgent": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_rebel_m_incoming": {
+  "file": "rebel-m-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_rebel_m_its_them": {
+  "file": "rebel-m-its-them.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_rebel_m_kill": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_rebel_m_medic_coming": {
+  "file": "rebel-m-medic-coming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_rebel_m_medic": {
+  "file": "rebel-m-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_rebel_m_moving": {
+  "file": "rebel-m-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_rebel_m_pain": {
+  "file": "rebel-m-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_rebel_m_reloading": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_rebel_m_seeking_cover": {
+  "file": "rebel-m-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_rebel_m_suppressing": {
+  "file": "rebel-m-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_rebel_m_trooper_down": {
+  "file": "rebel-m-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_alt_affirm": {
+  "file": "sbd-alt-affirm.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_alt_contact": {
+  "file": "sbd-alt-contact.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_alt_down": {
+  "file": "sbd-alt-down.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_alt_dry": {
+  "file": "sbd-alt-dry.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_alt_extract": {
+  "file": "sbd-alt-extract.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_alt_hit": {
+  "file": "sbd-alt-hit.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_alt_incoming_urgent": {
+  "file": "sbd-alt-incoming-urgent.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_alt_incoming": {
+  "file": "sbd-alt-incoming.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_alt_its_them": {
+  "file": "sbd-alt-its-them.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_alt_kill": {
+  "file": "sbd-alt-kill.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_alt_medic_coming": {
+  "file": "sbd-alt-medic-coming.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_alt_medic": {
+  "file": "sbd-alt-medic.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_alt_moving": {
+  "file": "sbd-alt-moving.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_alt_pain": {
+  "file": "sbd-alt-pain.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_alt_reloading": {
+  "file": "sbd-alt-reloading.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_alt_seeking_cover": {
+  "file": "sbd-alt-seeking-cover.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "imperial_dominion_sbd_alt_suppressing": {
+  "file": "sbd-alt-suppressing.wav",
+  "vol": 0.9,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_contact_1": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_contact_1": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_contact_2": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_contact_2": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_contact_3": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_contact_3": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_reload_1": {
+  "file": "droid-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_reload_1": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_reload_2": {
+  "file": "droid-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_reload_2": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_dry_1": {
+  "file": "droid-dry.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_dry_1": {
+  "file": "rebel-m-dry.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_hit_1": {
+  "file": "droid-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_hit_1": {
+  "file": "rebel-m-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_medic_1": {
+  "file": "droid-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_medic_1": {
+  "file": "rebel-m-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_medic_2": {
+  "file": "droid-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_medic_2": {
+  "file": "rebel-m-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_mandown_1": {
+  "file": "droid-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_mandown_1": {
+  "file": "rebel-m-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_mandown_2": {
+  "file": "droid-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_mandown_2": {
+  "file": "rebel-m-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_treat_1": {
+  "file": "droid-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_treat_1": {
+  "file": "rebel-m-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_grenade_1": {
+  "file": "droid-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_grenade_1": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_grenade_2": {
+  "file": "droid-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_grenade_2": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_moving_1": {
+  "file": "droid-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_moving_1": {
+  "file": "rebel-m-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_moving_2": {
+  "file": "droid-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_moving_2": {
+  "file": "rebel-m-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_engage_1": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_engage_1": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_kill_1": {
+  "file": "droid-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_kill_1": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_kill_2": {
+  "file": "droid-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_kill_2": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_kill_3": {
+  "file": "droid-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_kill_3": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_pinned_1": {
+  "file": "droid-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_pinned_1": {
+  "file": "rebel-m-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_pinned_2": {
+  "file": "droid-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_pinned_2": {
+  "file": "rebel-m-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_capture_1": {
+  "file": "droid-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_capture_1": {
+  "file": "rebel-m-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_lased_1": {
+  "file": "droid-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_lased_1": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_lased_2": {
+  "file": "droid-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_lased_2": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_secure_1": {
+  "file": "droid-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_secure_1": {
+  "file": "rebel-m-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_secure_2": {
+  "file": "droid-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_secure_2": {
+  "file": "rebel-m-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_extract_1": {
+  "file": "droid-extract.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_extract_1": {
+  "file": "rebel-m-extract.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_lost_1": {
+  "file": "droid-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_lost_1": {
+  "file": "rebel-m-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_incoming_1": {
+  "file": "droid-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_incoming_1": {
+  "file": "rebel-m-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_incoming_2": {
+  "file": "droid-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_incoming_2": {
+  "file": "rebel-m-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_affirm_1": {
+  "file": "droid-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_affirm_1": {
+  "file": "rebel-m-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_contact_1": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_contact_1": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_contact_2": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_contact_2": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_contact_3": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_contact_3": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_reload_1": {
+  "file": "droid-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_reload_1": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_reload_2": {
+  "file": "droid-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_reload_2": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_dry_1": {
+  "file": "droid-dry.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_dry_1": {
+  "file": "rebel-m-dry.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_hit_1": {
+  "file": "droid-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_hit_1": {
+  "file": "rebel-m-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_medic_1": {
+  "file": "droid-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_medic_1": {
+  "file": "rebel-m-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_medic_2": {
+  "file": "droid-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_medic_2": {
+  "file": "rebel-m-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_mandown_1": {
+  "file": "droid-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_mandown_1": {
+  "file": "rebel-m-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_mandown_2": {
+  "file": "droid-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_mandown_2": {
+  "file": "rebel-m-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_treat_1": {
+  "file": "droid-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_treat_1": {
+  "file": "rebel-m-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_grenade_1": {
+  "file": "droid-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_grenade_1": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_grenade_2": {
+  "file": "droid-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_grenade_2": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_moving_1": {
+  "file": "droid-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_moving_1": {
+  "file": "rebel-m-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_moving_2": {
+  "file": "droid-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_moving_2": {
+  "file": "rebel-m-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_engage_1": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_engage_1": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_kill_1": {
+  "file": "droid-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_kill_1": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_kill_2": {
+  "file": "droid-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_kill_2": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_kill_3": {
+  "file": "droid-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_kill_3": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_pinned_1": {
+  "file": "droid-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_pinned_1": {
+  "file": "rebel-m-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_pinned_2": {
+  "file": "droid-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_pinned_2": {
+  "file": "rebel-m-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_capture_1": {
+  "file": "droid-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_capture_1": {
+  "file": "rebel-m-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_lased_1": {
+  "file": "droid-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_lased_1": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_lased_2": {
+  "file": "droid-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_lased_2": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_secure_1": {
+  "file": "droid-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_secure_1": {
+  "file": "rebel-m-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_secure_2": {
+  "file": "droid-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_secure_2": {
+  "file": "rebel-m-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_extract_1": {
+  "file": "droid-extract.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_extract_1": {
+  "file": "rebel-m-extract.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_lost_1": {
+  "file": "droid-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_lost_1": {
+  "file": "rebel-m-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_incoming_1": {
+  "file": "droid-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_incoming_1": {
+  "file": "rebel-m-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_incoming_2": {
+  "file": "droid-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_incoming_2": {
+  "file": "rebel-m-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_affirm_1": {
+  "file": "droid-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_affirm_1": {
+  "file": "rebel-m-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_charging_1": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_charging_1": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_charging_2": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_charging_2": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_suppressing_1": {
+  "file": "droid-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_suppressing_1": {
+  "file": "rebel-m-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_suppressing_2": {
+  "file": "droid-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_suppressing_2": {
+  "file": "rebel-m-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_charging_1": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_charging_1": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_charging_2": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_charging_2": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_suppressing_1": {
+  "file": "droid-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_suppressing_1": {
+  "file": "rebel-m-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_suppressing_2": {
+  "file": "droid-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_suppressing_2": {
+  "file": "rebel-m-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_flare_1": {
+  "file": "droid-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_flare_1": {
+  "file": "rebel-m-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_lightsout_1": {
+  "file": "droid-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_lightsout_1": {
+  "file": "rebel-m-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_garrison_1": {
+  "file": "droid-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_garrison_1": {
+  "file": "rebel-m-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_ungarrison_1": {
+  "file": "droid-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_ungarrison_1": {
+  "file": "rebel-m-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_boarders_1": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_boarders_1": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_flare_1": {
+  "file": "droid-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_flare_1": {
+  "file": "rebel-m-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_lightsout_1": {
+  "file": "droid-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_lightsout_1": {
+  "file": "rebel-m-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_garrison_1": {
+  "file": "droid-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_garrison_1": {
+  "file": "rebel-m-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_ungarrison_1": {
+  "file": "droid-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_ungarrison_1": {
+  "file": "rebel-m-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_boarders_1": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_boarders_1": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_shotout_1": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_shotout_1": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_splash_1": {
+  "file": "droid-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_splash_1": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_shotout_1": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_shotout_1": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_splash_1": {
+  "file": "droid-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_splash_1": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_hit_2": {
+  "file": "droid-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_hit_2": {
+  "file": "rebel-m-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_hit_3": {
+  "file": "droid-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_hit_3": {
+  "file": "rebel-m-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_reload_3": {
+  "file": "droid-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_reload_3": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_incoming_3": {
+  "file": "droid-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_incoming_3": {
+  "file": "rebel-m-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_contact_4": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_contact_4": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_moving_3": {
+  "file": "droid-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_moving_3": {
+  "file": "rebel-m-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_kill_4": {
+  "file": "droid-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_kill_4": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_suppressing_3": {
+  "file": "droid-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_suppressing_3": {
+  "file": "rebel-m-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_medic_3": {
+  "file": "droid-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_medic_3": {
+  "file": "rebel-m-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_takingfire_1": {
+  "file": "droid-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_takingfire_1": {
+  "file": "rebel-m-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_takingfire_2": {
+  "file": "droid-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_takingfire_2": {
+  "file": "rebel-m-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_cover_1": {
+  "file": "droid-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_cover_1": {
+  "file": "rebel-m-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_cover_2": {
+  "file": "droid-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_cover_2": {
+  "file": "rebel-m-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_hit_2": {
+  "file": "droid-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_hit_2": {
+  "file": "rebel-m-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_hit_3": {
+  "file": "droid-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_hit_3": {
+  "file": "rebel-m-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_reload_3": {
+  "file": "droid-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_reload_3": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_incoming_3": {
+  "file": "droid-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_incoming_3": {
+  "file": "rebel-m-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_contact_4": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_contact_4": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_moving_3": {
+  "file": "droid-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_moving_3": {
+  "file": "rebel-m-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_kill_4": {
+  "file": "droid-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_kill_4": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_suppressing_3": {
+  "file": "droid-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_suppressing_3": {
+  "file": "rebel-m-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_medic_3": {
+  "file": "droid-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_medic_3": {
+  "file": "rebel-m-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_takingfire_1": {
+  "file": "droid-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_takingfire_1": {
+  "file": "rebel-m-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_takingfire_2": {
+  "file": "droid-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_takingfire_2": {
+  "file": "rebel-m-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_cover_1": {
+  "file": "droid-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_cover_1": {
+  "file": "rebel-m-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_cover_2": {
+  "file": "droid-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_cover_2": {
+  "file": "rebel-m-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_throwback_1": {
+  "file": "droid-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_throwback_1": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_throwback_2": {
+  "file": "droid-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_throwback_2": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_nadeout_1": {
+  "file": "droid-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_nadeout_1": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_nadeout_2": {
+  "file": "droid-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_nadeout_2": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_pain_1": {
+  "file": "droid-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_pain_1": {
+  "file": "rebel-m-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_pain_2": {
+  "file": "droid-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_pain_2": {
+  "file": "rebel-m-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_wounded_1": {
+  "file": "droid-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_wounded_1": {
+  "file": "rebel-m-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_wounded_2": {
+  "file": "droid-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_wounded_2": {
+  "file": "rebel-m-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_medcoming_1": {
+  "file": "droid-medic-coming.wav",
+  "vol": 0.7,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_medcoming_1": {
+  "file": "rebel-m-medic-coming.wav",
+  "vol": 0.7,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_medcoming_2": {
+  "file": "droid-medic-coming.wav",
+  "vol": 0.7,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_medcoming_2": {
+  "file": "rebel-m-medic-coming.wav",
+  "vol": 0.7,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_blindfire_1": {
+  "file": "droid-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_blindfire_1": {
+  "file": "rebel-m-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_blindfire_2": {
+  "file": "droid-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_blindfire_2": {
+  "file": "rebel-m-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_melee_1": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_melee_1": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_melee_2": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_melee_2": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_lastmag_1": {
+  "file": "droid-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_lastmag_1": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_lastmag_2": {
+  "file": "droid-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_lastmag_2": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_contact_5": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_contact_5": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_contact_6": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_contact_6": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_reload_4": {
+  "file": "droid-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_reload_4": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_reload_5": {
+  "file": "droid-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_reload_5": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_hit_4": {
+  "file": "droid-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_hit_4": {
+  "file": "rebel-m-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_hit_5": {
+  "file": "droid-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_hit_5": {
+  "file": "rebel-m-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_kill_5": {
+  "file": "droid-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_kill_5": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_kill_6": {
+  "file": "droid-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_kill_6": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_suppressing_4": {
+  "file": "droid-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_suppressing_4": {
+  "file": "rebel-m-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d1_suppressing_5": {
+  "file": "droid-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r1_suppressing_5": {
+  "file": "rebel-m-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_throwback_1": {
+  "file": "droid-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_throwback_1": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_throwback_2": {
+  "file": "droid-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_throwback_2": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_nadeout_1": {
+  "file": "droid-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_nadeout_1": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_nadeout_2": {
+  "file": "droid-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_nadeout_2": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_pain_1": {
+  "file": "droid-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_pain_1": {
+  "file": "rebel-m-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_pain_2": {
+  "file": "droid-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_pain_2": {
+  "file": "rebel-m-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_wounded_1": {
+  "file": "droid-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_wounded_1": {
+  "file": "rebel-m-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_wounded_2": {
+  "file": "droid-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_wounded_2": {
+  "file": "rebel-m-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_medcoming_1": {
+  "file": "droid-medic-coming.wav",
+  "vol": 0.7,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_medcoming_1": {
+  "file": "rebel-m-medic-coming.wav",
+  "vol": 0.7,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_medcoming_2": {
+  "file": "droid-medic-coming.wav",
+  "vol": 0.7,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_medcoming_2": {
+  "file": "rebel-m-medic-coming.wav",
+  "vol": 0.7,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_blindfire_1": {
+  "file": "droid-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_blindfire_1": {
+  "file": "rebel-m-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_blindfire_2": {
+  "file": "droid-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_blindfire_2": {
+  "file": "rebel-m-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_melee_1": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_melee_1": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_melee_2": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_melee_2": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_lastmag_1": {
+  "file": "droid-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_lastmag_1": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_lastmag_2": {
+  "file": "droid-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_lastmag_2": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_contact_5": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_contact_5": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_contact_6": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_contact_6": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_reload_4": {
+  "file": "droid-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_reload_4": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_reload_5": {
+  "file": "droid-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_reload_5": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_hit_4": {
+  "file": "droid-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_hit_4": {
+  "file": "rebel-m-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_hit_5": {
+  "file": "droid-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_hit_5": {
+  "file": "rebel-m-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_kill_5": {
+  "file": "droid-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_kill_5": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_kill_6": {
+  "file": "droid-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_kill_6": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_suppressing_4": {
+  "file": "droid-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_suppressing_4": {
+  "file": "rebel-m-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d2_suppressing_5": {
+  "file": "droid-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r2_suppressing_5": {
+  "file": "rebel-m-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_incoming_1": {
+  "file": "droid-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_incoming_1": {
+  "file": "rebel-m-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_incoming_2": {
+  "file": "droid-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_incoming_2": {
+  "file": "rebel-m-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_incoming_3": {
+  "file": "droid-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_incoming_3": {
+  "file": "rebel-m-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_mandown_1": {
+  "file": "droid-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_mandown_1": {
+  "file": "rebel-m-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_mandown_2": {
+  "file": "droid-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_mandown_2": {
+  "file": "rebel-m-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_lost_1": {
+  "file": "droid-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_lost_1": {
+  "file": "rebel-m-trooper-down.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_medic_1": {
+  "file": "droid-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_medic_1": {
+  "file": "rebel-m-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_medic_2": {
+  "file": "droid-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_medic_2": {
+  "file": "rebel-m-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_medic_3": {
+  "file": "droid-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_medic_3": {
+  "file": "rebel-m-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_contact_1": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_contact_1": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_contact_2": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_contact_2": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_contact_3": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_contact_3": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_contact_4": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_contact_4": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_contact_5": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_contact_5": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_contact_6": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_contact_6": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_grenade_1": {
+  "file": "droid-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_grenade_1": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_grenade_2": {
+  "file": "droid-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_grenade_2": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_nadeout_1": {
+  "file": "droid-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_nadeout_1": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_nadeout_2": {
+  "file": "droid-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_nadeout_2": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_throwback_1": {
+  "file": "droid-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_throwback_1": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_throwback_2": {
+  "file": "droid-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_throwback_2": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_wounded_1": {
+  "file": "droid-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_wounded_1": {
+  "file": "rebel-m-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_wounded_2": {
+  "file": "droid-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_wounded_2": {
+  "file": "rebel-m-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_medcoming_1": {
+  "file": "droid-medic-coming.wav",
+  "vol": 0.7,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_medcoming_1": {
+  "file": "rebel-m-medic-coming.wav",
+  "vol": 0.7,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_medcoming_2": {
+  "file": "droid-medic-coming.wav",
+  "vol": 0.7,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_medcoming_2": {
+  "file": "rebel-m-medic-coming.wav",
+  "vol": 0.7,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_pain_1": {
+  "file": "droid-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_pain_1": {
+  "file": "rebel-m-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_pain_2": {
+  "file": "droid-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_pain_2": {
+  "file": "rebel-m-pain.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_melee_1": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_melee_1": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_melee_2": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_melee_2": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_blindfire_1": {
+  "file": "droid-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_blindfire_1": {
+  "file": "rebel-m-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_blindfire_2": {
+  "file": "droid-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_blindfire_2": {
+  "file": "rebel-m-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_lastmag_1": {
+  "file": "droid-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_lastmag_1": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_lastmag_2": {
+  "file": "droid-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_lastmag_2": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_kill_1": {
+  "file": "droid-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_kill_1": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_kill_2": {
+  "file": "droid-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_kill_2": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_kill_3": {
+  "file": "droid-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_kill_3": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_kill_4": {
+  "file": "droid-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_kill_4": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_kill_5": {
+  "file": "droid-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_kill_5": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_kill_6": {
+  "file": "droid-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_kill_6": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_extract_1": {
+  "file": "droid-extract.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_extract_1": {
+  "file": "rebel-m-extract.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_pinned_1": {
+  "file": "droid-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_pinned_1": {
+  "file": "rebel-m-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_pinned_2": {
+  "file": "droid-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_pinned_2": {
+  "file": "rebel-m-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_charging_1": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_charging_1": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_charging_2": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_charging_2": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_suppressing_1": {
+  "file": "droid-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_suppressing_1": {
+  "file": "rebel-m-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_suppressing_2": {
+  "file": "droid-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_suppressing_2": {
+  "file": "rebel-m-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_suppressing_3": {
+  "file": "droid-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_suppressing_3": {
+  "file": "rebel-m-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_suppressing_4": {
+  "file": "droid-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_suppressing_4": {
+  "file": "rebel-m-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_suppressing_5": {
+  "file": "droid-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_suppressing_5": {
+  "file": "rebel-m-suppressing.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_flare_1": {
+  "file": "droid-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_flare_1": {
+  "file": "rebel-m-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_lightsout_1": {
+  "file": "droid-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_lightsout_1": {
+  "file": "rebel-m-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_garrison_1": {
+  "file": "droid-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_garrison_1": {
+  "file": "rebel-m-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_ungarrison_1": {
+  "file": "droid-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_ungarrison_1": {
+  "file": "rebel-m-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_shotout_1": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_shotout_1": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_splash_1": {
+  "file": "droid-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_splash_1": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_boarders_1": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_boarders_1": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_takingfire_1": {
+  "file": "droid-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_takingfire_1": {
+  "file": "rebel-m-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_takingfire_2": {
+  "file": "droid-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_takingfire_2": {
+  "file": "rebel-m-incoming.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_cover_1": {
+  "file": "droid-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_cover_1": {
+  "file": "rebel-m-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_cover_2": {
+  "file": "droid-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_cover_2": {
+  "file": "rebel-m-seeking-cover.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_dry_1": {
+  "file": "droid-dry.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_dry_1": {
+  "file": "rebel-m-dry.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_hit_1": {
+  "file": "droid-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_hit_1": {
+  "file": "rebel-m-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_hit_2": {
+  "file": "droid-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_hit_2": {
+  "file": "rebel-m-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_hit_3": {
+  "file": "droid-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_hit_3": {
+  "file": "rebel-m-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_hit_4": {
+  "file": "droid-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_hit_4": {
+  "file": "rebel-m-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_hit_5": {
+  "file": "droid-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_hit_5": {
+  "file": "rebel-m-hit.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_treat_1": {
+  "file": "droid-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_treat_1": {
+  "file": "rebel-m-medic.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_lased_1": {
+  "file": "droid-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_lased_1": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_lased_2": {
+  "file": "droid-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_lased_2": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_reload_1": {
+  "file": "droid-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_reload_1": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_reload_2": {
+  "file": "droid-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_reload_2": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_reload_3": {
+  "file": "droid-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_reload_3": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_reload_4": {
+  "file": "droid-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_reload_4": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_reload_5": {
+  "file": "droid-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_reload_5": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_secure_1": {
+  "file": "droid-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_secure_1": {
+  "file": "rebel-m-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_secure_2": {
+  "file": "droid-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_secure_2": {
+  "file": "rebel-m-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_engage_1": {
+  "file": "droid-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_engage_1": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_moving_1": {
+  "file": "droid-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_moving_1": {
+  "file": "rebel-m-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_moving_2": {
+  "file": "droid-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_moving_2": {
+  "file": "rebel-m-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_moving_3": {
+  "file": "droid-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_moving_3": {
+  "file": "rebel-m-moving.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d3_affirm_1": {
+  "file": "droid-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r3_affirm_1": {
+  "file": "rebel-m-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_incoming_1": {
+  "file": "sbd-incoming.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_incoming_1": {
+  "file": "rebel-m-incoming.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_incoming_2": {
+  "file": "sbd-incoming.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_incoming_2": {
+  "file": "rebel-m-incoming.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_incoming_3": {
+  "file": "sbd-incoming.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_incoming_3": {
+  "file": "rebel-m-incoming.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_mandown_1": {
+  "file": "sbd-down.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_mandown_1": {
+  "file": "rebel-m-down.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_mandown_2": {
+  "file": "sbd-down.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_mandown_2": {
+  "file": "rebel-m-down.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_lost_1": {
+  "file": "sbd-down.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_lost_1": {
+  "file": "rebel-m-down.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_medic_1": {
+  "file": "sbd-medic.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_medic_1": {
+  "file": "rebel-m-medic.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_medic_2": {
+  "file": "sbd-medic.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_medic_2": {
+  "file": "rebel-m-medic.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_medic_3": {
+  "file": "sbd-medic.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_medic_3": {
+  "file": "rebel-m-medic.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_contact_1": {
+  "file": "sbd-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_contact_1": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_contact_2": {
+  "file": "sbd-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_contact_2": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_contact_3": {
+  "file": "sbd-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_contact_3": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_contact_4": {
+  "file": "sbd-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_contact_4": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_contact_5": {
+  "file": "sbd-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_contact_5": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_contact_6": {
+  "file": "sbd-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_contact_6": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_grenade_1": {
+  "file": "sbd-incoming-urgent.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_grenade_1": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_grenade_2": {
+  "file": "sbd-incoming-urgent.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_grenade_2": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_nadeout_1": {
+  "file": "sbd-incoming-urgent.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_nadeout_1": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_nadeout_2": {
+  "file": "sbd-incoming-urgent.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_nadeout_2": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_throwback_1": {
+  "file": "sbd-incoming-urgent.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_throwback_1": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_throwback_2": {
+  "file": "sbd-incoming-urgent.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_throwback_2": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_wounded_1": {
+  "file": "sbd-pain.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_wounded_1": {
+  "file": "rebel-m-pain.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_wounded_2": {
+  "file": "sbd-pain.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_wounded_2": {
+  "file": "rebel-m-pain.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_medcoming_1": {
+  "file": "sbd-medic-coming.wav",
+  "vol": 0.7,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_medcoming_1": {
+  "file": "rebel-m-medic-coming.wav",
+  "vol": 0.7,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_medcoming_2": {
+  "file": "sbd-medic-coming.wav",
+  "vol": 0.7,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_medcoming_2": {
+  "file": "rebel-m-medic-coming.wav",
+  "vol": 0.7,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_pain_1": {
+  "file": "sbd-pain.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_pain_1": {
+  "file": "rebel-m-pain.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_pain_2": {
+  "file": "sbd-pain.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_pain_2": {
+  "file": "rebel-m-pain.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_melee_1": {
+  "file": "sbd-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_melee_1": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_melee_2": {
+  "file": "sbd-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_melee_2": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_blindfire_1": {
+  "file": "sbd-suppressing.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_blindfire_1": {
+  "file": "rebel-m-suppressing.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_blindfire_2": {
+  "file": "sbd-suppressing.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_blindfire_2": {
+  "file": "rebel-m-suppressing.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_lastmag_1": {
+  "file": "sbd-reloading.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_lastmag_1": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_lastmag_2": {
+  "file": "sbd-reloading.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_lastmag_2": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_kill_1": {
+  "file": "sbd-kill.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_kill_1": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_kill_2": {
+  "file": "sbd-kill.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_kill_2": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_kill_3": {
+  "file": "sbd-kill.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_kill_3": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_kill_4": {
+  "file": "sbd-kill.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_kill_4": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_kill_5": {
+  "file": "sbd-kill.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_kill_5": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_kill_6": {
+  "file": "sbd-kill.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_kill_6": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_extract_1": {
+  "file": "sbd-extract.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_extract_1": {
+  "file": "rebel-m-extract.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_pinned_1": {
+  "file": "sbd-seeking-cover.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_pinned_1": {
+  "file": "rebel-m-seeking-cover.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_pinned_2": {
+  "file": "sbd-seeking-cover.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_pinned_2": {
+  "file": "rebel-m-seeking-cover.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_charging_1": {
+  "file": "sbd-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_charging_1": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_charging_2": {
+  "file": "sbd-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_charging_2": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_suppressing_1": {
+  "file": "sbd-its-them.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_suppressing_1": {
+  "file": "rebel-m-its-them.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_suppressing_2": {
+  "file": "sbd-its-them.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_suppressing_2": {
+  "file": "rebel-m-its-them.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_suppressing_3": {
+  "file": "sbd-its-them.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_suppressing_3": {
+  "file": "rebel-m-its-them.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_suppressing_4": {
+  "file": "sbd-its-them.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_suppressing_4": {
+  "file": "rebel-m-its-them.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_suppressing_5": {
+  "file": "sbd-its-them.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_suppressing_5": {
+  "file": "rebel-m-its-them.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_flare_1": {
+  "file": "sbd-incoming.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_flare_1": {
+  "file": "rebel-m-incoming.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_lightsout_1": {
+  "file": "sbd-seeking-cover.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_lightsout_1": {
+  "file": "rebel-m-seeking-cover.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_garrison_1": {
+  "file": "sbd-affirm.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_garrison_1": {
+  "file": "rebel-m-affirm.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_ungarrison_1": {
+  "file": "sbd-moving.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_ungarrison_1": {
+  "file": "rebel-m-moving.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_shotout_1": {
+  "file": "sbd-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_shotout_1": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_splash_1": {
+  "file": "sbd-kill.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_splash_1": {
+  "file": "rebel-m-kill.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_boarders_1": {
+  "file": "sbd-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_boarders_1": {
+  "file": "rebel-m-contact.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_takingfire_1": {
+  "file": "sbd-incoming.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_takingfire_1": {
+  "file": "rebel-m-incoming.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_takingfire_2": {
+  "file": "sbd-incoming.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_takingfire_2": {
+  "file": "rebel-m-incoming.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_cover_1": {
+  "file": "sbd-seeking-cover.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_cover_1": {
+  "file": "rebel-m-seeking-cover.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_cover_2": {
+  "file": "sbd-seeking-cover.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_cover_2": {
+  "file": "rebel-m-seeking-cover.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_dry_1": {
+  "file": "sbd-dry.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_dry_1": {
+  "file": "rebel-m-dry.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_hit_1": {
+  "file": "sbd-hit.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_hit_1": {
+  "file": "rebel-m-hit.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_hit_2": {
+  "file": "sbd-hit.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_hit_2": {
+  "file": "rebel-m-hit.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_hit_3": {
+  "file": "sbd-hit.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_hit_3": {
+  "file": "rebel-m-hit.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_hit_4": {
+  "file": "sbd-hit.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_hit_4": {
+  "file": "rebel-m-hit.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_hit_5": {
+  "file": "sbd-hit.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_hit_5": {
+  "file": "rebel-m-hit.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_treat_1": {
+  "file": "sbd-medic.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_treat_1": {
+  "file": "rebel-m-medic.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_lased_1": {
+  "file": "sbd-incoming-urgent.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_lased_1": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_lased_2": {
+  "file": "sbd-incoming-urgent.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_lased_2": {
+  "file": "rebel-m-incoming-urgent.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_reload_1": {
+  "file": "sbd-reloading.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_reload_1": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_reload_2": {
+  "file": "sbd-reloading.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_reload_2": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_reload_3": {
+  "file": "sbd-reloading.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_reload_3": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_reload_4": {
+  "file": "sbd-reloading.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_reload_4": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_reload_5": {
+  "file": "sbd-reloading.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_reload_5": {
+  "file": "rebel-m-reloading.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_secure_1": {
+  "file": "sbd-affirm.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_secure_1": {
+  "file": "rebel-m-affirm.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_secure_2": {
+  "file": "sbd-affirm.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_secure_2": {
+  "file": "rebel-m-affirm.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_engage_1": {
+  "file": "sbd-its-them.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_engage_1": {
+  "file": "rebel-m-its-them.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_moving_1": {
+  "file": "sbd-moving.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_moving_1": {
+  "file": "rebel-m-moving.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_moving_2": {
+  "file": "sbd-moving.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_moving_2": {
+  "file": "rebel-m-moving.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_moving_3": {
+  "file": "sbd-moving.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_moving_3": {
+  "file": "rebel-m-moving.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_affirm_1": {
+  "file": "sbd-affirm.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_affirm_1": {
+  "file": "rebel-m-affirm.wav",
+  "vol": 0.8,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_d4_capture_1": {
+  "file": "sbd-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ },
+ "vo_r4_capture_1": {
+  "file": "rebel-m-affirm.wav",
+  "vol": 0.95,
+  "rate": [
+   1,
+   1
+  ]
+ }
 }

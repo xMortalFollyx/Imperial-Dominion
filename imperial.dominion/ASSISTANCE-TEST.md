@@ -16,3 +16,18 @@ Reinforcements leave after 15 simulation minutes or when all are lost. Deploymen
 Tuning numbers (health multiples, weapons, armour) are in the `roles` table in `main.js`.
 
 This feature has automated logic checks and has not been verified inside the game. Back up your save before testing.
+
+## Faction tiers
+
+The panel shows the tiers for the megaship the campaign uses. Imperial Star Destroyer (and Bulwark) use the table above.
+
+| Faction | Request | Credits | Who arrives |
+| --- | --- | ---: | --- |
+| Trade Federation | Droid Forces I | 1,000 | 8 B1 battle droids |
+| Trade Federation | Droid Forces II | 3,000 | 16 B1 battle droids |
+| Trade Federation | Droid Forces III | 8,000 | 8 B1 and 3 super battle droids |
+| Trade Federation | Droid Forces IV | 10,000 | 16 B1 and 8 super battle droids (B2); needs the top ship research |
+| Rebel Alliance | Rebel Forces I | 1,000 | 8 Rebel troopers |
+| Rebel Alliance | Rebel Forces II | 3,000 | 16 Rebel troopers |
+| Rebel Alliance | Rebel Forces III | 8,000 | An original Jedi Master (blue lightsaber), an original Jedi Knight (green lightsaber) and 2 troopers |
+| Rebel Alliance | Rebel Forces IV | 10,000 | A small original Jedi Elder (green lightsaber), the Master, the Knight and 4 troopers; needs the top ship research |

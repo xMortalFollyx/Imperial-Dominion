@@ -583,9 +583,234 @@
    "name": "Imperial Motor Pool",
    "description": "Imperial restyle of the motorPool building",
    "bbox": [
-    7.8,
-    7.02,
+    7.9,
+    7.22,
+    6.1
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impHabBlock",
+   "name": "Imperial Worker Hab Block",
+   "description": "Imperial restyle of the habBlock building",
+   "bbox": [
+    9.8,
+    8.02,
     5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impHabPodRow",
+   "name": "Imperial Hab Pod Row",
+   "description": "Imperial restyle of the habPodRow building",
+   "bbox": [
+    5.8,
+    3.3,
+    11.6
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impDiner",
+   "name": "Garrison Diner",
+   "description": "Imperial restyle of the diner building",
+   "bbox": [
+    7.8,
+    4.42,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impFoodHall",
+   "name": "Imperial Mess Complex",
+   "description": "Imperial restyle of the foodHall building",
+   "bbox": [
+    11.8,
+    5.3,
+    8.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impNoodleBar",
+   "name": "Imperial Noodle Bar",
+   "description": "Imperial restyle of the noodleBar building",
+   "bbox": [
+    4.8,
+    3.3,
+    3.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impGrillPit",
+   "name": "Garrison Grill",
+   "description": "Imperial restyle of the grillPit building",
+   "bbox": [
+    5.8,
+    4.2,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impContainerFlats",
+   "name": "Imperial Trooper Flats",
+   "description": "Imperial restyle of the containerFlats building",
+   "bbox": [
+    9.8,
+    10.02,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impTerraceRow",
+   "name": "Imperial Quarters Row",
+   "description": "Imperial restyle of the terraceRow building",
+   "bbox": [
+    9.8,
+    8.47,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impApartmentTower",
+   "name": "Imperial Hab Tower",
+   "description": "Imperial restyle of the apartmentTower building",
+   "bbox": [
+    9.8,
+    11.57,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impHighRise",
+   "name": "Imperial High-Rise Habs",
+   "description": "Imperial restyle of the highRise building",
+   "bbox": [
+    11.8,
+    13.12,
+    9.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impLaborExchange",
+   "name": "Imperial Labour Bureau",
+   "description": "Imperial restyle of the laborExchange building",
+   "bbox": [
+    8.5,
+    7.22,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impBarterExchange",
+   "name": "Imperial Barter Exchange",
+   "description": "Imperial restyle of the barterExchange building",
+   "bbox": [
+    7.8,
+    6.17,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impAcademy",
+   "name": "Imperial Military Academy",
+   "description": "Imperial restyle of the academy building",
+   "bbox": [
+    12.4,
+    14.22,
+    9.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impPoliceStation",
+   "name": "Imperial Security Post",
+   "description": "Imperial restyle of the policeStation building",
+   "bbox": [
+    10.91,
+    6.82,
+    6.1
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impGovOffice",
+   "name": "Imperial Governor's Office",
+   "description": "Imperial restyle of the govOffice building",
+   "bbox": [
+    11.3,
+    7.02,
+    5.9
    ],
    "worlds": [
     "colony"
@@ -1389,6 +1614,66 @@
    "placeholder": false
   },
   {
+   "id": "imperial.dominion:impCorpOffice",
+   "name": "Imperial Commerce Tower",
+   "description": "Imperial restyle of the corpOffice building",
+   "bbox": [
+    9.7,
+    10.62,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impBarracks",
+   "name": "Imperial Barracks",
+   "description": "Imperial restyle of the barracks building",
+   "bbox": [
+    11.11,
+    6.62,
+    6.0
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impQuonset",
+   "name": "Imperial Barracks Hall",
+   "description": "Imperial restyle of the quonset building",
+   "bbox": [
+    11.11,
+    6.22,
+    6.0
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impArmyBarracks",
+   "name": "Imperial Barracks Complex",
+   "description": "Imperial restyle of the armyBarracks building",
+   "bbox": [
+    13.11,
+    7.02,
+    10.72
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
    "id": "imperial.dominion:impClockTower",
    "name": "Imperial Signal Tower",
    "description": "Imperial restyle of the clockTower building",
@@ -1399,6 +1684,2934 @@
    ],
    "worlds": [
     "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfBarrier",
+   "name": "Durasteel Barrier",
+   "description": "Trade Federation restyle of the barrier building",
+   "bbox": [
+    3.0,
+    2.45,
+    1.04
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfWall",
+   "name": "Federation Wall Segment",
+   "description": "Trade Federation restyle of the wall building",
+   "bbox": [
+    4.0,
+    3.63,
+    1.08
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfWatchtower",
+   "name": "Federation Watchtower",
+   "description": "Trade Federation restyle of the watchtower building",
+   "bbox": [
+    3.22,
+    9.12,
+    3.22
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfFloodlight",
+   "name": "Floodlight Pylon",
+   "description": "Trade Federation restyle of the floodlight building",
+   "bbox": [
+    1.8,
+    6.8,
+    1.63
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfLampPost",
+   "name": "Federation Lamp Post",
+   "description": "Trade Federation restyle of the lampPost building",
+   "bbox": [
+    0.8,
+    4.4,
+    0.76
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfFence",
+   "name": "Durasteel Fence",
+   "description": "Trade Federation restyle of the fence building",
+   "bbox": [
+    4.0,
+    2.72,
+    0.76
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfGenerator",
+   "name": "Fusion Generator",
+   "description": "Trade Federation restyle of the generator building",
+   "bbox": [
+    2.8,
+    4.52,
+    1.63
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfBattery",
+   "name": "Power Cell Bank",
+   "description": "Trade Federation restyle of the battery building",
+   "bbox": [
+    2.8,
+    3.6,
+    1.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfSolarField",
+   "name": "Solar Collector Array",
+   "description": "Trade Federation restyle of the solarField building",
+   "bbox": [
+    6.0,
+    1.8,
+    4.0
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfContainer",
+   "name": "Federation Cargo Container",
+   "description": "Trade Federation restyle of the container building",
+   "bbox": [
+    6.0,
+    3.75,
+    2.45
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfTent",
+   "name": "Prefab Shelter",
+   "description": "Trade Federation restyle of the tent building",
+   "bbox": [
+    5.6,
+    4.63,
+    5.6
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfMedTent",
+   "name": "Federation Field Medical",
+   "description": "Trade Federation restyle of the medTent building",
+   "bbox": [
+    5.8,
+    4.4,
+    4.3
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfRepairBay",
+   "name": "Federation Repair Bay",
+   "description": "Trade Federation restyle of the repairBay building",
+   "bbox": [
+    6.8,
+    8.22,
+    4.97
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfWorkshop",
+   "name": "Federation Workshop",
+   "description": "Trade Federation restyle of the workshop building",
+   "bbox": [
+    5.8,
+    5.62,
+    4.97
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfCommsUplink",
+   "name": "Comms Uplink",
+   "description": "Trade Federation restyle of the commsUplink building",
+   "bbox": [
+    3.3,
+    6.82,
+    2.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfStorehouse",
+   "name": "Federation Depot",
+   "description": "Trade Federation restyle of the storehouse building",
+   "bbox": [
+    7.8,
+    5.1,
+    6.39
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfAmmoDepot",
+   "name": "Munitions Bunker",
+   "description": "Trade Federation restyle of the ammoDepot building",
+   "bbox": [
+    3.3,
+    3.9,
+    2.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfMotorPool",
+   "name": "Federation Motor Pool",
+   "description": "Trade Federation restyle of the motorPool building",
+   "bbox": [
+    7.9,
+    8.42,
+    6.1
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfHabBlock",
+   "name": "Federation Worker Hab Block",
+   "description": "Trade Federation restyle of the habBlock building",
+   "bbox": [
+    9.8,
+    9.22,
+    6.39
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfHabPodRow",
+   "name": "Federation Hab Pod Row",
+   "description": "Trade Federation restyle of the habPodRow building",
+   "bbox": [
+    5.8,
+    4.5,
+    11.6
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfDiner",
+   "name": "Droid Diner",
+   "description": "Trade Federation restyle of the diner building",
+   "bbox": [
+    7.8,
+    5.62,
+    4.97
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfFoodHall",
+   "name": "Federation Mess Complex",
+   "description": "Trade Federation restyle of the foodHall building",
+   "bbox": [
+    11.8,
+    6.5,
+    10.65
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfNoodleBar",
+   "name": "Federation Noodle Bar",
+   "description": "Trade Federation restyle of the noodleBar building",
+   "bbox": [
+    4.8,
+    4.5,
+    3.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfGrillPit",
+   "name": "Droid Grill",
+   "description": "Trade Federation restyle of the grillPit building",
+   "bbox": [
+    5.8,
+    5.4,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfContainerFlats",
+   "name": "Federation Droid Flats",
+   "description": "Trade Federation restyle of the containerFlats building",
+   "bbox": [
+    9.8,
+    11.22,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfTerraceRow",
+   "name": "Federation Quarters Row",
+   "description": "Trade Federation restyle of the terraceRow building",
+   "bbox": [
+    9.8,
+    9.67,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfApartmentTower",
+   "name": "Federation Hab Tower",
+   "description": "Trade Federation restyle of the apartmentTower building",
+   "bbox": [
+    9.8,
+    12.77,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfHighRise",
+   "name": "Federation High-Rise Habs",
+   "description": "Trade Federation restyle of the highRise building",
+   "bbox": [
+    11.8,
+    14.32,
+    9.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfLaborExchange",
+   "name": "Federation Labour Bureau",
+   "description": "Trade Federation restyle of the laborExchange building",
+   "bbox": [
+    8.5,
+    8.42,
+    4.97
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfBarterExchange",
+   "name": "Federation Barter Exchange",
+   "description": "Trade Federation restyle of the barterExchange building",
+   "bbox": [
+    7.8,
+    7.37,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfAcademy",
+   "name": "Federation Military Academy",
+   "description": "Trade Federation restyle of the academy building",
+   "bbox": [
+    12.4,
+    15.42,
+    9.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfPoliceStation",
+   "name": "Federation Security Post",
+   "description": "Trade Federation restyle of the policeStation building",
+   "bbox": [
+    10.91,
+    8.02,
+    6.39
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfGovOffice",
+   "name": "Federation Governor's Office",
+   "description": "Trade Federation restyle of the govOffice building",
+   "bbox": [
+    11.3,
+    8.22,
+    6.39
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfFuelDepot",
+   "name": "Fuel Depot",
+   "description": "Trade Federation restyle of the fuelDepot building",
+   "bbox": [
+    4.8,
+    5.22,
+    3.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfLandingPad",
+   "name": "Federation Landing Pad",
+   "description": "Trade Federation restyle of the landingPad building",
+   "bbox": [
+    15.6,
+    1.73,
+    15.6
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfMilitiaPost",
+   "name": "Federation Guard Post",
+   "description": "Trade Federation restyle of the militiaPost building",
+   "bbox": [
+    4.97,
+    7.62,
+    4.97
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfHousing",
+   "name": "Federation Barracks Block",
+   "description": "Trade Federation restyle of the housing building",
+   "bbox": [
+    5.8,
+    5.1,
+    3.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfResidence",
+   "name": "Federation Residence Block",
+   "description": "Trade Federation restyle of the residence building",
+   "bbox": [
+    5.8,
+    5.3,
+    3.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfCottage",
+   "name": "Officer Quarters",
+   "description": "Trade Federation restyle of the cottage building",
+   "bbox": [
+    4.8,
+    4.7,
+    3.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfApartmentBlock",
+   "name": "Federation Habitation Tower",
+   "description": "Trade Federation restyle of the apartmentBlock building",
+   "bbox": [
+    9.8,
+    8.3,
+    7.81
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfTenement",
+   "name": "Federation Habitation Spire",
+   "description": "Trade Federation restyle of the tenement building",
+   "bbox": [
+    11.8,
+    11.62,
+    9.23
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfColonyHall",
+   "name": "Federation Administration Hall",
+   "description": "Trade Federation restyle of the colonyHall building",
+   "bbox": [
+    9.8,
+    9.02,
+    9.23
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfClinic",
+   "name": "Federation Medical Centre",
+   "description": "Trade Federation restyle of the clinic building",
+   "bbox": [
+    6.8,
+    4.8,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfHospital",
+   "name": "Federation Hospital Complex",
+   "description": "Trade Federation restyle of the hospital building",
+   "bbox": [
+    11.8,
+    9.02,
+    9.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfCanteen",
+   "name": "Federation Mess Hall",
+   "description": "Trade Federation restyle of the canteen building",
+   "bbox": [
+    7.8,
+    5.62,
+    6.39
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfSchoolhouse",
+   "name": "Federation Academy",
+   "description": "Trade Federation restyle of the schoolhouse building",
+   "bbox": [
+    7.8,
+    8.02,
+    6.39
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfMeetingHall",
+   "name": "Federation Assembly Hall",
+   "description": "Trade Federation restyle of the meetingHall building",
+   "bbox": [
+    8.8,
+    6.5,
+    7.81
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfResearchLab",
+   "name": "Federation Research Lab",
+   "description": "Trade Federation restyle of the researchLab building",
+   "bbox": [
+    7.8,
+    5.65,
+    6.39
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfCargoTerminal",
+   "name": "Federation Cargo Terminal",
+   "description": "Trade Federation restyle of the cargoTerminal building",
+   "bbox": [
+    8.8,
+    8.22,
+    7.81
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfLibrary",
+   "name": "Federation Archive",
+   "description": "Trade Federation restyle of the library building",
+   "bbox": [
+    7.8,
+    6.1,
+    6.39
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfOfficeBlock",
+   "name": "Federation Office Block",
+   "description": "Trade Federation restyle of the officeBlock building",
+   "bbox": [
+    9.8,
+    9.22,
+    9.23
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfTradePost",
+   "name": "Federation Quartermaster",
+   "description": "Trade Federation restyle of the tradePost building",
+   "bbox": [
+    6.8,
+    4.7,
+    4.97
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfWaterTower",
+   "name": "Water Reclamation Tower",
+   "description": "Trade Federation restyle of the waterTower building",
+   "bbox": [
+    3.5,
+    8.1,
+    3.5
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfWaterPump",
+   "name": "Federation Pump Station",
+   "description": "Trade Federation restyle of the waterPump building",
+   "bbox": [
+    2.8,
+    3.7,
+    2.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfPowerStation",
+   "name": "Federation Power Station",
+   "description": "Trade Federation restyle of the powerStation building",
+   "bbox": [
+    7.8,
+    8.82,
+    6.39
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfGeoPlant",
+   "name": "Geothermal Plant",
+   "description": "Trade Federation restyle of the geoPlant building",
+   "bbox": [
+    12.07,
+    7.02,
+    12.07
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfRestaurant",
+   "name": "Executive Club",
+   "description": "Trade Federation restyle of the restaurant building",
+   "bbox": [
+    7.8,
+    4.9,
+    6.39
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfBar",
+   "name": "Droid Cantina",
+   "description": "Trade Federation restyle of the bar building",
+   "bbox": [
+    6.8,
+    4.7,
+    4.97
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfGeneralStore",
+   "name": "Federation Commissary",
+   "description": "Trade Federation restyle of the generalStore building",
+   "bbox": [
+    5.8,
+    4.7,
+    4.97
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfBakery",
+   "name": "Ration Processing",
+   "description": "Trade Federation restyle of the bakery building",
+   "bbox": [
+    5.8,
+    5.42,
+    4.97
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfWashHouse",
+   "name": "Sanitation Block",
+   "description": "Trade Federation restyle of the washHouse building",
+   "bbox": [
+    4.8,
+    4.5,
+    3.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfRepairShop",
+   "name": "Federation Maintenance Shop",
+   "description": "Trade Federation restyle of the repairShop building",
+   "bbox": [
+    6.8,
+    4.9,
+    4.97
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfGranary",
+   "name": "Ration Silo House",
+   "description": "Trade Federation restyle of the granary building",
+   "bbox": [
+    6.8,
+    5.82,
+    4.97
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfHabitat",
+   "name": "Federation Habitat Module",
+   "description": "Trade Federation restyle of the habitat building",
+   "bbox": [
+    5.8,
+    4.7,
+    3.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfGreenhouse",
+   "name": "Federation Hydroponics",
+   "description": "Trade Federation restyle of the greenhouse building",
+   "bbox": [
+    5.8,
+    5.05,
+    3.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfShipPad",
+   "name": "Federation Ship Pad",
+   "description": "Trade Federation restyle of the shipPad building",
+   "bbox": [
+    11.6,
+    1.73,
+    11.6
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfMulePad",
+   "name": "Federation Supply Pad",
+   "description": "Trade Federation restyle of the mulePad building",
+   "bbox": [
+    31.6,
+    1.73,
+    31.6
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfMusterYard",
+   "name": "Federation Muster Yard",
+   "description": "Trade Federation restyle of the musterYard building",
+   "bbox": [
+    11.6,
+    1.73,
+    9.6
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfRevitYard",
+   "name": "Federation Revitalisation Yard",
+   "description": "Trade Federation restyle of the revitYard building",
+   "bbox": [
+    9.6,
+    1.73,
+    7.6
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfShopRow",
+   "name": "Federation Commissary Row",
+   "description": "Trade Federation restyle of the shopRow building",
+   "bbox": [
+    11.8,
+    4.7,
+    4.97
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfMarketHall",
+   "name": "Federation Trade Hall",
+   "description": "Trade Federation restyle of the marketHall building",
+   "bbox": [
+    12.07,
+    6.7,
+    12.07
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfMarketExchange",
+   "name": "Federation Exchange Hall",
+   "description": "Trade Federation restyle of the marketExchange building",
+   "bbox": [
+    12.07,
+    8.62,
+    12.07
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfMarketStalls",
+   "name": "Federation Supply Stalls",
+   "description": "Trade Federation restyle of the marketStalls building",
+   "bbox": [
+    5.8,
+    4.1,
+    3.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfFoodStall",
+   "name": "Ration Kiosk",
+   "description": "Trade Federation restyle of the foodStall building",
+   "bbox": [
+    2.8,
+    3.9,
+    2.3
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfCafe",
+   "name": "Executive Cafe",
+   "description": "Trade Federation restyle of the cafe building",
+   "bbox": [
+    4.8,
+    4.5,
+    3.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfTheatre",
+   "name": "Federation Auditorium",
+   "description": "Trade Federation restyle of the theatre building",
+   "bbox": [
+    12.07,
+    7.3,
+    12.07
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfArtisanWorkshop",
+   "name": "Federation Fabrication Shop",
+   "description": "Trade Federation restyle of the artisanWorkshop building",
+   "bbox": [
+    6.8,
+    5.62,
+    4.97
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfCivicWorks",
+   "name": "Federation Fabricator",
+   "description": "Trade Federation restyle of the civicWorks building",
+   "bbox": [
+    7.8,
+    8.02,
+    6.39
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfReclaimWorks",
+   "name": "Federation Reclamation Works",
+   "description": "Trade Federation restyle of the reclaimWorks building",
+   "bbox": [
+    6.8,
+    5.82,
+    4.97
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfTownFoundry",
+   "name": "Federation Foundry",
+   "description": "Trade Federation restyle of the townFoundry building",
+   "bbox": [
+    7.8,
+    6.22,
+    6.39
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfUtilityPlant",
+   "name": "Federation Utility Plant",
+   "description": "Trade Federation restyle of the utilityPlant building",
+   "bbox": [
+    6.39,
+    6.22,
+    6.39
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfProcureOffice",
+   "name": "Federation Procurement Office",
+   "description": "Trade Federation restyle of the procureOffice building",
+   "bbox": [
+    7.8,
+    7.62,
+    6.39
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfTechLibrary",
+   "name": "Federation Data Archive",
+   "description": "Trade Federation restyle of the techLibrary building",
+   "bbox": [
+    7.8,
+    6.1,
+    6.39
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfBathhouse",
+   "name": "Federation Sanitation Complex",
+   "description": "Trade Federation restyle of the bathhouse building",
+   "bbox": [
+    8.8,
+    4.9,
+    7.81
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfWaterReclaim",
+   "name": "Moisture Reclamation Plant",
+   "description": "Trade Federation restyle of the waterReclaim building",
+   "bbox": [
+    6.8,
+    5.62,
+    4.97
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfNuclearPlant",
+   "name": "Federation Fusion Plant",
+   "description": "Trade Federation restyle of the nuclearPlant building",
+   "bbox": [
+    12.07,
+    9.82,
+    12.07
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfCorpOffice",
+   "name": "Federation Commerce Tower",
+   "description": "Trade Federation restyle of the corpOffice building",
+   "bbox": [
+    9.7,
+    11.82,
+    5.7
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfBarracks",
+   "name": "Federation Barracks",
+   "description": "Trade Federation restyle of the barracks building",
+   "bbox": [
+    11.11,
+    7.82,
+    6.39
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfQuonset",
+   "name": "Federation Barracks Hall",
+   "description": "Trade Federation restyle of the quonset building",
+   "bbox": [
+    11.11,
+    7.42,
+    6.39
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfArmyBarracks",
+   "name": "Federation Barracks Complex",
+   "description": "Trade Federation restyle of the armyBarracks building",
+   "bbox": [
+    13.25,
+    8.22,
+    12.07
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfClockTower",
+   "name": "Federation Signal Tower",
+   "description": "Trade Federation restyle of the clockTower building",
+   "bbox": [
+    4.96,
+    10.52,
+    4.96
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfKestrel",
+   "name": "Federation troop transport",
+   "description": "Federation troop transport",
+   "bbox": [
+    14,
+    7.5,
+    9
+   ],
+   "worlds": [
+    "units-friendly",
+    "units-hostile"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfKestrelRamp",
+   "name": "Federation transport ramp",
+   "description": "Federation transport ramp",
+   "bbox": [
+    3,
+    0.3,
+    2.8
+   ],
+   "worlds": [
+    "units-friendly",
+    "units-hostile"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfKestrelWreck",
+   "name": "Federation transport wreck",
+   "description": "Federation transport wreck",
+   "bbox": [
+    14,
+    3,
+    9
+   ],
+   "worlds": [
+    "units-friendly",
+    "units-hostile"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbXwing",
+   "name": "Rebel X-wing fighter",
+   "description": "Rebel X-wing fighter",
+   "bbox": [
+    11,
+    4,
+    8
+   ],
+   "worlds": [
+    "units-friendly",
+    "units-hostile"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbXwingWreck",
+   "name": "Rebel X-wing wreck",
+   "description": "Rebel X-wing wreck",
+   "bbox": [
+    11,
+    4,
+    8
+   ],
+   "worlds": [
+    "units-friendly",
+    "units-hostile"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbLander",
+   "name": "Rebel troop lander",
+   "description": "Rebel troop lander",
+   "bbox": [
+    14,
+    7.5,
+    9
+   ],
+   "worlds": [
+    "units-friendly",
+    "units-hostile"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbLanderRamp",
+   "name": "Rebel lander ramp",
+   "description": "Rebel lander ramp",
+   "bbox": [
+    3,
+    0.3,
+    2.8
+   ],
+   "worlds": [
+    "units-friendly",
+    "units-hostile"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbLanderWreck",
+   "name": "Rebel lander wreck",
+   "description": "Rebel lander wreck",
+   "bbox": [
+    14,
+    3,
+    9
+   ],
+   "worlds": [
+    "units-friendly",
+    "units-hostile"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbBarrier",
+   "name": "Durasteel Barrier",
+   "description": "Rebel restyle of the barrier building",
+   "bbox": [
+    3.8,
+    2.65,
+    1.14
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbWall",
+   "name": "Rebel Wall Segment",
+   "description": "Rebel restyle of the wall building",
+   "bbox": [
+    4.8,
+    3.83,
+    1.18
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbWatchtower",
+   "name": "Rebel Watchtower",
+   "description": "Rebel restyle of the watchtower building",
+   "bbox": [
+    3.4,
+    9.32,
+    2.6
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbFloodlight",
+   "name": "Floodlight Pylon",
+   "description": "Rebel restyle of the floodlight building",
+   "bbox": [
+    2.6,
+    7.0,
+    1.7
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbLampPost",
+   "name": "Rebel Lamp Post",
+   "description": "Rebel restyle of the lampPost building",
+   "bbox": [
+    1.34,
+    4.6,
+    1.0
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbFence",
+   "name": "Durasteel Fence",
+   "description": "Rebel restyle of the fence building",
+   "bbox": [
+    4.8,
+    2.92,
+    1.0
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbGenerator",
+   "name": "Fusion Generator",
+   "description": "Rebel restyle of the generator building",
+   "bbox": [
+    3.6,
+    4.72,
+    1.7
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbBattery",
+   "name": "Power Cell Bank",
+   "description": "Rebel restyle of the battery building",
+   "bbox": [
+    3.6,
+    3.8,
+    1.85
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbSolarField",
+   "name": "Solar Collector Array",
+   "description": "Rebel restyle of the solarField building",
+   "bbox": [
+    6.8,
+    2.0,
+    4.0
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbContainer",
+   "name": "Rebel Cargo Container",
+   "description": "Rebel restyle of the container building",
+   "bbox": [
+    6.8,
+    3.95,
+    2.45
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbTent",
+   "name": "Prefab Shelter",
+   "description": "Rebel restyle of the tent building",
+   "bbox": [
+    5.8,
+    4.83,
+    4.0
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbMedTent",
+   "name": "Rebel Field Medical",
+   "description": "Rebel restyle of the medTent building",
+   "bbox": [
+    6.6,
+    4.6,
+    4.3
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbRepairBay",
+   "name": "Rebel Repair Bay",
+   "description": "Rebel restyle of the repairBay building",
+   "bbox": [
+    7.6,
+    8.42,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbWorkshop",
+   "name": "Rebel Workshop",
+   "description": "Rebel restyle of the workshop building",
+   "bbox": [
+    6.6,
+    5.82,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbCommsUplink",
+   "name": "Comms Uplink",
+   "description": "Rebel restyle of the commsUplink building",
+   "bbox": [
+    4.1,
+    7.02,
+    2.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbStorehouse",
+   "name": "Rebel Depot",
+   "description": "Rebel restyle of the storehouse building",
+   "bbox": [
+    8.6,
+    5.3,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbAmmoDepot",
+   "name": "Munitions Bunker",
+   "description": "Rebel restyle of the ammoDepot building",
+   "bbox": [
+    4.1,
+    4.1,
+    2.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbMotorPool",
+   "name": "Rebel Motor Pool",
+   "description": "Rebel restyle of the motorPool building",
+   "bbox": [
+    8.7,
+    8.62,
+    6.1
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbHabBlock",
+   "name": "Rebel Worker Hab Block",
+   "description": "Rebel restyle of the habBlock building",
+   "bbox": [
+    10.6,
+    9.42,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbHabPodRow",
+   "name": "Rebel Hab Pod Row",
+   "description": "Rebel restyle of the habPodRow building",
+   "bbox": [
+    6.6,
+    4.7,
+    11.6
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbDiner",
+   "name": "Field Diner",
+   "description": "Rebel restyle of the diner building",
+   "bbox": [
+    8.6,
+    5.82,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbFoodHall",
+   "name": "Rebel Mess Complex",
+   "description": "Rebel restyle of the foodHall building",
+   "bbox": [
+    12.6,
+    6.7,
+    8.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbNoodleBar",
+   "name": "Rebel Noodle Bar",
+   "description": "Rebel restyle of the noodleBar building",
+   "bbox": [
+    5.6,
+    4.7,
+    3.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbGrillPit",
+   "name": "Field Grill",
+   "description": "Rebel restyle of the grillPit building",
+   "bbox": [
+    6.6,
+    5.6,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbContainerFlats",
+   "name": "Rebel Soldier Flats",
+   "description": "Rebel restyle of the containerFlats building",
+   "bbox": [
+    10.6,
+    11.42,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbTerraceRow",
+   "name": "Rebel Quarters Row",
+   "description": "Rebel restyle of the terraceRow building",
+   "bbox": [
+    10.6,
+    9.87,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbApartmentTower",
+   "name": "Rebel Hab Tower",
+   "description": "Rebel restyle of the apartmentTower building",
+   "bbox": [
+    10.6,
+    12.97,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbHighRise",
+   "name": "Rebel High-Rise Habs",
+   "description": "Rebel restyle of the highRise building",
+   "bbox": [
+    12.6,
+    14.52,
+    9.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbLaborExchange",
+   "name": "Rebel Labour Bureau",
+   "description": "Rebel restyle of the laborExchange building",
+   "bbox": [
+    9.3,
+    8.62,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbBarterExchange",
+   "name": "Rebel Barter Exchange",
+   "description": "Rebel restyle of the barterExchange building",
+   "bbox": [
+    8.6,
+    7.57,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbAcademy",
+   "name": "Rebel Military Academy",
+   "description": "Rebel restyle of the academy building",
+   "bbox": [
+    13.2,
+    15.62,
+    9.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbPoliceStation",
+   "name": "Rebel Security Post",
+   "description": "Rebel restyle of the policeStation building",
+   "bbox": [
+    11.87,
+    8.22,
+    6.04
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbGovOffice",
+   "name": "Rebel Governor's Office",
+   "description": "Rebel restyle of the govOffice building",
+   "bbox": [
+    12.45,
+    8.42,
+    5.9
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbFuelDepot",
+   "name": "Fuel Depot",
+   "description": "Rebel restyle of the fuelDepot building",
+   "bbox": [
+    5.6,
+    5.42,
+    3.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbLandingPad",
+   "name": "Rebel Landing Pad",
+   "description": "Rebel restyle of the landingPad building",
+   "bbox": [
+    16.4,
+    1.93,
+    15.6
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbMilitiaPost",
+   "name": "Rebel Guard Post",
+   "description": "Rebel restyle of the militiaPost building",
+   "bbox": [
+    5.6,
+    7.82,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbHousing",
+   "name": "Rebel Barracks Block",
+   "description": "Rebel restyle of the housing building",
+   "bbox": [
+    6.6,
+    5.3,
+    3.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbResidence",
+   "name": "Rebel Residence Block",
+   "description": "Rebel restyle of the residence building",
+   "bbox": [
+    6.6,
+    5.5,
+    3.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbCottage",
+   "name": "Officer Quarters",
+   "description": "Rebel restyle of the cottage building",
+   "bbox": [
+    5.6,
+    4.9,
+    3.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbApartmentBlock",
+   "name": "Rebel Habitation Tower",
+   "description": "Rebel restyle of the apartmentBlock building",
+   "bbox": [
+    10.6,
+    8.5,
+    6.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbTenement",
+   "name": "Rebel Habitation Spire",
+   "description": "Rebel restyle of the tenement building",
+   "bbox": [
+    12.6,
+    11.82,
+    7.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbColonyHall",
+   "name": "Rebel Administration Hall",
+   "description": "Rebel restyle of the colonyHall building",
+   "bbox": [
+    10.6,
+    9.22,
+    7.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbClinic",
+   "name": "Rebel Medical Centre",
+   "description": "Rebel restyle of the clinic building",
+   "bbox": [
+    7.6,
+    5.0,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbHospital",
+   "name": "Rebel Hospital Complex",
+   "description": "Rebel restyle of the hospital building",
+   "bbox": [
+    12.6,
+    9.22,
+    9.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbCanteen",
+   "name": "Rebel Mess Hall",
+   "description": "Rebel restyle of the canteen building",
+   "bbox": [
+    8.6,
+    5.82,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbSchoolhouse",
+   "name": "Rebel Academy",
+   "description": "Rebel restyle of the schoolhouse building",
+   "bbox": [
+    8.6,
+    8.22,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbMeetingHall",
+   "name": "Rebel Assembly Hall",
+   "description": "Rebel restyle of the meetingHall building",
+   "bbox": [
+    9.6,
+    6.7,
+    6.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbResearchLab",
+   "name": "Rebel Research Lab",
+   "description": "Rebel restyle of the researchLab building",
+   "bbox": [
+    8.6,
+    5.85,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbCargoTerminal",
+   "name": "Rebel Cargo Terminal",
+   "description": "Rebel restyle of the cargoTerminal building",
+   "bbox": [
+    9.6,
+    8.42,
+    6.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbLibrary",
+   "name": "Rebel Archive",
+   "description": "Rebel restyle of the library building",
+   "bbox": [
+    8.6,
+    6.3,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbOfficeBlock",
+   "name": "Rebel Office Block",
+   "description": "Rebel restyle of the officeBlock building",
+   "bbox": [
+    10.6,
+    9.42,
+    7.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbTradePost",
+   "name": "Rebel Quartermaster",
+   "description": "Rebel restyle of the tradePost building",
+   "bbox": [
+    7.6,
+    4.9,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbWaterTower",
+   "name": "Water Reclamation Tower",
+   "description": "Rebel restyle of the waterTower building",
+   "bbox": [
+    4.3,
+    8.3,
+    3.5
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbWaterPump",
+   "name": "Rebel Pump Station",
+   "description": "Rebel restyle of the waterPump building",
+   "bbox": [
+    3.6,
+    3.9,
+    2.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbPowerStation",
+   "name": "Rebel Power Station",
+   "description": "Rebel restyle of the powerStation building",
+   "bbox": [
+    8.6,
+    9.02,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbGeoPlant",
+   "name": "Geothermal Plant",
+   "description": "Rebel restyle of the geoPlant building",
+   "bbox": [
+    12.6,
+    7.22,
+    9.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbRestaurant",
+   "name": "Command Club",
+   "description": "Rebel restyle of the restaurant building",
+   "bbox": [
+    8.6,
+    5.1,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbBar",
+   "name": "Field Cantina",
+   "description": "Rebel restyle of the bar building",
+   "bbox": [
+    7.6,
+    4.9,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbGeneralStore",
+   "name": "Rebel Commissary",
+   "description": "Rebel restyle of the generalStore building",
+   "bbox": [
+    6.6,
+    4.9,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbBakery",
+   "name": "Ration Processing",
+   "description": "Rebel restyle of the bakery building",
+   "bbox": [
+    6.6,
+    5.62,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbWashHouse",
+   "name": "Sanitation Block",
+   "description": "Rebel restyle of the washHouse building",
+   "bbox": [
+    5.6,
+    4.7,
+    3.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbRepairShop",
+   "name": "Rebel Maintenance Shop",
+   "description": "Rebel restyle of the repairShop building",
+   "bbox": [
+    7.6,
+    5.1,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbGranary",
+   "name": "Ration Silo House",
+   "description": "Rebel restyle of the granary building",
+   "bbox": [
+    7.6,
+    6.02,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbHabitat",
+   "name": "Rebel Habitat Module",
+   "description": "Rebel restyle of the habitat building",
+   "bbox": [
+    6.6,
+    4.9,
+    3.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbGreenhouse",
+   "name": "Rebel Hydroponics",
+   "description": "Rebel restyle of the greenhouse building",
+   "bbox": [
+    6.6,
+    5.25,
+    3.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbShipPad",
+   "name": "Rebel Ship Pad",
+   "description": "Rebel restyle of the shipPad building",
+   "bbox": [
+    12.4,
+    1.93,
+    11.6
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbMulePad",
+   "name": "Rebel Supply Pad",
+   "description": "Rebel restyle of the mulePad building",
+   "bbox": [
+    32.4,
+    1.93,
+    31.6
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbMusterYard",
+   "name": "Rebel Muster Yard",
+   "description": "Rebel restyle of the musterYard building",
+   "bbox": [
+    12.4,
+    1.93,
+    9.6
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbRevitYard",
+   "name": "Rebel Revitalisation Yard",
+   "description": "Rebel restyle of the revitYard building",
+   "bbox": [
+    10.4,
+    1.93,
+    7.6
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbShopRow",
+   "name": "Rebel Commissary Row",
+   "description": "Rebel restyle of the shopRow building",
+   "bbox": [
+    12.6,
+    4.9,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbMarketHall",
+   "name": "Rebel Trade Hall",
+   "description": "Rebel restyle of the marketHall building",
+   "bbox": [
+    12.6,
+    6.9,
+    9.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbMarketExchange",
+   "name": "Rebel Exchange Hall",
+   "description": "Rebel restyle of the marketExchange building",
+   "bbox": [
+    12.6,
+    8.82,
+    9.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbMarketStalls",
+   "name": "Rebel Supply Stalls",
+   "description": "Rebel restyle of the marketStalls building",
+   "bbox": [
+    6.6,
+    4.3,
+    3.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbFoodStall",
+   "name": "Ration Kiosk",
+   "description": "Rebel restyle of the foodStall building",
+   "bbox": [
+    3.6,
+    4.1,
+    2.3
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbCafe",
+   "name": "Command Cafe",
+   "description": "Rebel restyle of the cafe building",
+   "bbox": [
+    5.6,
+    4.7,
+    3.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbTheatre",
+   "name": "Rebel Auditorium",
+   "description": "Rebel restyle of the theatre building",
+   "bbox": [
+    12.6,
+    7.5,
+    9.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbArtisanWorkshop",
+   "name": "Rebel Fabrication Shop",
+   "description": "Rebel restyle of the artisanWorkshop building",
+   "bbox": [
+    7.6,
+    5.82,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbCivicWorks",
+   "name": "Rebel Fabricator",
+   "description": "Rebel restyle of the civicWorks building",
+   "bbox": [
+    8.6,
+    8.22,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbReclaimWorks",
+   "name": "Rebel Reclamation Works",
+   "description": "Rebel restyle of the reclaimWorks building",
+   "bbox": [
+    7.6,
+    6.02,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbTownFoundry",
+   "name": "Rebel Foundry",
+   "description": "Rebel restyle of the townFoundry building",
+   "bbox": [
+    8.6,
+    6.42,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbUtilityPlant",
+   "name": "Rebel Utility Plant",
+   "description": "Rebel restyle of the utilityPlant building",
+   "bbox": [
+    6.6,
+    6.42,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbProcureOffice",
+   "name": "Rebel Procurement Office",
+   "description": "Rebel restyle of the procureOffice building",
+   "bbox": [
+    8.6,
+    7.82,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbTechLibrary",
+   "name": "Rebel Data Archive",
+   "description": "Rebel restyle of the techLibrary building",
+   "bbox": [
+    8.6,
+    6.3,
+    5.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbBathhouse",
+   "name": "Rebel Sanitation Complex",
+   "description": "Rebel restyle of the bathhouse building",
+   "bbox": [
+    9.6,
+    5.1,
+    6.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbWaterReclaim",
+   "name": "Moisture Reclamation Plant",
+   "description": "Rebel restyle of the waterReclaim building",
+   "bbox": [
+    7.6,
+    5.82,
+    4.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbNuclearPlant",
+   "name": "Rebel Fusion Plant",
+   "description": "Rebel restyle of the nuclearPlant building",
+   "bbox": [
+    12.6,
+    10.02,
+    9.8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbCorpOffice",
+   "name": "Rebel Commerce Tower",
+   "description": "Rebel restyle of the corpOffice building",
+   "bbox": [
+    10.5,
+    12.02,
+    5.74
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbBarracks",
+   "name": "Rebel Barracks",
+   "description": "Rebel restyle of the barracks building",
+   "bbox": [
+    12.16,
+    8.02,
+    5.94
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbQuonset",
+   "name": "Rebel Barracks Hall",
+   "description": "Rebel restyle of the quonset building",
+   "bbox": [
+    12.16,
+    7.62,
+    5.94
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbArmyBarracks",
+   "name": "Rebel Barracks Complex",
+   "description": "Rebel restyle of the armyBarracks building",
+   "bbox": [
+    14.16,
+    8.42,
+    10.72
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbClockTower",
+   "name": "Rebel Signal Tower",
+   "description": "Rebel restyle of the clockTower building",
+   "bbox": [
+    4.8,
+    10.72,
+    4.0
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:wpnSaberBlue",
+   "name": "Blue lightsaber",
+   "description": "Hand weapon (grip pivot, blade +X)",
+   "bbox": [
+    1.27,
+    0.07,
+    0.07
+   ],
+   "worlds": [
+    "units-friendly",
+    "units-hostile"
+   ],
+   "source": "module",
+   "placeholder": false,
+   "tags": [
+    "hand-weapon"
+   ]
+  },
+  {
+   "id": "imperial.dominion:wpnSaberGreen",
+   "name": "Green lightsaber",
+   "description": "Hand weapon (grip pivot, blade +X)",
+   "bbox": [
+    1.27,
+    0.07,
+    0.07
+   ],
+   "worlds": [
+    "units-friendly",
+    "units-hostile"
+   ],
+   "source": "module",
+   "placeholder": false,
+   "tags": [
+    "hand-weapon"
+   ]
+  },
+  {
+   "id": "imperial.dominion:tfFighter",
+   "name": "Federation drone fighter",
+   "description": "Federation drone fighter",
+   "bbox": [
+    10,
+    5,
+    9
+   ],
+   "worlds": [
+    "units-friendly",
+    "units-hostile"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfFighterWreck",
+   "name": "Federation drone fighter wreck",
+   "description": "Federation drone fighter wreck",
+   "bbox": [
+    10,
+    5,
+    9
+   ],
+   "worlds": [
+    "units-friendly",
+    "units-hostile"
    ],
    "source": "module",
    "placeholder": false

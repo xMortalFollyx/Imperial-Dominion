@@ -1,5 +1,162 @@
 # Changelog
 
+## 3.62.31 — GitHub edition
+Faction update: Trade Federation and Rebel Alliance megaship classes with their own troops, aircraft, buildings, portraits and Request Assistance tiers; droid pilot voice; per-faction squad voice clips. Contains temporary diagnostic overlays and known issues; see the README.
+
+## 3.55.3 — GitHub edition
+(Version bump only.)
+
+## 3.55.1 — GitHub edition
+(Version bump only.)
+
+## 3.54.5 — GitHub edition
+(Version bump only.)
+
+## 3.54.3 — GitHub edition
+(No change to the GitHub edition files besides the version.)
+
+## 3.54.1 — GitHub edition
+(The GitHub edition keeps the game's own music; the new tracks are in the full edition only. Only the diagnostic dump changed here.)
+
+## 3.53.3 — GitHub edition
+Banner emblems re-centred: the star and octagon now sit in the middle of the flag cloth (they had drifted low and sideways), on every banner and on the wall emblems.
+
+## 3.53.1 — GitHub edition
+New Imperial restyles: the Corporate Office becomes the Imperial Commerce Tower (dark spire, glowing slit windows, emblem crown, a forecourt with three parked landspeeders and banners). The three vanilla barracks (Militia Barracks, Quonset Barracks, Barracks) are now Imperial barracks with a red band, wall emblem over the door and flanking banners. The banner uses an original star-on-octagon emblem, not the Imperial insignia.
+
+## 3.52.3 — GitHub edition
+Collect building text now also dumps the walker table rows and the full mesh tree (names, positions, sizes) of any AT-AT and AT-ST on the map, so the bodies can be rebuilt to match the reference models.
+
+## 3.52.1 — GitHub edition
+Walkers: the vanilla AT-AT and AT-ST body, leg and hull meshes are recoloured to Imperial white at runtime (the panel detail is kept), and the squad-panel walker icon is lightened to match. Only walker meshes are changed. Not verified in game.
+
+## 3.51.1 — GitHub edition
+Squad-panel portraits now match the new models: medics show the red helmet stripe and red shoulder plate with the ring symbol, machine gunners the black shoulder pad, the Drop Leader the orange shoulder pad. Other roles keep the standard stormtrooper portrait. Recruit previews follow the role too.
+
+## 3.50.1 — GitHub edition
+TIE Fighter screech now built from your supplied tie-fighter recording: variant 0 is the full clip (about 5.5 s), variants 1 and 2 are slightly higher and lower pitched, and shortened.
+
+## 3.49.3 — GitHub edition
+Kestrel pilot radio lines (vo_kestrel_*) restored to your original recordings. The darker treatment from 3.47 is removed.
+
+## 3.49.1 — GitHub edition
+TIE Fighter screech: all three variants are now about 7 semitones deeper and roughly twice as long (about 3 s), with a low rumble and a spacey echo tail.
+
+## 3.48.1 — GitHub edition
+Voices: standard troopers (m1-m3) are back to your plain recordings. The deeper vox/radio treatment (deep, static, key-up click) now applies to the Drop Leader only, built from the same trooper clips, and the leader's It's-them line for engage and suppressing. New trooper-medic-coming.wav (Medic on the way!) plays for every standard trooper's medcoming line. The trooper medic and treat calls use the original Medic recording again.
+
+## 3.47.1 — GitHub edition
+Pilot voice (the aircraft radio lines, vo_kestrel_*): all 14 clips are now about 3 semitones deeper and slower, with a darker top end and a hollow helmet resonance. Loudness is matched to the old clips.
+
+## 3.46.3 — GitHub edition
+Trooper medic line replaced with your new "Medic on the way!" recording, with the same vox/radio treatment.
+
+## 3.46.1 — GitHub edition
+Trooper voice: your trooper recordings now run through a vox/radio chain: about 2.6 semitones deeper and slower, heavier low end, narrow radio band, steady static bed, a key-up click at the start and a squelch click and static tail at the end. The unprocessed originals are not in the mod.
+
+## 3.45.3 — GitHub edition
+Drop Leader voice: robotic stand-in withdrawn (it did not sound human). Leader lines use your real recordings again; the suppressing line now uses its-them.mp3 like engage.
+
+## 3.45.1 — GitHub edition
+Drop Leader voice: all 82 leader (m4) lines now use a synthesised robotic stand-in (files leader-bot-*.wav). Engage and suppressing both say "It's them! Blast them!". The original recordings stay in the folder; point the manifest back at them to revert.
+
+
+## 3.44.1 — GitHub edition
+
+Medical symbol: the red cross is replaced everywhere by a ring and stylised cross variant (supplied design) on the Field Medical, Medical Centre and Hospital (all walls and roof) and on the medic Dropnaut's chest and backpack, to avoid the protected red cross emblem.
+
+## 3.43.1 — GitHub edition
+
+Drop Leader look: the Drop Leader keeps the stormtrooper skin and wears a large orange shoulder pad with a black underlay and collar plate, added by script like the medic and gunner looks.
+
+## 3.42.3 — GitHub edition
+
+The black shoulder pad is now worn only by machine gunners (the gunner role), not every Dropnaut. It is added by script like the medic look.
+
+## 3.42.1 — GitHub edition
+
+Medical symbol: the Field Medical, Medical Centre and Hospital now carry a red-ringed white disc with a bold red cross on every wall and the roof. Medic Dropnauts get a red helmet stripe, a red shoulder plate and the same symbol on the chest and backpack. All Dropnaut stormtroopers now wear a black shoulder pad. The medic look is added by script, so it needs code allowed.
+
+## 3.41.5 — GitHub edition
+
+Drop Leader voice: the one squad event the leader had no line for (capturing a point) now uses one of the four supplied leader recordings. Every other leader event already used them.
+
+## 3.41.3 — GitHub edition
+
+Serial names: Dropnauts and Imperial reinforcement troopers get Star Wars style serial names (UKM-974, RR-666, AM-760, CR561) instead of ordinary names. The same name is used everywhere the crew member appears. Collect building text also dumps the walker icon elements so the AT-ST and AT-AT pictures can be fixed.
+
+## 3.41.1 — GitHub edition
+
+Motor Pool: the garage opening moved to the front face where vehicles drive out and is now a three-bay front, with the parked truck in the middle bay. Collect building text also dumps the walker paint and material data, for making the AT-AT and AT-ST white.
+
+## 3.40.3 — GitHub edition
+
+Trooper voices: every squad line that used to be silent (grenades, lased, wounded, secure, garrison, last magazine and others, 20 events) now plays one of the supplied male trooper recordings, matched to the situation. Contact-style lines play in combat, and garrison, secure and stand-down lines play when it is quiet.
+
+## 3.40.1 — GitHub edition
+
+Academy gets two tall red banners flanking its columned front. Police Station is now the Imperial Security Post and Government Office is now the Imperial Governor's Office, both restyled with banners. The banner emblem is an original five-point star on a dark octagon, not the Imperial insignia.
+
+## 3.39.11 — GitHub edition
+
+Save and load: Imperial reinforcements now survive a save/load. The mod remembers who was on the field (survivors only) and the time left, and puts them back at the base after loading, with no extra charge. They still get picked up by a shuttle when their time runs out. Loading a save from before the call, or after the time ran out, brings nothing back. The drop ship itself is not restored; the troops simply appear at the base.
+
+## 3.39.9 — GitHub edition
+
+Outer Rim starport pad: the founding landing pad's H marking is repainted in a neutral Star Wars style (hex docking bay, teal chevrons, amber hazard dashes, bold H) instead of the stock helipad. It paints over that tile of the game's own decal texture at runtime, so it needs code allowed.
+
+## 3.39.7 — GitHub edition
+
+Your own Imperial shuttle (Kestrel) now gets the same dark cabin opening behind its rear ramp as the troop shuttle, shown whenever the ramp is lowered.
+
+## 3.39.5 — GitHub edition
+
+Troop shuttle: learns where the game's own ship actually sets down (pad centre and heading) and lands the troop shuttle exactly there, instead of using the approximate landing-zone centre. Falls back to the old estimate until your own ship has landed once on the site.
+
+## 3.39.3 — GitHub edition
+
+Collect building text now exports the pad decal texture at half size with the pad's UV layout, so the H pad can be restyled.
+
+## 3.39.1 — GitHub edition
+
+Imperial Military Academy: the Academy is restyled as a three-storey Imperial hall that keeps its front columns, with a red band, a stepped roof tower, antenna and dish.
+
+## 3.38.9 — GitHub edition
+
+Collect building text also dumps Parasol Table town-prop data and what nearby colonists are doing, to find out why colonists do not sit at the tables.
+
+## 3.38.7 — GitHub edition
+
+Troop shuttle now lands on the founding landing pad and the troopers spawn at the lowered rear ramp, then run out to their positions (and run back to the ramp at pickup). Collect building text also lists umbrellas, tables and seating objects so the Mess Complex seating can be themed. Not verified in game.
+
+## 3.38.5 — GitHub edition
+
+Added an intentionally empty data/11-assistance-outfits.json so that unzipping a new version over an old folder overwrites the stale concept-outfit file that the game reported as a problem. Delete the whole old folder first if you prefer a clean install.
+
+## 3.38.3 — GitHub edition
+
+Troop shuttle now lowers its rear ramp when it lands and shows a dark cabin opening; troopers only walk out once it is down, and the ramp closes before lift-off. The pickup waits for the ramp too. Not verified in game.
+
+## 3.38.1 — GitHub edition
+
+Request Assistance now uses a scripted Imperial shuttle: it flies in, lands on clear ground near the base (wings folded for landing), unloads the troopers, and leaves. After 15 minutes it returns and the surviving troopers walk to its ramp and board before it lifts off. The shuttle is visual only (not targetable). If no clear landing spot or ship model is available, troopers appear at once as before. Not verified in game.
+
+## 3.37.1 — GitHub edition
+
+Motor Pool is now an open-fronted garage: two bays you can see into, with raised roll-up doors, lit interior, service racks and a parked truck. Restyled the Labour Exchange (Imperial Labour Bureau) and Barter Exchange (Imperial Barter Exchange) with Imperial descriptions; the Colony panel says Labour Bureau. Not verified in game.
+
+## 3.36.1 — GitHub edition
+
+Restyled 10 more colony buildings: Worker Hab Block, Hab Pod Row, Container Flats (Trooper Flats), Terrace Row (Quarters Row), Apartment Tower (Hab Tower), High-Rise Habs, Diner (Garrison Diner), Food Hall (Mess Complex), Noodle Bar and Grill Pit (Garrison Grill), each with an Imperial name and description. Not verified in game.
+
+## 3.35.9 — GitHub edition
+
+Removed the unused concept outfits file (data/11-assistance-outfits.json) that the game reported as invalid on the Mods screen. The Vader, death trooper and Sith advisor looks are drawn by the script and are unaffected.
+
+## 3.35.7 — GitHub edition
+
+Collect building text now also dumps how the game's own shuttle landings and colonist deliveries work (for the troop-shuttle drop-in).
+
 ## 3.35.5 — GitHub edition
 
 Request Assistance now works at outpost sites (it was limited to the primary base), uses the landing zone as the base centre when there is no base yard, and shows the reason in the dialog when a request is unavailable. Not verified in game.

@@ -1,5 +1,122 @@
 # Changelog
 
+## 3.62.31 — GitHub edition
+- Squad units keep the standard voice ids again (the game did not know the d/r ids and used a generic voice); clips are swapped per faction through the audio set call.
+
+## 3.62.29 — GitHub edition
+- Faction tables are applied as the campaign loads (before the first aircraft model is built), and table rows are patched with the correct call shape.
+- Squad voice clips are now swapped per faction through the game's audio set call (droid, super battle droid and Rebel clips).
+
+## 3.62.27 — GitHub edition
+- Diagnostic: the green label now always shows the detected faction, ship class and ship name; the black box also appears in Empire campaigns.
+
+## 3.62.25 — GitHub edition
+- Diagnostic box now also reports the aircraft table rows, patch results and the mod API surface.
+
+## 3.62.23 — GitHub edition
+- Diagnostic: the on-screen voice counter now shows how many sound calls were seen and the last voice keys played.
+
+## 3.62.21 — GitHub edition
+- Aircraft table rows are now applied one at a time, so the Droid Fighter row cannot undo the Federation transport row. Patch errors are reported in the diagnostic box.
+
+## 3.62.19 — GitHub edition
+- Federation dropship pilot now speaks in the droid voice (vo_tfkestrel_* clips, tf_*.wav).
+- Squad barks are redirected at play time to the droid / Rebel banks in Trade and Rebel campaigns.
+- Temporary on-screen counter showing the redirect is active.
+
+## 3.62.17 — GitHub edition
+- Droid and Rebel voice banks are now found through the game's sound list (the old lookup no longer exists in the current game version), so Trade and Rebel squads should use their own voices.
+
+## 3.62.7 — GitHub edition
+- Temporary voice diagnostic: in Trade and Rebel campaigns a 'VOICE DIAG' line appears in the mod's problems list a few seconds after the squad exists.
+
+## 3.62.5 — GitHub edition
+- Fixed a syntax error (leftover lines from the voice change) that stopped main.js loading.
+
+## 3.62.3 — GitHub edition
+- Operations panel and CAS planner now show faction craft: Federation transport and a new original Droid Fighter for Trade, Rebel lander and X-wing for Rebels, with matching names.
+- New props tfFighter and tfFighterWreck.
+- Droid and Rebel voices now use the m1-m4 voice ids with per-faction clip rewrite (the extra d/r ids were being ignored). Voice diagnostics added to the Collect text.
+
+## 3.62.1 — GitHub edition
+
+- Trade Federation and Rebel troops are now dressed directly, no longer through the game's outfit table: Dropnauts and Request Assistance troops hide the stormtrooper armour and wear a B1 droid (super battle droid for the Drop Leader) or Rebel trooper (charcoal armour for the leader) built from the same parts as the portraits and recruitment figures. Arms keep their own shape and take the faction colour.
+- Voices: droids and Rebels now use their own voice banks (new manifest entries vo_d1-d4 and vo_r1-r4) selected per unit, instead of rewriting the Imperial lines. They follow the same quiet-until-combat rule. Female Rebel troopers keep the base-game voices.
+
+## 3.61.7 — GitHub edition
+
+- Trade Federation Core Ship: the round central dome is back (it sits inside the hub ring), and the two stray black poles are hidden. The build highlights and placement preview now only show on the Build tab, and tall thin leftover masts anywhere in the ship scene are hidden.
+
+## 3.61.5 — GitHub edition
+
+- Trade Federation and Rebel troops no longer come out as stormtroopers: the faction outfits now cover both your Dropnauts and the troops from Request Assistance, the outfit lists are forced to take effect, and the New Campaign screen switches them as soon as you pick a megaship. A campaign made earlier may keep its old look, so start a new campaign to test.
+- The Collect building text file now also lists the faction state and each outfit's squad list.
+
+## 3.61.3 — GitHub edition
+
+- Crew cards on the ship screen: only the Drop Leader shows the super battle droid portrait; everyone else shows the B1. The role is now read from the card's own label.
+- Portraits no longer flicker: the game's own portrait art is hidden by a style rule instead of by repeated repainting.
+
+## 3.61.1 — GitHub edition
+
+- Rebel Request Assistance now has three original Jedi: a tall Jedi Master (blue lightsaber), a Jedi Knight (green lightsaber) of the same height, and a small green Jedi Elder (green lightsaber). Tier III brings the Master and Knight with 2 troopers; tier IV brings all three with 4 troopers.
+- Trade Federation and Rebel recruitment: the recruitment desk now draws B1 droids (super battle droid for the Drop Leader) or Rebel troopers (charcoal armour for the leader) instead of Imperial armour.
+- The ship screen now sets the faction by itself, so the Dropnauts list, recruitment cards and portraits show the right faction before any mission starts. Droids and Imperial troopers also get their serial names there.
+
+## 3.60.5 — GitHub edition
+
+- Jedi Knight and Jedi Master looks adjusted: visible faces with eyes, hair and beard, longer robes.
+
+## 3.60.3 — GitHub edition
+
+- Trade Federation: the native solar-panel arms, side modules and placed pieces are now hidden, so only the full Trade Federation Core Ship shows. Building still works underneath; the build highlights stay visible.
+
+## 3.60.1 — GitHub edition
+
+- Request Assistance now follows the faction. Trade Federation: Droid Forces I to IV (8 B1; 16 B1; 8 B1 + 3 super battle droids; 16 B1 + 8 super battle droids). Rebel Alliance: Rebel Forces I to IV (8 troopers; 16 troopers; an original Jedi Knight with a blue lightsaber and 2 troopers; an original short Jedi Master with a green lightsaber and 4 troopers). The Jedi are original characters, not film characters.
+- New blue and green lightsabers. Droids get serial names, Rebels get ordinary names.
+
+## 3.59.3 — GitHub edition
+
+- New Campaign crew names now change with the megaship. The name finder reads the menu's text directly, so it no longer depends on the exact markup: Imperial Star Destroyer uses the Imperial serial pool, Trade Federation uses a letter plus four digits, Rebels and Bulwark keep the game's names.
+- The Rebel Drop Leader keeps a pale face and neck; only the armor and gear are charcoal.
+
+## 3.59.1 — GitHub edition
+
+Trade Federation Core Ship: the ring is now large enough to carry the whole Bulwark layout, with a flat deck over the full footprint (including the side modules and the solar columns), a raised outer ring, and flat hub rings and spokes marked on the deck. The raised central sphere is removed so nothing stands over the build grid. Size and position come from measuring your screenshot, so the ring may need a nudge. Not tested in the game.
+
+## 3.58.9 — GitHub edition
+
+New Campaign screen: the megaship choice is now read from the button you click (and from which button looks different before any click), so the Your Dropnauts portraits switch to the chosen faction. The crew names on that screen also change by faction: Imperial serials for the Star Destroyer, droid serials (B-4821) for the Trade Federation, and the game's own names for Bulwark and the Rebels. Rebel crews keep ordinary names in the campaign. Tested only with a mock of the screen, not in the game.
+
+## 3.58.7 — GitHub edition
+
+Trade Federation droids are named by serial number: one letter, a dash and four digits (for example B-4821), instead of names. Imperial-style serials already given to a Trade Federation crew are converted. Not tested in the game.
+
+## 3.58.5 — GitHub edition
+
+Voices: the Super Battle Droid (Drop Leader) now has its own deeper version of the synthesised droid voice, matching the new B1 lines. The earlier deep voice made from your recordings is kept in the folder as sbd-alt-*.wav and is not used unless swapped in. Not tested in the game.
+
+## 3.58.3 — GitHub edition
+
+Voices: the B1 droid lines are now a separate synthesised robot voice, not made from your recordings (the Super Battle Droid is unchanged). The standard trooper "Medic on the way" is now radio-filtered and quieter, with the matching Drop Leader, Super Battle Droid and Rebel versions levelled to it, and its in-game volume is lowered. Rebel women now keep the base-game female voice instead of a pitched-up copy. Not tested in the game.
+
+## 3.58.1 — GitHub edition
+
+Factions, stage 3 (Rebel Alliance) and menu fixes. Choosing the Rebel Interregnum Cruiser gives Rebel troopers (olive bowl helmet, tan vest; male and female portraits), a charcoal Drop Leader, an X-wing in place of the TIE, a troop lander in place of the shuttle, and a full set of olive-and-khaki Rebel buildings. Rebel voices are your trooper recordings made breathy and hurried, with a higher version for women. Women in Trade Federation and Rebel campaigns now use the second voice bank so they sound like the faction. On the New Campaign screen the Your Dropnauts portraits now follow the megaship button you have selected, and switching megaship re-rolls the galaxy seed once so the roster is rebuilt. Not tested in the game.
+
+## 3.57.3 — GitHub edition
+
+Trade Federation: the Super Battle Droid (Drop Leader) voice is now much deeper, with added low-end body, using the same voice lines. Not tested in the game.
+
+## 3.57.1 — GitHub edition
+
+Factions, stage 2 (Trade Federation): choosing the Trade Federation Core Ship now switches the campaign to droids. Squad members become B1 battle droids (medic and gunner keep their role marks), the Drop Leader is a super battle droid, the troop shuttle becomes an H-shaped transport with a rear deployment bay, all 91 buildings use a tan and rust droid-factory style, portraits are droid portraits, and all troop voice lines play through a robotic effect (the Drop Leader is deeper). The switch is made by script when a campaign is loaded and returns to the Empire for the Star Destroyer. Not tested in the game.
+
+## 3.56.1 — GitHub edition
+
+Factions, stage 1: the new-campaign ship picker now offers three factions. Galactic Empire (Imperial Star Destroyer, unchanged), Trade Federation (Trade Federation Core Ship) and Rebel Alliance (Rebel Interregnum Cruiser). Each has its own ship exterior: the Empire keeps the wedge, the Trade Federation gets a ring-and-sphere core ship, and the Rebels get a long dark cruiser with a red dorsal stripe and a rear pylon. Troops, buildings, portraits and voices for the new factions come in the next stages. Not tested in the game.
+
 ## 3.19.1 — GitHub edition
 
 Added the four-fin Imperial Cargo Shuttle, matching vehicle-deck previews and English name updates.

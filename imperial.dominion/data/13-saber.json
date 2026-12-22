@@ -29,6 +29,60 @@
     "supp": 0.1,
     "suppR": 0,
     "pen": 1
+   },
+   "imperial.dominion:blueSaber": {
+    "cls": "melee",
+    "prop": "imperial.dominion:wpnSaberBlue",
+    "eff": 2.0,
+    "range": 2.0,
+    "dmg": 70,
+    "matDmg": 18,
+    "ap": 2,
+    "acc": 0.9,
+    "modes": [
+     "single"
+    ],
+    "mode": "single",
+    "rof": 0.6,
+    "cdSingle": 0.6,
+    "gap": 0.7,
+    "burstN": 1,
+    "autoN": [
+     1,
+     1
+    ],
+    "recoil": 0,
+    "recover": 3,
+    "supp": 0.1,
+    "suppR": 0,
+    "pen": 1
+   },
+   "imperial.dominion:greenSaber": {
+    "cls": "melee",
+    "prop": "imperial.dominion:wpnSaberGreen",
+    "eff": 2.0,
+    "range": 2.0,
+    "dmg": 70,
+    "matDmg": 18,
+    "ap": 2,
+    "acc": 0.9,
+    "modes": [
+     "single"
+    ],
+    "mode": "single",
+    "rof": 0.6,
+    "cdSingle": 0.6,
+    "gap": 0.7,
+    "burstN": 1,
+    "autoN": [
+     1,
+     1
+    ],
+    "recoil": 0,
+    "recover": 3,
+    "supp": 0.1,
+    "suppR": 0,
+    "pen": 1
    }
   }
  }
