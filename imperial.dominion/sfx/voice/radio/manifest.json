@@ -1,354 +1,446 @@
 {
- "imperial_dominion_alright": {
-  "file": "alright.mp3",
-  "vol": 0.8
- },
- "imperial_dominion_reports": {
-  "file": "reports.mp3",
-  "vol": 0.8
- },
- "imperial_dominion_going_on": {
-  "file": "going-on.mp3",
-  "vol": 0.8
- },
- "imperial_dominion_its_them": {
-  "file": "its-them.mp3",
-  "vol": 0.8
- },
- "vo_kestrel_thirty_1": {
-  "file": "vo_kestrel_thirty_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_kestrel_dispatch_1": {
-  "file": "vo_kestrel_dispatch_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_kestrel_dispatch_2": {
-  "file": "vo_kestrel_dispatch_2.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_kestrel_medevac_1": {
-  "file": "vo_kestrel_medevac_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_kestrel_extract_1": {
-  "file": "vo_kestrel_extract_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_kestrel_thirty_2": {
-  "file": "vo_kestrel_thirty_2.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_kestrel_final_1": {
-  "file": "vo_kestrel_final_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_kestrel_landed_1": {
-  "file": "vo_kestrel_landed_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_kestrel_landed_2": {
-  "file": "vo_kestrel_landed_2.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_kestrel_landedx_1": {
-  "file": "vo_kestrel_landedx_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_kestrel_lift_1": {
-  "file": "vo_kestrel_lift_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_kestrel_mayday_1": {
-  "file": "vo_kestrel_mayday_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_kestrel_request_1": {
-  "file": "vo_kestrel_request_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_kestrel_anyway_1": {
-  "file": "vo_kestrel_final_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_kestrel_abort_1": {
-  "file": "vo_kestrel_mayday_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_kestrel_commit_1": {
-  "file": "vo_kestrel_dispatch_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_kestrel_fire_1": {
-  "file": "vo_kestrel_request_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_kestrel_hit_1": {
-  "file": "vo_kestrel_mayday_2.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_kestrel_lift_2": {
-  "file": "vo_kestrel_lift_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_kestrel_smoke_1": {
-  "file": "vo_kestrel_request_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_kestrel_mayday_2": {
-  "file": "vo_kestrel_mayday_2.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_tfkestrel_thirty_1": {
-  "file": "tf_vo_kestrel_thirty_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_tfkestrel_dispatch_1": {
-  "file": "tf_vo_kestrel_dispatch_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_tfkestrel_dispatch_2": {
-  "file": "tf_vo_kestrel_dispatch_2.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_tfkestrel_medevac_1": {
-  "file": "tf_vo_kestrel_medevac_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_tfkestrel_extract_1": {
-  "file": "tf_vo_kestrel_extract_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_tfkestrel_thirty_2": {
-  "file": "tf_vo_kestrel_thirty_2.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_tfkestrel_final_1": {
-  "file": "tf_vo_kestrel_final_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_tfkestrel_landed_1": {
-  "file": "tf_vo_kestrel_landed_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_tfkestrel_landed_2": {
-  "file": "tf_vo_kestrel_landed_2.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_tfkestrel_landedx_1": {
-  "file": "tf_vo_kestrel_landedx_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_tfkestrel_lift_1": {
-  "file": "tf_vo_kestrel_lift_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_tfkestrel_mayday_1": {
-  "file": "tf_vo_kestrel_mayday_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_tfkestrel_request_1": {
-  "file": "tf_vo_kestrel_request_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_tfkestrel_anyway_1": {
-  "file": "tf_vo_kestrel_final_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_tfkestrel_abort_1": {
-  "file": "tf_vo_kestrel_mayday_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_tfkestrel_commit_1": {
-  "file": "tf_vo_kestrel_dispatch_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_tfkestrel_fire_1": {
-  "file": "tf_vo_kestrel_request_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_tfkestrel_hit_1": {
-  "file": "tf_vo_kestrel_mayday_2.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_tfkestrel_lift_2": {
-  "file": "tf_vo_kestrel_lift_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_tfkestrel_smoke_1": {
-  "file": "tf_vo_kestrel_request_1.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- },
- "vo_tfkestrel_mayday_2": {
-  "file": "tf_vo_kestrel_mayday_2.wav",
-  "vol": 0.7125,
-  "rate": [
-   1,
-   1
-  ]
- }
+  "imperial_dominion_alright": {
+    "file": "alright.mp3",
+    "vol": 0.8
+  },
+  "imperial_dominion_reports": {
+    "file": "reports.mp3",
+    "vol": 0.8
+  },
+  "imperial_dominion_going_on": {
+    "file": "going-on.mp3",
+    "vol": 0.8
+  },
+  "imperial_dominion_its_them": {
+    "file": "its-them.mp3",
+    "vol": 0.8
+  },
+  "vo_kestrel_thirty_1": {
+    "file": "vo_kestrel_thirty_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_dispatch_1": {
+    "file": "vo_kestrel_dispatch_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_dispatch_2": {
+    "file": "vo_kestrel_dispatch_2.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_medevac_1": {
+    "file": "vo_kestrel_medevac_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_extract_1": {
+    "file": "vo_kestrel_extract_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_thirty_2": {
+    "file": "vo_kestrel_thirty_2.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_final_1": {
+    "file": "vo_kestrel_final_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_landed_1": {
+    "file": "vo_kestrel_landed_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_landed_2": {
+    "file": "vo_kestrel_landed_2.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_landedx_1": {
+    "file": "vo_kestrel_landedx_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_lift_1": {
+    "file": "vo_kestrel_lift_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_mayday_1": {
+    "file": "vo_kestrel_mayday_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_request_1": {
+    "file": "vo_kestrel_request_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_anyway_1": {
+    "file": "vo_kestrel_final_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_abort_1": {
+    "file": "vo_kestrel_mayday_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_commit_1": {
+    "file": "vo_kestrel_dispatch_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_fire_1": {
+    "file": "vo_kestrel_request_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_hit_1": {
+    "file": "vo_kestrel_mayday_2.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_lift_2": {
+    "file": "vo_kestrel_lift_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_smoke_1": {
+    "file": "vo_kestrel_request_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_kestrel_mayday_2": {
+    "file": "vo_kestrel_mayday_2.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_tfkestrel_thirty_1": {
+    "file": "tf_vo_kestrel_thirty_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_tfkestrel_dispatch_1": {
+    "file": "tf_vo_kestrel_dispatch_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_tfkestrel_dispatch_2": {
+    "file": "tf_vo_kestrel_dispatch_2.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_tfkestrel_medevac_1": {
+    "file": "tf_vo_kestrel_medevac_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_tfkestrel_extract_1": {
+    "file": "tf_vo_kestrel_extract_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_tfkestrel_thirty_2": {
+    "file": "tf_vo_kestrel_thirty_2.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_tfkestrel_final_1": {
+    "file": "tf_vo_kestrel_final_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_tfkestrel_landed_1": {
+    "file": "tf_vo_kestrel_landed_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_tfkestrel_landed_2": {
+    "file": "tf_vo_kestrel_landed_2.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_tfkestrel_landedx_1": {
+    "file": "tf_vo_kestrel_landedx_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_tfkestrel_lift_1": {
+    "file": "tf_vo_kestrel_lift_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_tfkestrel_mayday_1": {
+    "file": "tf_vo_kestrel_mayday_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_tfkestrel_request_1": {
+    "file": "tf_vo_kestrel_request_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_tfkestrel_anyway_1": {
+    "file": "tf_vo_kestrel_final_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_tfkestrel_abort_1": {
+    "file": "tf_vo_kestrel_mayday_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_tfkestrel_commit_1": {
+    "file": "tf_vo_kestrel_dispatch_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_tfkestrel_fire_1": {
+    "file": "tf_vo_kestrel_request_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_tfkestrel_hit_1": {
+    "file": "tf_vo_kestrel_mayday_2.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_tfkestrel_lift_2": {
+    "file": "tf_vo_kestrel_lift_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_tfkestrel_smoke_1": {
+    "file": "tf_vo_kestrel_request_1.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "vo_tfkestrel_mayday_2": {
+    "file": "tf_vo_kestrel_mayday_2.wav",
+    "vol": 0.7125,
+    "rate": [
+      1,
+      1
+    ]
+  },
+  "imperial_dominion_radio_empire_1": {
+    "file": "radio-empire-1.mp3",
+    "vol": 1.0
+  },
+  "imperial_dominion_radio_empire_2": {
+    "file": "radio-empire-2.mp3",
+    "vol": 1.0
+  },
+  "imperial_dominion_radio_empire_3": {
+    "file": "radio-empire-3.mp3",
+    "vol": 1.0
+  },
+  "imperial_dominion_radio_empire_4": {
+    "file": "radio-empire-4.mp3",
+    "vol": 1.0
+  },
+  "imperial_dominion_radio_empire_5": {
+    "file": "radio-empire-5.mp3",
+    "vol": 1.0
+  },
+  "imperial_dominion_radio_empire_6": {
+    "file": "radio-empire-6.mp3",
+    "vol": 1.0
+  },
+  "imperial_dominion_radio_empire_7": {
+    "file": "radio-empire-7.mp3",
+    "vol": 1.0
+  },
+  "imperial_dominion_radio_empire_8": {
+    "file": "radio-empire-8.mp3",
+    "vol": 1.0
+  },
+  "imperial_dominion_radio_empire_9": {
+    "file": "radio-empire-9.mp3",
+    "vol": 1.0
+  },
+  "imperial_dominion_radio_empire_10": {
+    "file": "radio-empire-10.mp3",
+    "vol": 1.0
+  },
+  "imperial_dominion_radio_empire_11": {
+    "file": "radio-empire-11.mp3",
+    "vol": 1.0
+  },
+  "imperial_dominion_radio_empire_12": {
+    "file": "radio-empire-12.mp3",
+    "vol": 1.0
+  },
+  "imperial_dominion_radio_empire_13": {
+    "file": "radio-empire-13.mp3",
+    "vol": 1.0
+  },
+  "imperial_dominion_radio_empire_14": {
+    "file": "radio-empire-14.mp3",
+    "vol": 1.0
+  },
+  "imperial_dominion_radio_empire_15": {
+    "file": "radio-empire-15.mp3",
+    "vol": 1.0
+  },
+  "imperial_dominion_radio_empire_16": {
+    "file": "radio-empire-16.mp3",
+    "vol": 1.0
+  },
+  "imperial_dominion_radio_empire_17": {
+    "file": "radio-empire-17.mp3",
+    "vol": 1.0
+  },
+  "imperial_dominion_radio_empire_18": {
+    "file": "radio-empire-18.mp3",
+    "vol": 1.0
+  },
+  "imperial_dominion_radio_empire_19": {
+    "file": "radio-empire-19.mp3",
+    "vol": 1.0
+  },
+  "imperial_dominion_radio_talk_1": {
+    "file": "radio-talk-1.mp3",
+    "vol": 1.0
+  },
+  "imperial_dominion_radio_talk_2": {
+    "file": "radio-talk-2.mp3",
+    "vol": 1.0
+  },
+  "imperial_dominion_radio_talk_3": {
+    "file": "radio-talk-3.mp3",
+    "vol": 1.0
+  },
+  "imperial_dominion_radio_talk_4": {
+    "file": "radio-talk-4.mp3",
+    "vol": 1.0
+  }
 }

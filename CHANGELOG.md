@@ -1,5 +1,8 @@
 # Changelog
 
+## 3.64.9 — GitHub edition
+Clone Venerator faction, new turrets and military buildings for all four factions, faction flags and councils, Trade Federation droid buildings, bounty hunters and a guided tutorial. Every version since 3.62.31 is listed in `imperial.dominion/CHANGELOG.md`.
+
 ## 3.62.31 — GitHub edition
 Faction update: Trade Federation and Rebel Alliance megaship classes with their own troops, aircraft, buildings, portraits and Request Assistance tiers; droid pilot voice; per-faction squad voice clips. Contains temporary diagnostic overlays and known issues; see the README.
 

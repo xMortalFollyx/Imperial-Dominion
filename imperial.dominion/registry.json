@@ -1,5 +1,276 @@
 {
  "assets": [
+  {"id": "imperial.dominion:cnAcademy", "name": "Republic Military Academy", "description": "Republic Military Academy", "bbox": [12.4, 14.22, 9.8], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnAmmoDepot", "name": "Munitions Bunker", "description": "Munitions Bunker", "bbox": [3.4, 2.6, 2.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnApartmentBlock", "name": "Republic Habitation Tower", "description": "Republic Habitation Tower", "bbox": [10.02, 7.61, 6.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnApartmentTower", "name": "Republic Hab Tower", "description": "Republic Hab Tower", "bbox": [9.97, 11.57, 5.8], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnArmyBarracks", "name": "Republic Barracks Complex", "description": "Republic Barracks Complex", "bbox": [13.16, 7.02, 10.72], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnArtisanWorkshop", "name": "Republic Fabrication Shop", "description": "Republic Fabrication Shop", "bbox": [7.02, 4.42, 4.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnBakery", "name": "Ration Processing", "description": "Ration Processing", "bbox": [6.02, 4.22, 4.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnBar", "name": "Garrison Cantina", "description": "Garrison Cantina", "bbox": [7.02, 3.71, 4.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnBarracks", "name": "Republic Barracks", "description": "Republic Barracks", "bbox": [11.16, 6.62, 5.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnBarrier", "name": "Durasteel Barrier", "description": "Durasteel Barrier", "bbox": [3, 1.25, 0.89], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnBarterExchange", "name": "Republic Barter Exchange", "description": "Republic Barter Exchange", "bbox": [7.8, 6.17, 5.8], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnBathhouse", "name": "Republic Sanitation Complex", "description": "Republic Sanitation Complex", "bbox": [9.02, 3.91, 6.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnBattery", "name": "Power Cell Bank", "description": "Power Cell Bank", "bbox": [2.9, 2.4, 1.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnCafe", "name": "Officers' Cafe", "description": "Officers' Cafe", "bbox": [5.02, 3.51, 3.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnCanteen", "name": "Republic Mess Hall", "description": "Republic Mess Hall", "bbox": [8.02, 4.42, 5.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnCargoTerminal", "name": "Republic Cargo Terminal", "description": "Republic Cargo Terminal", "bbox": [9.02, 7.02, 6.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnCivicWorks", "name": "Republic Fabricator", "description": "Republic Fabricator", "bbox": [8.02, 6.82, 5.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnClinic", "name": "Republic Medical Centre", "description": "Republic Medical Centre", "bbox": [7.02, 3.6, 4.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnClockTower", "name": "Republic Signal Tower", "description": "Republic Signal Tower", "bbox": [4, 9.32, 4], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnColonyHall", "name": "Republic Administration Hall", "description": "Republic Administration Hall", "bbox": [10.02, 8.26, 7.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnCommsUplink", "name": "Comms Uplink", "description": "Comms Uplink", "bbox": [3.4, 5.62, 2.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnContainer", "name": "Republic Cargo Container", "description": "Republic Cargo Container", "bbox": [6.03, 2.55, 2.45], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnContainerFlats", "name": "Republic Trooper Flats", "description": "Republic Trooper Flats", "bbox": [9.97, 10.02, 5.8], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnCorpOffice", "name": "Republic Commerce Tower", "description": "Republic Commerce Tower", "bbox": [9.7, 10.93, 5.7], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnCottage", "name": "Officer Quarters", "description": "Officer Quarters", "bbox": [5.02, 3.71, 3.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnDiner", "name": "Garrison Diner", "description": "Garrison Diner", "bbox": [8.02, 4.42, 4.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnDroneMast", "name": "Republic Sentry Drone Mast", "description": "Republic Sentry Drone Mast", "bbox": [2.48, 7.42, 2.15], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnFence", "name": "Durasteel Fence", "description": "Durasteel Fence", "bbox": [4, 1.52, 0.4], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnFloodlight", "name": "Floodlight Pylon", "description": "Floodlight Pylon", "bbox": [1.8, 5.6, 1.53], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnFoodHall", "name": "Republic Mess Complex", "description": "Republic Mess Complex", "bbox": [12.02, 5.88, 8.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnFoodStall", "name": "Ration Kiosk", "description": "Ration Kiosk", "bbox": [2.9, 2.6, 2.38], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnFuelDepot", "name": "Fuel Depot", "description": "Fuel Depot", "bbox": [5.02, 4.02, 3.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnGeneralStore", "name": "Republic Commissary", "description": "Republic Commissary", "bbox": [6.02, 3.71, 4.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnGenerator", "name": "Fusion Generator", "description": "Fusion Generator", "bbox": [2.9, 3.32, 1.68], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnGeoPlant", "name": "Geothermal Plant", "description": "Geothermal Plant", "bbox": [12.02, 6.85, 9.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnGovOffice", "name": "Republic Governor's Office", "description": "Republic Governor's Office", "bbox": [11.35, 7.14, 5.9], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnGranary", "name": "Ration Silo House", "description": "Ration Silo House", "bbox": [7.02, 4.62, 4.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnGreenhouse", "name": "Republic Hydroponics", "description": "Republic Hydroponics", "bbox": [6.02, 3.82, 3.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnGrillPit", "name": "Garrison Grill", "description": "Garrison Grill", "bbox": [5.8, 4.2, 4.8], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnHabBlock", "name": "Republic Worker Hab Block", "description": "Republic Worker Hab Block", "bbox": [10.02, 8.02, 5.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnHabitat", "name": "Republic Habitat Module", "description": "Republic Habitat Module", "bbox": [5.9, 3.71, 3.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnHabPodRow", "name": "Republic Hab Pod Row", "description": "Republic Hab Pod Row", "bbox": [5.8, 3.54, 11.6], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnHighRise", "name": "Republic High-Rise Habs", "description": "Republic High-Rise Habs", "bbox": [11.97, 13.12, 9.8], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnHospital", "name": "Republic Hospital Complex", "description": "Republic Hospital Complex", "bbox": [12.02, 7.82, 9.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnHousing", "name": "Republic Barracks Block", "description": "Republic Barracks Block", "bbox": [5.9, 4.11, 3.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnLaborExchange", "name": "Republic Labour Bureau", "description": "Republic Labour Bureau", "bbox": [8.55, 7.22, 4.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnLampPost", "name": "Republic Lamp Post", "description": "Republic Lamp Post", "bbox": [0.54, 3.2, 0.46], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnLandingPad", "name": "Republic Landing Pad", "description": "Republic Landing Pad", "bbox": [15.6, 0.71, 15.6], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnLibrary", "name": "Republic Archive", "description": "Republic Archive", "bbox": [8.02, 5.33, 5.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnMarketExchange", "name": "Republic Exchange Hall", "description": "Republic Exchange Hall", "bbox": [12.02, 7.52, 9.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnMarketHall", "name": "Republic Trade Hall", "description": "Republic Trade Hall", "bbox": [12.02, 6.08, 9.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnMarketStalls", "name": "Republic Supply Stalls", "description": "Republic Supply Stalls", "bbox": [5.9, 3.11, 3.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnMedTent", "name": "Republic Field Medical", "description": "Republic Field Medical", "bbox": [6.02, 3.2, 4.38], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnMeetingHall", "name": "Republic Assembly Hall", "description": "Republic Assembly Hall", "bbox": [9.02, 7.16, 6.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnMilitiaPost", "name": "Republic Guard Post", "description": "Republic Guard Post", "bbox": [4.9, 6.42, 4.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnMotorPool", "name": "Republic Motor Pool", "description": "Republic Motor Pool", "bbox": [7.9, 7.22, 6.15], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnMulePad", "name": "Republic Supply Pad", "description": "Republic Supply Pad", "bbox": [31.6, 0.53, 31.6], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnMusterYard", "name": "Republic Muster Yard", "description": "Republic Muster Yard", "bbox": [11.6, 0.53, 9.6], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnNoodleBar", "name": "Republic Noodle Bar", "description": "Republic Noodle Bar", "bbox": [5.02, 3.51, 3.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnNuclearPlant", "name": "Republic Fusion Plant", "description": "Republic Fusion Plant", "bbox": [12.02, 8.68, 9.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnOfficeBlock", "name": "Republic Office Block", "description": "Republic Office Block", "bbox": [10.02, 8.02, 7.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnPoliceStation", "name": "Republic Security Post", "description": "Republic Security Post", "bbox": [10.96, 6.82, 5.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnPowerStation", "name": "Republic Power Station", "description": "Republic Power Station", "bbox": [8.02, 7.62, 5.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnProcureOffice", "name": "Republic Procurement Office", "description": "Republic Procurement Office", "bbox": [8.02, 6.42, 5.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnQuonset", "name": "Republic Barracks Hall", "description": "Republic Barracks Hall", "bbox": [11.16, 6.22, 5.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnReclaimWorks", "name": "Republic Reclamation Works", "description": "Republic Reclamation Works", "bbox": [7.02, 4.62, 4.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnRepairBay", "name": "Republic Repair Bay", "description": "Republic Repair Bay", "bbox": [7.02, 7.02, 4.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnRepairShop", "name": "Republic Maintenance Shop", "description": "Republic Maintenance Shop", "bbox": [7.02, 3.91, 4.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnResearchLab", "name": "Republic Research Lab", "description": "Republic Research Lab", "bbox": [8.02, 5.44, 5.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnResidence", "name": "Republic Residence Block", "description": "Republic Residence Block", "bbox": [5.9, 4.31, 3.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnRestaurant", "name": "Officers' Club", "description": "Officers' Club", "bbox": [8.02, 3.91, 5.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnRevitYard", "name": "Republic Revitalisation Yard", "description": "Republic Revitalisation Yard", "bbox": [9.6, 0.53, 7.6], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnSchoolhouse", "name": "Republic Academy", "description": "Republic Academy", "bbox": [8.02, 6.82, 5.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnShipPad", "name": "Republic Ship Pad", "description": "Republic Ship Pad", "bbox": [11.6, 0.53, 11.6], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnShopRow", "name": "Republic Commissary Row", "description": "Republic Commissary Row", "bbox": [12.02, 3.71, 4.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnSolarField", "name": "Solar Collector Array", "description": "Solar Collector Array", "bbox": [6, 0.89, 4], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnStorehouse", "name": "Republic Depot", "description": "Republic Depot", "bbox": [8.02, 4.11, 5.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnTechLibrary", "name": "Republic Data Archive", "description": "Republic Data Archive", "bbox": [8.02, 5.33, 5.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnTenement", "name": "Republic Habitation Spire", "description": "Republic Habitation Spire", "bbox": [12.02, 10.42, 7.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnTent", "name": "Prefab Shelter", "description": "Prefab Shelter", "bbox": [5, 3.69, 4], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnTerraceRow", "name": "Republic Quarters Row", "description": "Republic Quarters Row", "bbox": [9.97, 8.47, 5.8], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnTheatre", "name": "Republic Auditorium", "description": "Republic Auditorium", "bbox": [12.02, 8.21, 9.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnTownFoundry", "name": "Republic Foundry", "description": "Republic Foundry", "bbox": [8.02, 5.02, 5.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnTradePost", "name": "Republic Quartermaster", "description": "Republic Quartermaster", "bbox": [7.02, 3.71, 4.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnUtilityPlant", "name": "Republic Utility Plant", "description": "Republic Utility Plant", "bbox": [6.02, 5.02, 5.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnWall", "name": "Republic Wall Segment", "description": "Republic Wall Segment", "bbox": [4, 2.43, 0.94], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnWashHouse", "name": "Sanitation Block", "description": "Sanitation Block", "bbox": [5.02, 3.51, 3.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnWatchtower", "name": "Republic Watchtower", "description": "Republic Watchtower", "bbox": [2.68, 8.2, 2.61], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnWaterPump", "name": "Republic Pump Station", "description": "Republic Pump Station", "bbox": [2.9, 2.4, 2.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnWaterReclaim", "name": "Moisture Reclamation Plant", "description": "Moisture Reclamation Plant", "bbox": [7.02, 4.42, 4.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnWaterTower", "name": "Water Reclamation Tower", "description": "Water Reclamation Tower", "bbox": [3.5, 6.84, 3.5], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnWorkshop", "name": "Republic Workshop", "description": "Republic Workshop", "bbox": [6.02, 4.42, 4.88], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnSpeederBike", "name": "Republic Speeder Bike", "description": "Republic Speeder Bike", "bbox": [3.67,1.18,1.08], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnApcHull", "name": "Republic APC hull", "description": "Republic APC hull", "bbox": [7.96,3.14,2.96], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnApcTurret", "name": "Republic APC turret", "description": "Republic APC turret", "bbox": [2.48,0.96,1.54], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnCargoTruck", "name": "Republic Cargo Truck", "description": "Republic Cargo Truck", "bbox": [8.13,3.31,2.9], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnTankHull", "name": "Republic Tank hull", "description": "Republic Tank hull", "bbox": [7.84,1.71,4.04], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnTankTurret", "name": "Republic Tank turret", "description": "Republic Tank turret", "bbox": [6.08,1.75,2.48], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnWalkerHead", "name": "Republic Walker head", "description": "Republic Walker head", "bbox": [3.23,2.5,2.57], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnWalkerLeg", "name": "Republic Walker leg", "description": "Republic Walker leg", "bbox": [1.56,3.6,1.1], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnGunship", "name": "LAAT Gunship", "description": "LAAT Gunship", "bbox": [14, 3.6, 9], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnGunshipRamp", "name": "LAAT Gunship ramp", "description": "LAAT Gunship ramp", "bbox": [3, 0.3, 2.8], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnFighter", "name": "Republic Starfighter", "description": "Republic Starfighter", "bbox": [14, 4, 11], "worlds": ["units-friendly", "units-hostile", "space"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnFighterWreck", "name": "Republic Starfighter wreck", "description": "Republic Starfighter wreck", "bbox": [14, 3, 11], "worlds": ["units-friendly", "units-hostile", "space"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnBomber", "name": "Republic Heavy Bomber", "description": "Republic Heavy Bomber", "bbox": [18, 5, 16], "worlds": ["units-friendly", "units-hostile", "space"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnBomberWreck", "name": "Republic Heavy Bomber wreck", "description": "Republic Heavy Bomber wreck", "bbox": [18, 3.5, 16], "worlds": ["units-friendly", "units-hostile", "space"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impSentry", "name": "Sentry Blaster", "description": "Sentry Blaster", "bbox": [2.12, 1.87, 1.9], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impCannonBase", "name": "Turbolaser base", "description": "Turbolaser base", "bbox": [3, 0.61, 3], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impCannonHead", "name": "Turbolaser", "description": "Turbolaser", "bbox": [4.03, 1.65, 1.54], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impMortarBase", "name": "Thermal launcher base", "description": "Thermal launcher base", "bbox": [2.84, 0.73, 2.8], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impMortarHead", "name": "Thermal launcher", "description": "Thermal launcher", "bbox": [1.487, 1.734, 1.2], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impFlakBase", "name": "Flak tower base", "description": "Flak tower base", "bbox": [2.8, 1.14, 2.8], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impFlakHead", "name": "Quad flak blaster", "description": "Quad flak blaster", "bbox": [2.169, 1.901, 1.32], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impMissileBase", "name": "Missile battery base", "description": "Missile battery base", "bbox": [4, 2.61, 4], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impMissileHead", "name": "Missile battery launcher", "description": "Missile battery launcher", "bbox": [2.364, 2.462, 1.6], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impMissileRadar", "name": "Missile battery scanner", "description": "Missile battery scanner", "bbox": [0.468, 0.94, 0.9], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impMeteorHead", "name": "Ion interceptor", "description": "Ion interceptor", "bbox": [1.578, 1.713, 1.32], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impNestBase", "name": "Repeater nest base", "description": "Repeater nest base", "bbox": [1.9, 0.595, 1.9], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impNestHead", "name": "Heavy repeater", "description": "Heavy repeater", "bbox": [1.638, 1.396, 1.469], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impPitBase", "name": "Grenade launcher pit", "description": "Grenade launcher pit", "bbox": [3.2, 0.6, 3.1], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impPitHead", "name": "Grenade launcher", "description": "Grenade launcher", "bbox": [0.946, 1.09, 0.761], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impLaserBase", "name": "Anti-armour laser base", "description": "Anti-armour laser base", "bbox": [2.319, 0.6, 1.765], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impLaserHead", "name": "Anti-armour laser", "description": "Anti-armour laser", "bbox": [2.23, 0.729, 1.433], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impCover", "name": "Energy barricade", "description": "Energy barricade", "bbox": [3, 0.97, 0.8], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impCannonTurret", "name": "Turbolaser Turret", "description": "Turbolaser Turret", "bbox": [3, 2.2, 3], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:impCannonBase", 0, 0, 0, 0], ["imperial.dominion:impCannonHead", 0, 0.55, 0, 0]]},
+  {"id": "imperial.dominion:impMortarTurret", "name": "Thermal Launcher", "description": "Thermal Launcher", "bbox": [3, 1.9, 3], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:impMortarBase", 0, 0, 0, 0], ["imperial.dominion:impMortarHead", 0, 0.14, 0, 0]]},
+  {"id": "imperial.dominion:impAaTurret", "name": "Quad Flak Blaster", "description": "Quad Flak Blaster", "bbox": [3, 3, 3], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:impFlakBase", 0, 0, 0, 0], ["imperial.dominion:impFlakHead", 0, 1.14, 0, 0]]},
+  {"id": "imperial.dominion:impSamSite", "name": "Missile Battery", "description": "Missile Battery", "bbox": [4, 3.5, 4], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:impMissileBase", 0, 0, 0, 0], ["imperial.dominion:impMissileHead", 0, 0.4, 0, 0], ["imperial.dominion:impMissileRadar", -1.45, 2.6, 1.45, 0]]},
+  {"id": "imperial.dominion:impMeteorTurret", "name": "Ion Interceptor", "description": "Ion Interceptor", "bbox": [3, 3, 3], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:impFlakBase", 0, 0, 0, 0], ["imperial.dominion:impMeteorHead", 0, 1.14, 0, 0]]},
+  {"id": "imperial.dominion:impGunNest", "name": "Heavy Repeater Nest", "description": "Heavy Repeater Nest", "bbox": [2, 1.8, 2], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:impNestBase", 0, 0, 0, 0], ["imperial.dominion:impNestHead", 0, 0.05, 0, 0]]},
+  {"id": "imperial.dominion:impMortarPit", "name": "Grenade Launcher Pit", "description": "Grenade Launcher Pit", "bbox": [3.3, 1.3, 3.3], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:impPitBase", 0, 0, 0, 0], ["imperial.dominion:impPitHead", -0.35, 0.05, 0, 0]]},
+  {"id": "imperial.dominion:impAtGun", "name": "Anti-Armour Laser", "description": "Anti-Armour Laser", "bbox": [2.6, 1.4, 1.8], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:impLaserBase", 0, 0, 0, 0], ["imperial.dominion:impLaserHead", 0, 0.55, 0, 0]]},
+  {"id": "imperial.dominion:tfDrScrapWorks", "name": "Droid Recycling Works", "description": "Droid Recycling Works", "bbox": [8.21, 6.33, 6], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfDrScrapYard", "name": "Droid Shredder", "description": "Droid Shredder", "bbox": [10, 7.71, 8.05], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfDrArmyBarracks", "name": "Droid Legion Barracks", "description": "Droid Legion Barracks", "bbox": [12, 5.48, 10], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfDrQuonset", "name": "Droid Charging Hall", "description": "Droid Charging Hall", "bbox": [10, 4.57, 6], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfDrBarracks", "name": "Droid Barracks", "description": "Droid Barracks", "bbox": [10, 5.31, 6.20], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfDrFabWorks", "name": "Grand Droid Factory", "description": "Grand Droid Factory", "bbox": [12, 9.12, 10], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfDrMachineShop", "name": "Droid Limb Works", "description": "Droid Limb Works", "bbox": [10, 5.82, 6], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfDrTownFoundry", "name": "Droid Foundry", "description": "Droid Foundry", "bbox": [8, 5.52, 6], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfDrCivicWorks", "name": "Droid Assembly Line", "description": "Droid Assembly Line", "bbox": [8, 6.02, 6], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impBunker", "name": "Imperial Bunker", "description": "Imperial Bunker", "bbox": [5.0, 3.91, 4], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impAirbase", "name": "Imperial Airbase", "description": "Imperial Airbase", "bbox": [30, 9.41, 24], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impArmory", "name": "Imperial Armoury", "description": "Imperial Armoury", "bbox": [7.02, 4.26, 6], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impRadarBase", "name": "Imperial Radar Mast base", "description": "Imperial Radar Mast base", "bbox": [3, 5.79, 3], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impRadarHead", "name": "Imperial Radar Mast head", "description": "Imperial Radar Mast head", "bbox": [2.8, 2.86, 1.6], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impRadar", "name": "Imperial Radar Mast", "description": "Imperial Radar Mast", "bbox": [3.0, 8.61, 3.0], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:impRadarBase", 0, 0, 0, 0], ["imperial.dominion:impRadarHead", 0, 5.75, 0, 0]]},
+  {"id": "imperial.dominion:impDrillYard", "name": "Imperial Drill Yard", "description": "Imperial Drill Yard", "bbox": [10, 4.15, 8], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impGate", "name": "Imperial Gate", "description": "Imperial Gate", "bbox": [4, 3.27, 0.79], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impTownWatchtower", "name": "Imperial Town Watchtower", "description": "Imperial Town Watchtower", "bbox": [3.0, 8.21, 3.0], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impVehicleGarage", "name": "Imperial Vehicle Garage", "description": "Imperial Vehicle Garage", "bbox": [10, 5.06, 6.14], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impWeaponsWorkshop", "name": "Imperial Weapons Workshop", "description": "Imperial Weapons Workshop", "bbox": [10, 5.48, 6.12], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impRecruitCenter", "name": "Imperial Recruitment Centre", "description": "Imperial Recruitment Centre", "bbox": [8, 4.6, 5.02], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfBunker", "name": "Federation Bunker", "description": "Federation Bunker", "bbox": [5.0, 3.85, 4], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfAirbase", "name": "Federation Airbase", "description": "Federation Airbase", "bbox": [30, 9.41, 24], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfArmory", "name": "Federation Armoury", "description": "Federation Armoury", "bbox": [7.02, 3.99, 6], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfRadarBase", "name": "Federation Radar Mast base", "description": "Federation Radar Mast base", "bbox": [3, 5.9, 3], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfRadarHead", "name": "Federation Radar Mast head", "description": "Federation Radar Mast head", "bbox": [2.6, 3.41, 2.6], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfRadar", "name": "Federation Radar Mast", "description": "Federation Radar Mast", "bbox": [3.0, 9.11, 3.0], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:tfRadarBase", 0, 0, 0, 0], ["imperial.dominion:tfRadarHead", 0, 5.7, 0, 0]]},
+  {"id": "imperial.dominion:tfDrillYard", "name": "Federation Drill Yard", "description": "Federation Drill Yard", "bbox": [10, 4.15, 8], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfGate", "name": "Federation Gate", "description": "Federation Gate", "bbox": [4.08, 3.3, 0.78], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfTownWatchtower", "name": "Federation Town Watchtower", "description": "Federation Town Watchtower", "bbox": [3.0, 8.21, 3.0], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfVehicleGarage", "name": "Federation Vehicle Garage", "description": "Federation Vehicle Garage", "bbox": [10, 4.89, 6], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfWeaponsWorkshop", "name": "Federation Weapons Workshop", "description": "Federation Weapons Workshop", "bbox": [10, 5.48, 6], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfRecruitCenter", "name": "Federation Recruitment Centre", "description": "Federation Recruitment Centre", "bbox": [8, 4.6, 5.01], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbBunker", "name": "Rebel Bunker", "description": "Rebel Bunker", "bbox": [5.24, 3.58, 4], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbAirbase", "name": "Rebel Airbase", "description": "Rebel Airbase", "bbox": [30, 9.57, 24], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbArmory", "name": "Rebel Armoury", "description": "Rebel Armoury", "bbox": [7.19, 4.65, 6], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbRadarBase", "name": "Rebel Radar Mast base", "description": "Rebel Radar Mast base", "bbox": [3.075, 7.8, 3], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbRadarHead", "name": "Rebel Radar Mast head", "description": "Rebel Radar Mast head", "bbox": [2.6, 2.595, 1.741], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbRadar", "name": "Rebel Radar Mast", "description": "Rebel Radar Mast", "bbox": [3.08, 8.90, 3.0], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:rbRadarBase", 0, 0, 0, 0], ["imperial.dominion:rbRadarHead", 0, 6.3, 0, 0]]},
+  {"id": "imperial.dominion:rbDrillYard", "name": "Rebel Drill Yard", "description": "Rebel Drill Yard", "bbox": [10, 4.19, 8], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbGate", "name": "Rebel Gate", "description": "Rebel Gate", "bbox": [4, 3.27, 0.79], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbTownWatchtower", "name": "Rebel Town Watchtower", "description": "Rebel Town Watchtower", "bbox": [3.0, 7.9, 3.0], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbVehicleGarage", "name": "Rebel Vehicle Garage", "description": "Rebel Vehicle Garage", "bbox": [10, 5.49, 6.60], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbWeaponsWorkshop", "name": "Rebel Weapons Workshop", "description": "Rebel Weapons Workshop", "bbox": [10, 5.60, 6.57], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbRecruitCenter", "name": "Rebel Recruitment Centre", "description": "Rebel Recruitment Centre", "bbox": [8, 4.66, 5.41], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnBunker", "name": "Republic Bunker", "description": "Republic Bunker", "bbox": [5.0, 3.41, 4.24], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnAirbase", "name": "Republic Airbase", "description": "Republic Airbase", "bbox": [30, 9.41, 24], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnArmory", "name": "Republic Armoury", "description": "Republic Armoury", "bbox": [7.02, 3.95, 6], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnRadarBase", "name": "Republic Radar Mast base", "description": "Republic Radar Mast base", "bbox": [3, 8.41, 3], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnRadarHead", "name": "Republic Radar Mast head", "description": "Republic Radar Mast head", "bbox": [2.7, 2.492, 1.875], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnRadar", "name": "Republic Radar Mast", "description": "Republic Radar Mast", "bbox": [3.0, 8.41, 3.0], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:cnRadarBase", 0, 0, 0, 0], ["imperial.dominion:cnRadarHead", 0, 5.604, 0, 0]]},
+  {"id": "imperial.dominion:cnDrillYard", "name": "Republic Drill Yard", "description": "Republic Drill Yard", "bbox": [10, 4.15, 8], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnGate", "name": "Republic Gate", "description": "Republic Gate", "bbox": [4, 3.27, 0.79], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnTownWatchtower", "name": "Republic Town Watchtower", "description": "Republic Town Watchtower", "bbox": [3.0, 8.01, 3.0], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnVehicleGarage", "name": "Republic Vehicle Garage", "description": "Republic Vehicle Garage", "bbox": [10, 4.75, 6.04], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnWeaponsWorkshop", "name": "Republic Weapons Workshop", "description": "Republic Weapons Workshop", "bbox": [10, 5.48, 6.04], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnRecruitCenter", "name": "Republic Recruitment Centre", "description": "Republic Recruitment Centre", "bbox": [8, 4.6, 5.04], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfDrRepairBay", "name": "Droid Repair Bay", "description": "Droid Repair Bay", "bbox": [7.0, 3.74, 5.0], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfDrArtisanWorkshop", "name": "Droid Parts Shop", "description": "Droid Parts Shop", "bbox": [7.0, 3.94, 5.0], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfDrWorkshop", "name": "Droid Workshop", "description": "Droid Workshop", "bbox": [6, 4.04, 5.0], "worlds": ["colony"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfSentry", "name": "Sentry Blaster", "description": "Sentry Blaster", "bbox": [2.12, 1.87, 1.9], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfCannonBase", "name": "Turbolaser base", "description": "Turbolaser base", "bbox": [3, 0.61, 3], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfCannonHead", "name": "Turbolaser", "description": "Turbolaser", "bbox": [4.03, 1.65, 1.64], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfMortarBase", "name": "Thermal launcher base", "description": "Thermal launcher base", "bbox": [2.84, 0.73, 2.8], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfMortarHead", "name": "Thermal launcher", "description": "Thermal launcher", "bbox": [1.487, 1.734, 1.2], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfFlakBase", "name": "Flak tower base", "description": "Flak tower base", "bbox": [2.8, 1.14, 2.8], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfFlakHead", "name": "Quad flak blaster", "description": "Quad flak blaster", "bbox": [2.219, 1.901, 1.32], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfMissileBase", "name": "Missile battery base", "description": "Missile battery base", "bbox": [4, 2.61, 4], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfMissileHead", "name": "Missile battery launcher", "description": "Missile battery launcher", "bbox": [2.364, 2.462, 1.6], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfMissileRadar", "name": "Missile battery scanner", "description": "Missile battery scanner", "bbox": [0.468, 0.94, 0.9], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfMeteorHead", "name": "Ion interceptor", "description": "Ion interceptor", "bbox": [1.578, 1.713, 1.32], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfNestBase", "name": "Repeater nest base", "description": "Repeater nest base", "bbox": [1.9, 0.595, 1.9], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfNestHead", "name": "Heavy repeater", "description": "Heavy repeater", "bbox": [1.638, 1.406, 1.469], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfPitBase", "name": "Grenade launcher pit", "description": "Grenade launcher pit", "bbox": [3.2, 0.6, 3.1], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfPitHead", "name": "Grenade launcher", "description": "Grenade launcher", "bbox": [0.946, 1.09, 0.761], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfLaserBase", "name": "Anti-armour laser base", "description": "Anti-armour laser base", "bbox": [2.319, 0.6, 1.765], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfLaserHead", "name": "Anti-armour laser", "description": "Anti-armour laser", "bbox": [2.23, 0.729, 1.433], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfCover", "name": "Energy barricade", "description": "Energy barricade", "bbox": [3, 0.97, 0.8], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfCannonTurret", "name": "Turbolaser Turret", "description": "Turbolaser Turret", "bbox": [3, 2.2, 3], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:tfCannonBase", 0, 0, 0, 0], ["imperial.dominion:tfCannonHead", 0, 0.55, 0, 0]]},
+  {"id": "imperial.dominion:tfMortarTurret", "name": "Thermal Launcher", "description": "Thermal Launcher", "bbox": [3, 1.9, 3], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:tfMortarBase", 0, 0, 0, 0], ["imperial.dominion:tfMortarHead", 0, 0.14, 0, 0]]},
+  {"id": "imperial.dominion:tfAaTurret", "name": "Quad Flak Blaster", "description": "Quad Flak Blaster", "bbox": [3, 3, 3], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:tfFlakBase", 0, 0, 0, 0], ["imperial.dominion:tfFlakHead", 0, 1.14, 0, 0]]},
+  {"id": "imperial.dominion:tfSamSite", "name": "Missile Battery", "description": "Missile Battery", "bbox": [4, 3.5, 4], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:tfMissileBase", 0, 0, 0, 0], ["imperial.dominion:tfMissileHead", 0, 0.4, 0, 0], ["imperial.dominion:tfMissileRadar", -1.45, 2.6, 1.45, 0]]},
+  {"id": "imperial.dominion:tfMeteorTurret", "name": "Ion Interceptor", "description": "Ion Interceptor", "bbox": [3, 3, 3], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:tfFlakBase", 0, 0, 0, 0], ["imperial.dominion:tfMeteorHead", 0, 1.14, 0, 0]]},
+  {"id": "imperial.dominion:tfGunNest", "name": "Heavy Repeater Nest", "description": "Heavy Repeater Nest", "bbox": [2, 1.8, 2], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:tfNestBase", 0, 0, 0, 0], ["imperial.dominion:tfNestHead", 0, 0.05, 0, 0]]},
+  {"id": "imperial.dominion:tfMortarPit", "name": "Grenade Launcher Pit", "description": "Grenade Launcher Pit", "bbox": [3.3, 1.3, 3.3], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:tfPitBase", 0, 0, 0, 0], ["imperial.dominion:tfPitHead", -0.35, 0.05, 0, 0]]},
+  {"id": "imperial.dominion:tfAtGun", "name": "Anti-Armour Laser", "description": "Anti-Armour Laser", "bbox": [2.6, 1.4, 1.8], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:tfLaserBase", 0, 0, 0, 0], ["imperial.dominion:tfLaserHead", 0, 0.55, 0, 0]]},
+  {"id": "imperial.dominion:rbSentry", "name": "Sentry Blaster", "description": "Sentry Blaster", "bbox": [2.12, 2.35, 1.9], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbCannonBase", "name": "Turbolaser base", "description": "Turbolaser base", "bbox": [3, 0.61, 3], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbCannonHead", "name": "Turbolaser", "description": "Turbolaser", "bbox": [4.03, 2.1, 1.54], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbMortarBase", "name": "Thermal launcher base", "description": "Thermal launcher base", "bbox": [2.84, 0.73, 2.8], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbMortarHead", "name": "Thermal launcher", "description": "Thermal launcher", "bbox": [1.487, 1.734, 1.2], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbFlakBase", "name": "Flak tower base", "description": "Flak tower base", "bbox": [2.8, 1.14, 2.8], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbFlakHead", "name": "Quad flak blaster", "description": "Quad flak blaster", "bbox": [2.21, 1.901, 1.32], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbMissileBase", "name": "Missile battery base", "description": "Missile battery base", "bbox": [4, 2.61, 4], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbMissileHead", "name": "Missile battery launcher", "description": "Missile battery launcher", "bbox": [2.364, 2.462, 1.6], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbMissileRadar", "name": "Missile battery scanner", "description": "Missile battery scanner", "bbox": [0.468, 0.94, 0.9], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbMeteorHead", "name": "Ion interceptor", "description": "Ion interceptor", "bbox": [1.578, 1.713, 1.32], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbNestBase", "name": "Repeater nest base", "description": "Repeater nest base", "bbox": [1.9, 0.595, 1.9], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbNestHead", "name": "Heavy repeater", "description": "Heavy repeater", "bbox": [1.638, 1.396, 1.469], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbPitBase", "name": "Grenade launcher pit", "description": "Grenade launcher pit", "bbox": [3.2, 0.6, 3.1], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbPitHead", "name": "Grenade launcher", "description": "Grenade launcher", "bbox": [0.946, 1.09, 0.761], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbLaserBase", "name": "Anti-armour laser base", "description": "Anti-armour laser base", "bbox": [2.319, 0.6, 1.765], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbLaserHead", "name": "Anti-armour laser", "description": "Anti-armour laser", "bbox": [2.23, 0.729, 1.433], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbCover", "name": "Energy barricade", "description": "Energy barricade", "bbox": [3, 0.97, 0.8], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbCannonTurret", "name": "Turbolaser Turret", "description": "Turbolaser Turret", "bbox": [3, 2.2, 3], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:rbCannonBase", 0, 0, 0, 0], ["imperial.dominion:rbCannonHead", 0, 0.55, 0, 0]]},
+  {"id": "imperial.dominion:rbMortarTurret", "name": "Thermal Launcher", "description": "Thermal Launcher", "bbox": [3, 1.9, 3], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:rbMortarBase", 0, 0, 0, 0], ["imperial.dominion:rbMortarHead", 0, 0.14, 0, 0]]},
+  {"id": "imperial.dominion:rbAaTurret", "name": "Quad Flak Blaster", "description": "Quad Flak Blaster", "bbox": [3, 3, 3], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:rbFlakBase", 0, 0, 0, 0], ["imperial.dominion:rbFlakHead", 0, 1.14, 0, 0]]},
+  {"id": "imperial.dominion:rbSamSite", "name": "Missile Battery", "description": "Missile Battery", "bbox": [4, 3.5, 4], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:rbMissileBase", 0, 0, 0, 0], ["imperial.dominion:rbMissileHead", 0, 0.4, 0, 0], ["imperial.dominion:rbMissileRadar", -1.45, 2.6, 1.45, 0]]},
+  {"id": "imperial.dominion:rbMeteorTurret", "name": "Ion Interceptor", "description": "Ion Interceptor", "bbox": [3, 3, 3], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:rbFlakBase", 0, 0, 0, 0], ["imperial.dominion:rbMeteorHead", 0, 1.14, 0, 0]]},
+  {"id": "imperial.dominion:rbGunNest", "name": "Heavy Repeater Nest", "description": "Heavy Repeater Nest", "bbox": [2, 1.8, 2], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:rbNestBase", 0, 0, 0, 0], ["imperial.dominion:rbNestHead", 0, 0.05, 0, 0]]},
+  {"id": "imperial.dominion:rbMortarPit", "name": "Grenade Launcher Pit", "description": "Grenade Launcher Pit", "bbox": [3.3, 1.3, 3.3], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:rbPitBase", 0, 0, 0, 0], ["imperial.dominion:rbPitHead", -0.35, 0.05, 0, 0]]},
+  {"id": "imperial.dominion:rbAtGun", "name": "Anti-Armour Laser", "description": "Anti-Armour Laser", "bbox": [2.6, 1.4, 1.8], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:rbLaserBase", 0, 0, 0, 0], ["imperial.dominion:rbLaserHead", 0, 0.55, 0, 0]]},
+  {"id": "imperial.dominion:cnSentry", "name": "Sentry Blaster", "description": "Sentry Blaster", "bbox": [2.12, 1.87, 1.9], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnCannonBase", "name": "Turbolaser base", "description": "Turbolaser base", "bbox": [3, 0.61, 3], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnCannonHead", "name": "Turbolaser", "description": "Turbolaser", "bbox": [4.03, 1.65, 1.54], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnMortarBase", "name": "Thermal launcher base", "description": "Thermal launcher base", "bbox": [2.84, 0.73, 2.8], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnMortarHead", "name": "Thermal launcher", "description": "Thermal launcher", "bbox": [1.487, 1.734, 1.2], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnFlakBase", "name": "Flak tower base", "description": "Flak tower base", "bbox": [2.8, 1.14, 2.8], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnFlakHead", "name": "Quad flak blaster", "description": "Quad flak blaster", "bbox": [2.169, 1.901, 1.32], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnMissileBase", "name": "Missile battery base", "description": "Missile battery base", "bbox": [4, 2.61, 4], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnMissileHead", "name": "Missile battery launcher", "description": "Missile battery launcher", "bbox": [2.364, 2.462, 1.6], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnMissileRadar", "name": "Missile battery scanner", "description": "Missile battery scanner", "bbox": [0.468, 0.94, 0.9], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnMeteorHead", "name": "Ion interceptor", "description": "Ion interceptor", "bbox": [1.578, 1.713, 1.32], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnNestBase", "name": "Repeater nest base", "description": "Repeater nest base", "bbox": [1.9, 0.595, 1.9], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnNestHead", "name": "Heavy repeater", "description": "Heavy repeater", "bbox": [1.638, 1.396, 1.469], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnPitBase", "name": "Grenade launcher pit", "description": "Grenade launcher pit", "bbox": [3.2, 0.6, 3.1], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnPitHead", "name": "Grenade launcher", "description": "Grenade launcher", "bbox": [0.946, 1.09, 0.761], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnLaserBase", "name": "Anti-armour laser base", "description": "Anti-armour laser base", "bbox": [2.319, 0.6, 1.765], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnLaserHead", "name": "Anti-armour laser", "description": "Anti-armour laser", "bbox": [2.23, 0.729, 1.433], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnCover", "name": "Energy barricade", "description": "Energy barricade", "bbox": [3, 0.97, 0.8], "worlds": ["fob"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnCannonTurret", "name": "Turbolaser Turret", "description": "Turbolaser Turret", "bbox": [3, 2.2, 3], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:cnCannonBase", 0, 0, 0, 0], ["imperial.dominion:cnCannonHead", 0, 0.55, 0, 0]]},
+  {"id": "imperial.dominion:cnMortarTurret", "name": "Thermal Launcher", "description": "Thermal Launcher", "bbox": [3, 1.9, 3], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:cnMortarBase", 0, 0, 0, 0], ["imperial.dominion:cnMortarHead", 0, 0.14, 0, 0]]},
+  {"id": "imperial.dominion:cnAaTurret", "name": "Quad Flak Blaster", "description": "Quad Flak Blaster", "bbox": [3, 3, 3], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:cnFlakBase", 0, 0, 0, 0], ["imperial.dominion:cnFlakHead", 0, 1.14, 0, 0]]},
+  {"id": "imperial.dominion:cnSamSite", "name": "Missile Battery", "description": "Missile Battery", "bbox": [4, 3.5, 4], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:cnMissileBase", 0, 0, 0, 0], ["imperial.dominion:cnMissileHead", 0, 0.4, 0, 0], ["imperial.dominion:cnMissileRadar", -1.45, 2.6, 1.45, 0]]},
+  {"id": "imperial.dominion:cnMeteorTurret", "name": "Ion Interceptor", "description": "Ion Interceptor", "bbox": [3, 3, 3], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:cnFlakBase", 0, 0, 0, 0], ["imperial.dominion:cnMeteorHead", 0, 1.14, 0, 0]]},
+  {"id": "imperial.dominion:cnGunNest", "name": "Heavy Repeater Nest", "description": "Heavy Repeater Nest", "bbox": [2, 1.8, 2], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:cnNestBase", 0, 0, 0, 0], ["imperial.dominion:cnNestHead", 0, 0.05, 0, 0]]},
+  {"id": "imperial.dominion:cnMortarPit", "name": "Grenade Launcher Pit", "description": "Grenade Launcher Pit", "bbox": [3.3, 1.3, 3.3], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:cnPitBase", 0, 0, 0, 0], ["imperial.dominion:cnPitHead", -0.35, 0.05, 0, 0]]},
+  {"id": "imperial.dominion:cnAtGun", "name": "Anti-Armour Laser", "description": "Anti-Armour Laser", "bbox": [2.6, 1.4, 1.8], "worlds": ["fob"], "source": "composite", "placeholder": false, "parts": [["imperial.dominion:cnLaserBase", 0, 0, 0, 0], ["imperial.dominion:cnLaserHead", 0, 0.55, 0, 0]]},
+  {"id": "imperial.dominion:cnGunshipWreck", "name": "LAAT Gunship wreck", "description": "LAAT Gunship wreck", "bbox": [14, 3.6, 9], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
   {
    "id": "imperial.dominion:commandConsole",
    "name": "Command console",
@@ -579,6 +850,66 @@
    "placeholder": false
   },
   {
+   "id": "imperial.dominion:impMilGarage",
+   "name": "Imperial Military Garage",
+   "description": "Faction restyle of the milGarage building",
+   "bbox": [
+    12.37,
+    8.61,
+    8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfMilGarage",
+   "name": "Federation Military Garage",
+   "description": "Faction restyle of the milGarage building",
+   "bbox": [
+    12.32,
+    7.55,
+    8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbMilGarage",
+   "name": "Rebel Military Garage",
+   "description": "Faction restyle of the milGarage building",
+   "bbox": [
+    12.59,
+    7.2,
+    8.27
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:cnMilGarage",
+   "name": "Republic Military Garage",
+   "description": "Faction restyle of the milGarage building",
+   "bbox": [
+    12.48,
+    7.9,
+    8
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
    "id": "imperial.dominion:impMotorPool",
    "name": "Imperial Motor Pool",
    "description": "Imperial restyle of the motorPool building",
@@ -839,7 +1170,7 @@
    "description": "Imperial restyle of the landingPad building",
    "bbox": [
     15.6,
-    0.53,
+    0.71,
     15.6
    ],
    "worlds": [
@@ -3107,8 +3438,8 @@
    "description": "Rebel X-wing fighter",
    "bbox": [
     11,
-    4,
-    8
+    3.9,
+    11.3
    ],
    "worlds": [
     "units-friendly",
@@ -3123,8 +3454,8 @@
    "description": "Rebel X-wing wreck",
    "bbox": [
     11,
-    4,
-    8
+    3.9,
+    11.3
    ],
    "worlds": [
     "units-friendly",
@@ -4585,6 +4916,25 @@
    ]
   },
   {
+   "id": "imperial.dominion:wpnSaberEmber",
+   "name": "Ember energy blade",
+   "description": "Hand weapon (grip pivot, blade +X)",
+   "bbox": [
+    1.27,
+    0.07,
+    0.07
+   ],
+   "worlds": [
+    "units-friendly",
+    "units-hostile"
+   ],
+   "source": "module",
+   "placeholder": false,
+   "tags": [
+    "hand-weapon"
+   ]
+  },
+  {
    "id": "imperial.dominion:tfFighter",
    "name": "Federation drone fighter",
    "description": "Federation drone fighter",
@@ -4615,6 +4965,225 @@
    ],
    "source": "module",
    "placeholder": false
-  }
- ]
+  },
+  {
+   "id": "imperial.dominion:impDroneMast",
+   "name": "Imperial Sentry Drone Mast",
+   "description": "Imperial Sentry Drone Mast",
+   "bbox": [
+    2.48,
+    7.42,
+    2.18
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfDroneMast",
+   "name": "Droid Sentry Drone Mast",
+   "description": "Droid Sentry Drone Mast",
+   "bbox": [
+    2.16,
+    7.11,
+    2.16
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbDroneMast",
+   "name": "Rebel Sentry Drone Mast",
+   "description": "Rebel Sentry Drone Mast",
+   "bbox": [
+    1.8,
+    7.47,
+    2.06
+   ],
+   "worlds": [
+    "colony"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tfMarker",
+   "name": "Trade Federation Core Ship",
+   "description": "Trade Federation Core Ship",
+   "bbox": [
+    6.47,
+    2.62,
+    7.28
+   ],
+   "worlds": [
+    "galaxy"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:rbMarker",
+   "name": "Rebel Interregnum Cruiser",
+   "description": "Rebel Interregnum Cruiser",
+   "bbox": [
+    8.13,
+    2.04,
+    3.55
+   ],
+   "worlds": [
+    "galaxy"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impSpeederBike",
+   "name": "Imperial Speeder Bike",
+   "description": "Imperial Speeder Bike",
+   "bbox": [
+    3.5,
+    1.1,
+    0.8
+   ],
+   "worlds": [
+    "units-friendly",
+    "units-hostile"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impApcHull",
+   "name": "Imperial APC hull",
+   "description": "Imperial APC hull",
+   "bbox": [
+    8.2,
+    3.5,
+    3.0
+   ],
+   "worlds": [
+    "units-friendly",
+    "units-hostile"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impCargoTruck",
+   "name": "Imperial Cargo Truck",
+   "description": "Imperial Cargo Truck",
+   "bbox": [
+    8.0,
+    3.7,
+    3.1
+   ],
+   "worlds": [
+    "units-friendly",
+    "units-hostile"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:impTankHull",
+   "name": "Imperial Tank hull",
+   "description": "Imperial Tank hull",
+   "bbox": [
+    8.3,
+    1.9,
+    4.1
+   ],
+   "worlds": [
+    "units-friendly",
+    "units-hostile"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:imperialAtdpHead",
+   "name": "Imperial AT-DP head",
+   "description": "Imperial AT-DP head",
+   "bbox": [
+    3.8,
+    2.9,
+    1.5
+   ],
+   "worlds": [
+    "units-friendly"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {
+   "id": "imperial.dominion:tieBomber",
+   "name": "TIE Bomber",
+   "description": "TIE Bomber",
+   "bbox": [
+    14.7,
+    3.7,
+    7.6
+   ],
+   "worlds": [
+    "units-friendly",
+    "units-hostile",
+    "space"
+   ],
+   "source": "module",
+   "placeholder": false
+  },
+  {"id": "imperial.dominion:tfSpeederBike", "name": "Federation Skimmer Bike", "description": "Federation Skimmer Bike", "bbox": [3.79,1.25,0.87], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfApcHull", "name": "Federation Droid Carrier hull", "description": "Federation Droid Carrier hull", "bbox": [8.13,2.62,2.98], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfApcTurret", "name": "Federation Droid Carrier turret", "description": "Federation Droid Carrier turret", "bbox": [2.38,0.99,1.35], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfCargoTruck", "name": "Federation Drum Hauler", "description": "Federation Drum Hauler", "bbox": [8.01,2.73,2.77], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfTankHull", "name": "Federation Hover Tank hull", "description": "Federation Hover Tank hull", "bbox": [8.51,1.43,4.08], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfTankTurret", "name": "Federation Hover Tank turret", "description": "Federation Hover Tank turret", "bbox": [5.62,2.09,2.52], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfWalkerHead", "name": "Federation Orb Walker head", "description": "Federation Orb Walker head", "bbox": [2.81,2.48,2.78], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfWalkerLeg", "name": "Federation Orb Walker leg", "description": "Federation Orb Walker leg", "bbox": [1.54,3.58,1.47], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbSpeederBike", "name": "Rebel Swoop Bike", "description": "Rebel Swoop Bike", "bbox": [3.76,1.29,0.83], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbApcHull", "name": "Rebel Scout Carrier hull", "description": "Rebel Scout Carrier hull", "bbox": [7.83,3.53,2.98], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbApcTurret", "name": "Rebel Scout Carrier turret", "description": "Rebel Scout Carrier turret", "bbox": [2.48,0.78,1.37], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbCargoTruck", "name": "Rebel Supply Truck", "description": "Rebel Supply Truck", "bbox": [8.1,3.8,2.84], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbTankHull", "name": "Rebel Battle Tank hull", "description": "Rebel Battle Tank hull", "bbox": [7.75,1.64,3.84], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbTankTurret", "name": "Rebel Battle Tank turret", "description": "Rebel Battle Tank turret", "bbox": [5.82,2.1,2.36], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbWalkerHead", "name": "Rebel Cage Walker head", "description": "Rebel Cage Walker head", "bbox": [3.25,3,2.49], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbWalkerLeg", "name": "Rebel Cage Walker leg", "description": "Rebel Cage Walker leg", "bbox": [1.55,3.59,0.95], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impHeavyLander", "name": "Imperial Barge", "description": "Imperial Barge", "bbox": [23.17,12.19,10.54], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impHeavyLanderWreck", "name": "Imperial Barge wreck", "description": "Imperial Barge wreck", "bbox": [23.17,10.29,10.54], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impHeavyRamp", "name": "Imperial Barge ramp", "description": "Imperial Barge ramp", "bbox": [10.94,0.36,4.66], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impTiltrotor", "name": "Imperial Medevac", "description": "Imperial Medevac", "bbox": [10.8,3.23,12.71], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfHeavyLander", "name": "Federation Barge", "description": "Federation Barge", "bbox": [22.54,7.25,14.22], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfHeavyLanderWreck", "name": "Federation Barge wreck", "description": "Federation Barge wreck", "bbox": [22.54,5.35,14.22], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfHeavyRamp", "name": "Federation Barge ramp", "description": "Federation Barge ramp", "bbox": [10.94,0.36,4.66], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfTiltrotor", "name": "Federation Medevac", "description": "Federation Medevac", "bbox": [10.8,3.23,13.13], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbHeavyLander", "name": "Rebel Barge", "description": "Rebel Barge", "bbox": [22.9,7.34,13.2], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbHeavyLanderWreck", "name": "Rebel Barge wreck", "description": "Rebel Barge wreck", "bbox": [22.9,5.44,13.2], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbHeavyRamp", "name": "Rebel Barge ramp", "description": "Rebel Barge ramp", "bbox": [10.94,0.36,4.66], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbTiltrotor", "name": "Rebel Medevac", "description": "Rebel Medevac", "bbox": [10.8,3.23,13.09], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnHeavyLander", "name": "Republic Barge", "description": "Republic Barge", "bbox": [23.1,6.93,13.79], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnHeavyLanderWreck", "name": "Republic Barge wreck", "description": "Republic Barge wreck", "bbox": [23.1,5.03,13.79], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnHeavyRamp", "name": "Republic Barge ramp", "description": "Republic Barge ramp", "bbox": [10.94,0.36,4.66], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnTiltrotor", "name": "Republic Medevac", "description": "Republic Medevac", "bbox": [10.8,3.23,12.9], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfCargo", "name": "Federation Cargo Shuttle", "description": "Federation Cargo Shuttle", "bbox": [11.26,4.55,7.29], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfAttackGunship", "name": "Federation Gunship", "description": "Federation Gunship", "bbox": [10.19,3.3,9.84], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbCargo", "name": "Rebel Cargo Shuttle", "description": "Rebel Cargo Shuttle", "bbox": [10.86,4.55,7.26], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbAttackGunship", "name": "Rebel Gunship", "description": "Rebel Gunship", "bbox": [10.19,3.3,9.93], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnCargo", "name": "Republic Cargo Shuttle", "description": "Republic Cargo Shuttle", "bbox": [11.02,4.55,7.1], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnAttackGunship", "name": "Republic Gunship", "description": "Republic Gunship", "bbox": [10.19,3.3,9.83], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfBomber", "name": "Federation Heavy Bomber", "description": "Federation Heavy Bomber", "bbox": [14.4,4.16,15.85], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbBomber", "name": "Rebel Heavy Bomber", "description": "Rebel Heavy Bomber", "bbox": [17.2,4.8,14.8], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impLightShip", "name": "Imperial light attack ship", "description": "Imperial light attack ship", "bbox": [10.5,5.7,6.8], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:impPatrolShip", "name": "Imperial patrol gunship", "description": "Imperial patrol gunship", "bbox": [9.5,2.9,8.6], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfLightShip", "name": "Federation light attack ship", "description": "Federation light attack ship", "bbox": [10.5,5.7,6.8], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:tfPatrolShip", "name": "Federation patrol gunship", "description": "Federation patrol gunship", "bbox": [9.5,2.9,8.6], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbLightShip", "name": "Rebel light attack ship", "description": "Rebel light attack ship", "bbox": [10.5,5.7,6.8], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:rbPatrolShip", "name": "Rebel patrol gunship", "description": "Rebel patrol gunship", "bbox": [9.5,2.9,8.6], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnLightShip", "name": "Republic light attack ship", "description": "Republic light attack ship", "bbox": [10.5,5.7,6.8], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false},
+  {"id": "imperial.dominion:cnPatrolShip", "name": "Republic patrol gunship", "description": "Republic patrol gunship", "bbox": [9.5,2.9,8.6], "worlds": ["units-friendly", "units-hostile"], "source": "module", "placeholder": false}
+]
 }

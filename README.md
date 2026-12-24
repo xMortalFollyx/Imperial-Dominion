@@ -19,22 +19,19 @@ An unofficial Star Wars-inspired visual and audio mod for DROPNAUTS. It gives th
 
 The **Imperial Cargo Shuttle** replaces the Cargo Shuttle appearance with a broad grey cargo platform and four tall fins. Its vehicle-deck previews and English labels are updated. The original cargo functionality is retained.
 
-The **Imperial Cargo Shuttle** replaces the Cargo Shuttle appearance with a broad grey cargo platform and four tall fins. Its vehicle-deck previews and English labels are updated. The original cargo functionality is retained.
+## Factions
 
-## Factions (v3.62)
+The megaship you choose in New Campaign sets your faction: **Galactic Empire** (the default), **Trade Federation**, **Rebel Alliance** or **Clone Venerator** (Republic). Each has its own troops, aircraft, vehicles, buildings, turrets, military buildings, portraits, names, flags and council members.
 
-Choosing the **Trade Federation core ship** or the **Rebel Interregnum cruiser** as your megaship in New Campaign gives that campaign its own look: battle droids (B1, with a super battle droid Drop Leader) or Rebel troopers, matching aircraft, buildings, portraits, names and Request Assistance tiers. The Imperial Star Destroyer remains the default.
+New since 3.62.31: the Clone Venerator faction, a guided tutorial at the start of new campaigns, bounty hunters, a "See inside" view of the megaships, and the Trade Federation's droid buildings. See `imperial.dominion/CHANGELOG.md` for the full list.
 
-## Known issues (v3.62.31, no-music edition)
+## Known issues (v3.64.9, no-music edition)
 
-This release was built without being able to test in the real game, and parts of the faction work are still unverified. Please report anything wrong.
+Recent versions were tested in a browser copy of the game, not in the installed game. Please report anything wrong.
 
-- **Droid and Rebel voices may not play correctly.** The mod swaps squad voice clips per faction through the game's audio set call. Trade Federation squads may still speak with the Imperial trooper clips, and the Drop Leader may sound wrong.
-- **The first dropship in a Trade or Rebel campaign may still appear as the Imperial shuttle.** The faction tables are now applied as the campaign loads, but this has not been confirmed in game.
-- **Temporary diagnostic overlays are still in this build:** a black text box in the bottom-left corner a few seconds into a campaign (click it to close) and a small green status label in the bottom-right. They are harmless and will be removed once the voice and model issues are fixed.
-- The mod's console may list "patch: not an object" table-update warnings. A fallback applies the changes, so they have no visible effect.
-- Droid blood is still red, and the Rebel and Trade galaxy markers still use the Imperial one.
-
+- Clone troopers still use the stormtrooper voice lines.
+- The tutorial advisor speaks in placeholder radio chatter, and the tutorial does not cover fighting, supply, outposts or colony building yet.
+- One talk show line on the Radio Broadcasting Tower plays twice.
 ## Installation
 
 1. Extract the ZIP. Keep the entire `imperial.dominion` folder together.

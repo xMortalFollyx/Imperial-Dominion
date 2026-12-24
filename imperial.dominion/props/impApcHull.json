@@ -1,0 +1,354 @@
+{
+ "id": "imperial.dominion:impApcHull",
+ "name": "Imperial APC hull",
+ "origin": [
+  0,
+  0
+ ],
+ "tiles": {
+  "hull": {
+   "color": "#b9bfc4",
+   "mat": "metal",
+   "fx": [
+    [
+     "panels",
+     5,
+     2
+    ],
+    [
+     "edges"
+    ]
+   ]
+  },
+  "pale": {
+   "color": "#d3d8dc",
+   "mat": "metal",
+   "fx": [
+    [
+     "panels",
+     3,
+     2
+    ],
+    [
+     "edges"
+    ]
+   ]
+  },
+  "dark": {
+   "color": "#3d444a",
+   "mat": "metal",
+   "fx": [
+    [
+     "rivets",
+     24
+    ]
+   ]
+  },
+  "trim": {
+   "color": "#6d757c",
+   "mat": "metal"
+  },
+  "glass": {
+   "color": "#0c1319",
+   "mat": "glass"
+  },
+  "lamp": {
+   "color": "#bfe6ff",
+   "mat": "glass"
+  },
+  "glow": {
+   "color": "#7fd4ff",
+   "mat": "glass"
+  },
+  "red": {
+   "color": "#9d2323",
+   "mat": "painted"
+  },
+  "white": {
+   "color": "#e9ecee",
+   "mat": "painted"
+  },
+  "black": {
+   "color": "#16191c",
+   "mat": "painted"
+  }
+ },
+ "parts": [
+  {
+   "op": "box",
+   "tile": "hull",
+   "x": -0.3,
+   "y": 1.0,
+   "z": 0,
+   "w": 6.6,
+   "h": 1.0,
+   "d": 2.7,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "hull",
+   "x": 3.35,
+   "y": 1.05,
+   "z": 0,
+   "w": 1.5,
+   "h": 0.5,
+   "d": 2.6,
+   "center": true,
+   "rz": -0.45
+  },
+  {
+   "op": "box",
+   "tile": "hull",
+   "x": -0.4,
+   "y": 1.8,
+   "z": 0,
+   "w": 6.0,
+   "h": 0.8,
+   "d": 2.5,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "pale",
+   "x": -0.4,
+   "y": 2.24,
+   "z": 0,
+   "w": 5.8,
+   "h": 0.1,
+   "d": 2.3,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "dark",
+   "x": 0,
+   "y": 0.46,
+   "z": 1.42,
+   "w": 7.4,
+   "h": 0.92,
+   "d": 0.12,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "trim",
+   "x": 0,
+   "y": 0.98,
+   "z": 1.42,
+   "w": 7.4,
+   "h": 0.08,
+   "d": 0.16,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "dark",
+   "x": -0.4,
+   "y": 1.9,
+   "z": 1.27,
+   "w": 1.6,
+   "h": 0.3,
+   "d": 0.04,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "dark",
+   "x": 1.0,
+   "y": 1.9,
+   "z": 1.27,
+   "w": 1.0,
+   "h": 0.3,
+   "d": 0.04,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "lamp",
+   "x": 4.12,
+   "y": 0.95,
+   "z": 0.95,
+   "w": 0.05,
+   "h": 0.18,
+   "d": 0.4,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "trim",
+   "x": -2.7,
+   "y": 2.32,
+   "z": 0.7,
+   "w": 1.0,
+   "h": 0.1,
+   "d": 0.8,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "dark",
+   "x": 0,
+   "y": 0.46,
+   "z": -1.42,
+   "w": 7.4,
+   "h": 0.92,
+   "d": 0.12,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "trim",
+   "x": 0,
+   "y": 0.98,
+   "z": -1.42,
+   "w": 7.4,
+   "h": 0.08,
+   "d": 0.16,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "dark",
+   "x": -0.4,
+   "y": 1.9,
+   "z": -1.27,
+   "w": 1.6,
+   "h": 0.3,
+   "d": 0.04,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "dark",
+   "x": 1.0,
+   "y": 1.9,
+   "z": -1.27,
+   "w": 1.0,
+   "h": 0.3,
+   "d": 0.04,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "lamp",
+   "x": 4.12,
+   "y": 0.95,
+   "z": -0.95,
+   "w": 0.05,
+   "h": 0.18,
+   "d": 0.4,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "trim",
+   "x": -2.7,
+   "y": 2.32,
+   "z": -0.7,
+   "w": 1.0,
+   "h": 0.1,
+   "d": 0.8,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "dark",
+   "x": 4.0,
+   "y": 0.45,
+   "z": 0,
+   "w": 0.28,
+   "h": 0.55,
+   "d": 2.8,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "dark",
+   "x": -3.95,
+   "y": 0.5,
+   "z": 0,
+   "w": 0.2,
+   "h": 0.6,
+   "d": 2.7,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "glass",
+   "x": 2.87,
+   "y": 1.95,
+   "z": 0,
+   "w": 0.08,
+   "h": 0.25,
+   "d": 1.7,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "trim",
+   "x": 2.9,
+   "y": 1.62,
+   "z": 0,
+   "w": 0.06,
+   "h": 0.06,
+   "d": 1.8,
+   "center": true
+  },
+  {
+   "op": "cyl",
+   "tile": "trim",
+   "x": -1.2,
+   "y": 2.35,
+   "z": 0,
+   "r": 0.95,
+   "h": 0.25,
+   "seg": 16,
+   "center": true
+  },
+  {
+   "op": "cyl",
+   "tile": "dark",
+   "x": -2.8,
+   "y": 2.9,
+   "z": 1.0,
+   "r": 0.03,
+   "h": 1.2,
+   "seg": 12,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "red",
+   "x": -0.4,
+   "y": 2.31,
+   "z": -1.1,
+   "w": 2.0,
+   "h": 0.03,
+   "d": 0.14,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "red",
+   "x": 2.2,
+   "y": 1.7,
+   "z": 0,
+   "w": 0.5,
+   "h": 0.03,
+   "d": 2.2,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "trim",
+   "x": -3.9,
+   "y": 1.2,
+   "z": 0,
+   "w": 0.08,
+   "h": 0.9,
+   "d": 1.6,
+   "center": true
+  }
+ ]
+}

@@ -1,0 +1,398 @@
+{
+ "id": "imperial.dominion:tieBomber",
+ "name": "TIE Bomber",
+ "origin": [
+  0,
+  0
+ ],
+ "tiles": {
+  "hull": {
+   "color": "#6a7178",
+   "mat": "metal",
+   "fx": [
+    [
+     "panels",
+     4,
+     2
+    ],
+    [
+     "edges"
+    ]
+   ]
+  },
+  "trim": {
+   "color": "#3a4147",
+   "mat": "metal",
+   "fx": [
+    [
+     "rivets",
+     20
+    ]
+   ]
+  },
+  "dark": {
+   "color": "#262c31",
+   "mat": "metal"
+  },
+  "glass": {
+   "color": "#0c1319",
+   "mat": "glass"
+  },
+  "solar": {
+   "color": "#1d2b3a",
+   "mat": "glass"
+  },
+  "glow": {
+   "color": "#ff6a3c",
+   "mat": "glass"
+  },
+  "red": {
+   "color": "#9d2323",
+   "mat": "painted"
+  }
+ },
+ "parts": [
+  {
+   "op": "cyl",
+   "tile": "hull",
+   "x": 1.15,
+   "y": 0,
+   "z": 0,
+   "r": 1.15,
+   "h": 5.0,
+   "seg": 14,
+   "center": true,
+   "rx": 1.5707963267948966
+  },
+  {
+   "op": "sphere",
+   "tile": "hull",
+   "x": 1.15,
+   "y": 0,
+   "z": 2.5,
+   "r": 1.15,
+   "seg": 14,
+   "rings": 9,
+   "center": true
+  },
+  {
+   "op": "sphere",
+   "tile": "trim",
+   "x": 1.15,
+   "y": 0,
+   "z": -2.5,
+   "r": 1.05,
+   "seg": 14,
+   "rings": 9,
+   "center": true
+  },
+  {
+   "op": "cyl",
+   "tile": "dark",
+   "x": 1.15,
+   "y": 0,
+   "z": -2.9,
+   "r": 0.55,
+   "h": 0.5,
+   "seg": 10,
+   "center": true,
+   "rx": 1.5707963267948966
+  },
+  {
+   "op": "cyl",
+   "tile": "glow",
+   "x": 1.15,
+   "y": 0,
+   "z": -3.2,
+   "r": 0.42,
+   "h": 0.08,
+   "seg": 10,
+   "center": true,
+   "rx": 1.5707963267948966
+  },
+  {
+   "op": "box",
+   "tile": "trim",
+   "x": 3.4,
+   "y": 0,
+   "z": 0,
+   "w": 2.4,
+   "h": 0.5,
+   "d": 1.1,
+   "center": true
+  },
+  {
+   "op": "cyl",
+   "tile": "trim",
+   "x": 7.1,
+   "y": 0,
+   "z": 0,
+   "r": 3.7,
+   "h": 0.34,
+   "seg": 6,
+   "center": true,
+   "rz": 1.5707963267948966
+  },
+  {
+   "op": "cyl",
+   "tile": "solar",
+   "x": 7.3,
+   "y": 0,
+   "z": 0,
+   "r": 3.35,
+   "h": 0.08,
+   "seg": 6,
+   "center": true,
+   "rz": 1.5707963267948966
+  },
+  {
+   "op": "cyl",
+   "tile": "solar",
+   "x": 6.92,
+   "y": 0,
+   "z": 0,
+   "r": 3.35,
+   "h": 0.08,
+   "seg": 6,
+   "center": true,
+   "rz": 1.5707963267948966
+  },
+  {
+   "op": "box",
+   "tile": "trim",
+   "x": 7.15,
+   "y": 0,
+   "z": 0,
+   "w": 0.14,
+   "h": 0.14,
+   "d": 6.8,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "trim",
+   "x": 7.15,
+   "y": 0,
+   "z": 0,
+   "w": 0.14,
+   "h": 6.4,
+   "d": 0.14,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "trim",
+   "x": 5.2,
+   "y": 0,
+   "z": 0,
+   "w": 2.0,
+   "h": 0.3,
+   "d": 0.3,
+   "center": true
+  },
+  {
+   "op": "cyl",
+   "tile": "hull",
+   "x": -1.15,
+   "y": 0,
+   "z": 0,
+   "r": 1.15,
+   "h": 5.0,
+   "seg": 14,
+   "center": true,
+   "rx": 1.5707963267948966
+  },
+  {
+   "op": "sphere",
+   "tile": "hull",
+   "x": -1.15,
+   "y": 0,
+   "z": 2.5,
+   "r": 1.15,
+   "seg": 14,
+   "rings": 9,
+   "center": true
+  },
+  {
+   "op": "sphere",
+   "tile": "trim",
+   "x": -1.15,
+   "y": 0,
+   "z": -2.5,
+   "r": 1.05,
+   "seg": 14,
+   "rings": 9,
+   "center": true
+  },
+  {
+   "op": "cyl",
+   "tile": "dark",
+   "x": -1.15,
+   "y": 0,
+   "z": -2.9,
+   "r": 0.55,
+   "h": 0.5,
+   "seg": 10,
+   "center": true,
+   "rx": 1.5707963267948966
+  },
+  {
+   "op": "cyl",
+   "tile": "glow",
+   "x": -1.15,
+   "y": 0,
+   "z": -3.2,
+   "r": 0.42,
+   "h": 0.08,
+   "seg": 10,
+   "center": true,
+   "rx": 1.5707963267948966
+  },
+  {
+   "op": "box",
+   "tile": "trim",
+   "x": -3.4,
+   "y": 0,
+   "z": 0,
+   "w": 2.4,
+   "h": 0.5,
+   "d": 1.1,
+   "center": true
+  },
+  {
+   "op": "cyl",
+   "tile": "trim",
+   "x": -7.1,
+   "y": 0,
+   "z": 0,
+   "r": 3.7,
+   "h": 0.34,
+   "seg": 6,
+   "center": true,
+   "rz": 1.5707963267948966
+  },
+  {
+   "op": "cyl",
+   "tile": "solar",
+   "x": -7.3,
+   "y": 0,
+   "z": 0,
+   "r": 3.35,
+   "h": 0.08,
+   "seg": 6,
+   "center": true,
+   "rz": 1.5707963267948966
+  },
+  {
+   "op": "cyl",
+   "tile": "solar",
+   "x": -6.92,
+   "y": 0,
+   "z": 0,
+   "r": 3.35,
+   "h": 0.08,
+   "seg": 6,
+   "center": true,
+   "rz": 1.5707963267948966
+  },
+  {
+   "op": "box",
+   "tile": "trim",
+   "x": -7.15,
+   "y": 0,
+   "z": 0,
+   "w": 0.14,
+   "h": 0.14,
+   "d": 6.8,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "trim",
+   "x": -7.15,
+   "y": 0,
+   "z": 0,
+   "w": 0.14,
+   "h": 6.4,
+   "d": 0.14,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "trim",
+   "x": -5.2,
+   "y": 0,
+   "z": 0,
+   "w": 2.0,
+   "h": 0.3,
+   "d": 0.3,
+   "center": true
+  },
+  {
+   "op": "sphere",
+   "tile": "glass",
+   "x": -1.15,
+   "y": 0.45,
+   "z": 3.2,
+   "r": 0.72,
+   "seg": 14,
+   "rings": 9,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "dark",
+   "x": -1.15,
+   "y": 0.45,
+   "z": 3.55,
+   "w": 0.95,
+   "h": 0.08,
+   "d": 0.08,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "dark",
+   "x": -1.15,
+   "y": 0.45,
+   "z": 3.55,
+   "w": 0.08,
+   "h": 0.95,
+   "d": 0.08,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "dark",
+   "x": 1.15,
+   "y": -1.05,
+   "z": 0.6,
+   "w": 1.6,
+   "h": 0.14,
+   "d": 3.4,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "red",
+   "x": -1.15,
+   "y": 1.1,
+   "z": 1.8,
+   "w": 0.4,
+   "h": 0.04,
+   "d": 1.2,
+   "center": true
+  },
+  {
+   "op": "box",
+   "tile": "hull",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "w": 1.5,
+   "h": 1.0,
+   "d": 3.4,
+   "center": true
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+[
+ {
+  "//": "Bounty hunters' own weapons: Nyra Thorne's paired energy blades and Silas Quorn's two pistols.",
+  "table": "WDEF",
+  "add": {
+   "imperial.dominion:emberBlades": {"cls": "melee", "prop": "imperial.dominion:wpnSaberEmber", "eff": 2.6, "range": 2.6, "dmg": 70, "matDmg": 18, "ap": 2, "acc": 0.98, "modes": ["single"], "mode": "single", "rof": 0.45, "cdSingle": 0.45, "gap": 0.45, "burstN": 1, "autoN": [1, 1], "recoil": 0, "recover": 3, "supp": 0.1, "suppR": 0, "pen": 1},
+   "imperial.dominion:twinPistols": {"cls": "pistol", "prop": "wpnRevolver", "sfx": "carbine", "eff": 15, "range": 24, "dmg": 36, "matDmg": 6, "ap": 1, "acc": 0.68, "modes": ["single", "burst"], "mode": "burst", "rof": 0.14, "cdSingle": 0.28, "gap": 0.6, "burstN": 4, "autoN": [4, 6], "recoil": 0.08, "recover": 2.4, "supp": 0.06, "suppR": 2.2, "pen": 1, "prec": 0.02, "mag": 24, "mags": 8, "reload": 2.0}
+  }
+ }
+]

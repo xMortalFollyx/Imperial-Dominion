@@ -366,6 +366,10 @@
   "clockTower": {
    "prop": "imperial.dominion:impClockTower",
    "name": "Imperial Signal Tower"
+  },
+  "droneMast": {
+   "prop": "imperial.dominion:impDroneMast",
+   "name": "Imperial Sentry Drone Mast"
   }
  },
  "//": "Imperial restyle of vanilla buildings: prop and name only; costs, power, jobs and sizes stay vanilla."

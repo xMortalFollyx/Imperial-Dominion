@@ -10,8 +10,12 @@
         "toughness": 1.0,
         "speed": 4,
         "foodCap": 200,
-        "stores": { "credits": 20, "supply": 30, "food": -25 },
-        "marker": "imperial.dominion:imperialMarker"
+        "stores": {
+          "credits": 20,
+          "supply": 30,
+          "food": -25
+        },
+        "marker": "imperial.dominion:tfMarker"
       },
       "imperial.dominion:rebelClass": {
         "name": "REBEL INTERREGNUM CRUISER",
@@ -21,8 +25,27 @@
         "toughness": 0.9,
         "speed": 6,
         "foodCap": 300,
-        "stores": { "credits": -20, "supply": 40, "food": 10 },
-        "marker": "imperial.dominion:imperialMarker"
+        "stores": {
+          "credits": -20,
+          "supply": 40,
+          "food": 10
+        },
+        "marker": "imperial.dominion:rbMarker"
+      },
+      "imperial.dominion:cloneClass": {
+        "name": "CLONE VENERATOR CLASS",
+        "label": "Clone Venerator Class",
+        "blurb": "A wedge-shaped Republic warship carrying disciplined clone troopers.",
+        "hull": 120,
+        "toughness": 1.1,
+        "speed": 5,
+        "foodCap": 250,
+        "stores": {
+          "credits": 0,
+          "supply": 30,
+          "food": 0
+        },
+        "marker": "imperial.dominion:cnMarker"
       }
     }
   }
